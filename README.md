@@ -45,6 +45,4 @@ Proyecciones locales en panel. Para cada ciudad *i* y cada horizonte *h* = 0 a 8
   - La Sabana, aunque es lo más cercano, responde poco.
   - No se puede separar la cercanía de la conexión por carretera ni de la migración.
 
-## Cómo correrlo
 
-Doble clic en `organizar_todo.bat`. Instala los paquetes de R que falten, ordena la carpeta, corre los scripts de `02_codigo` (01 a 06) y compila la presentación. Los resultados quedan en `03_resultados`, los gráficos en `04_figuras` y la presentación en `05_presentacion`.
