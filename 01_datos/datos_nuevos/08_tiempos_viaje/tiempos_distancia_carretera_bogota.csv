@@ -1,0 +1,1418 @@
+divipola,municipio,fecha,variable,valor,unidad,fuente_url
+05001,Medellín,2015,distancia_carretera_rndc_km,350.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+05001,Medellín,2021-01,tiempo_viaje_carga_mediana_rndc,25.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+05001,Medellín,2021-01,tiempo_viaje_carga_p25_rndc,18.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+05001,Medellín,2021-01,tiempo_viaje_carga_promedio_rndc,40.98,horas,https://www.datos.gov.co/d/tfrd-amb4
+05001,Medellín,2021-01,viajes_observados_tiempos_rndc,10122,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05001,Medellín,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05001,Medellín,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05001,Medellín,2026-11,distancia_carretera_sicetac_km,424.10,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05001,Medellín,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05001,Medellín,2026-11,distancia_montana_sicetac_km,75.88,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05001,Medellín,2026-11,distancia_ondulado_sicetac_km,113.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05001,Medellín,2026-11,distancia_plano_sicetac_km,212.21,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05001,Medellín,2026-11,distancia_urbano_sicetac_km,22.50,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05001,Medellín,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05079,Barbosa,2015,distancia_carretera_rndc_km,386.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+05079,Barbosa,2021-01,tiempo_viaje_carga_mediana_rndc,36.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+05079,Barbosa,2021-01,tiempo_viaje_carga_p25_rndc,23.12,horas,https://www.datos.gov.co/d/tfrd-amb4
+05079,Barbosa,2021-01,tiempo_viaje_carga_promedio_rndc,43.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+05079,Barbosa,2021-01,viajes_observados_tiempos_rndc,388,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05079,Barbosa,2026-11,costo_peajes_cat1_autos_sicetac,110100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05079,Barbosa,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,141500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05079,Barbosa,2026-11,distancia_carretera_sicetac_km,473.25,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05079,Barbosa,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05079,Barbosa,2026-11,distancia_montana_sicetac_km,44.09,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05079,Barbosa,2026-11,distancia_ondulado_sicetac_km,88.22,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05079,Barbosa,2026-11,distancia_plano_sicetac_km,320.94,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05079,Barbosa,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05079,Barbosa,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05088,Bello,2021-01,tiempo_viaje_carga_mediana_rndc,30.62,horas,https://www.datos.gov.co/d/tfrd-amb4
+05088,Bello,2021-01,tiempo_viaje_carga_p25_rndc,20.60,horas,https://www.datos.gov.co/d/tfrd-amb4
+05088,Bello,2021-01,tiempo_viaje_carga_promedio_rndc,37.64,horas,https://www.datos.gov.co/d/tfrd-amb4
+05088,Bello,2021-01,viajes_observados_tiempos_rndc,232,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05088,Bello,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05088,Bello,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05088,Bello,2026-11,distancia_carretera_sicetac_km,418.41,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05088,Bello,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05088,Bello,2026-11,distancia_montana_sicetac_km,75.69,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05088,Bello,2026-11,distancia_ondulado_sicetac_km,113.20,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05088,Bello,2026-11,distancia_plano_sicetac_km,209.52,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05088,Bello,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05088,Bello,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05129,Caldas,2021-01,tiempo_viaje_carga_mediana_rndc,21.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+05129,Caldas,2021-01,tiempo_viaje_carga_p25_rndc,21.20,horas,https://www.datos.gov.co/d/tfrd-amb4
+05129,Caldas,2021-01,tiempo_viaje_carga_promedio_rndc,25.71,horas,https://www.datos.gov.co/d/tfrd-amb4
+05129,Caldas,2021-01,viajes_observados_tiempos_rndc,244,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05129,Caldas,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05129,Caldas,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05129,Caldas,2026-11,distancia_carretera_sicetac_km,445.99,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05129,Caldas,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05129,Caldas,2026-11,distancia_montana_sicetac_km,76.71,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05129,Caldas,2026-11,distancia_ondulado_sicetac_km,117.76,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05129,Caldas,2026-11,distancia_plano_sicetac_km,231.52,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05129,Caldas,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05129,Caldas,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05212,Copacabana,2021-01,tiempo_viaje_carga_mediana_rndc,15.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+05212,Copacabana,2021-01,tiempo_viaje_carga_p25_rndc,13.86,horas,https://www.datos.gov.co/d/tfrd-amb4
+05212,Copacabana,2021-01,tiempo_viaje_carga_promedio_rndc,24.43,horas,https://www.datos.gov.co/d/tfrd-amb4
+05212,Copacabana,2021-01,viajes_observados_tiempos_rndc,255,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05212,Copacabana,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05212,Copacabana,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05212,Copacabana,2026-11,distancia_carretera_sicetac_km,425.47,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05212,Copacabana,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05212,Copacabana,2026-11,distancia_montana_sicetac_km,76.22,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05212,Copacabana,2026-11,distancia_ondulado_sicetac_km,114.30,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05212,Copacabana,2026-11,distancia_plano_sicetac_km,214.95,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05212,Copacabana,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05212,Copacabana,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05266,Envigado,2015,distancia_carretera_rndc_km,360.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+05266,Envigado,2021-01,tiempo_viaje_carga_mediana_rndc,23.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+05266,Envigado,2021-01,tiempo_viaje_carga_p25_rndc,19.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+05266,Envigado,2021-01,tiempo_viaje_carga_promedio_rndc,33.62,horas,https://www.datos.gov.co/d/tfrd-amb4
+05266,Envigado,2021-01,viajes_observados_tiempos_rndc,713,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05266,Envigado,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05266,Envigado,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05266,Envigado,2026-11,distancia_carretera_sicetac_km,432.89,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05266,Envigado,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05266,Envigado,2026-11,distancia_montana_sicetac_km,76.07,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05266,Envigado,2026-11,distancia_ondulado_sicetac_km,114.91,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05266,Envigado,2026-11,distancia_plano_sicetac_km,221.91,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05266,Envigado,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05266,Envigado,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05308,Girardota,2021-01,tiempo_viaje_carga_mediana_rndc,21.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+05308,Girardota,2021-01,tiempo_viaje_carga_p25_rndc,17.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+05308,Girardota,2021-01,tiempo_viaje_carga_promedio_rndc,31.99,horas,https://www.datos.gov.co/d/tfrd-amb4
+05308,Girardota,2021-01,viajes_observados_tiempos_rndc,608,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05308,Girardota,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05308,Girardota,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05308,Girardota,2026-11,distancia_carretera_sicetac_km,433.16,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05308,Girardota,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05308,Girardota,2026-11,distancia_montana_sicetac_km,77.08,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05308,Girardota,2026-11,distancia_ondulado_sicetac_km,116.60,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05308,Girardota,2026-11,distancia_plano_sicetac_km,219.48,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05308,Girardota,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05308,Girardota,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05360,Itagüí,2015,distancia_carretera_rndc_km,432.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+05360,Itagüí,2021-01,tiempo_viaje_carga_mediana_rndc,24.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+05360,Itagüí,2021-01,tiempo_viaje_carga_p25_rndc,18.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+05360,Itagüí,2021-01,tiempo_viaje_carga_promedio_rndc,37.96,horas,https://www.datos.gov.co/d/tfrd-amb4
+05360,Itagüí,2021-01,viajes_observados_tiempos_rndc,1570,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05360,Itagüí,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05360,Itagüí,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05360,Itagüí,2026-11,distancia_carretera_sicetac_km,434.64,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05360,Itagüí,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05360,Itagüí,2026-11,distancia_montana_sicetac_km,75.99,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05360,Itagüí,2026-11,distancia_ondulado_sicetac_km,114.29,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05360,Itagüí,2026-11,distancia_plano_sicetac_km,224.36,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05360,Itagüí,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05360,Itagüí,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05380,La Estrella,2021-01,tiempo_viaje_carga_mediana_rndc,77.98,horas,https://www.datos.gov.co/d/tfrd-amb4
+05380,La Estrella,2021-01,tiempo_viaje_carga_p25_rndc,34.77,horas,https://www.datos.gov.co/d/tfrd-amb4
+05380,La Estrella,2021-01,tiempo_viaje_carga_promedio_rndc,62.78,horas,https://www.datos.gov.co/d/tfrd-amb4
+05380,La Estrella,2021-01,viajes_observados_tiempos_rndc,2495,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05380,La Estrella,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05380,La Estrella,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05380,La Estrella,2026-11,distancia_carretera_sicetac_km,439.58,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05380,La Estrella,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05380,La Estrella,2026-11,distancia_montana_sicetac_km,77.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05380,La Estrella,2026-11,distancia_ondulado_sicetac_km,115.16,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05380,La Estrella,2026-11,distancia_plano_sicetac_km,226.91,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05380,La Estrella,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05380,La Estrella,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05615,Rionegro,2021-01,tiempo_viaje_carga_mediana_rndc,20.97,horas,https://www.datos.gov.co/d/tfrd-amb4
+05615,Rionegro,2021-01,tiempo_viaje_carga_p25_rndc,12.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+05615,Rionegro,2021-01,tiempo_viaje_carga_promedio_rndc,32.73,horas,https://www.datos.gov.co/d/tfrd-amb4
+05615,Rionegro,2021-01,viajes_observados_tiempos_rndc,1013,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05615,Rionegro,2026-11,costo_peajes_cat1_autos_sicetac,87000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05615,Rionegro,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,126500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05615,Rionegro,2026-11,distancia_carretera_sicetac_km,384.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05615,Rionegro,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05615,Rionegro,2026-11,distancia_montana_sicetac_km,64.14,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05615,Rionegro,2026-11,distancia_ondulado_sicetac_km,105.48,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05615,Rionegro,2026-11,distancia_plano_sicetac_km,194.89,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05615,Rionegro,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05615,Rionegro,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05631,Sabaneta,2021-01,tiempo_viaje_carga_mediana_rndc,27.72,horas,https://www.datos.gov.co/d/tfrd-amb4
+05631,Sabaneta,2021-01,tiempo_viaje_carga_p25_rndc,20.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+05631,Sabaneta,2021-01,tiempo_viaje_carga_promedio_rndc,39.59,horas,https://www.datos.gov.co/d/tfrd-amb4
+05631,Sabaneta,2021-01,viajes_observados_tiempos_rndc,675,viajes,https://www.datos.gov.co/d/tfrd-amb4
+05631,Sabaneta,2026-11,costo_peajes_cat1_autos_sicetac,105500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05631,Sabaneta,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,158500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+05631,Sabaneta,2026-11,distancia_carretera_sicetac_km,436.18,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05631,Sabaneta,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05631,Sabaneta,2026-11,distancia_montana_sicetac_km,76.26,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05631,Sabaneta,2026-11,distancia_ondulado_sicetac_km,114.77,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05631,Sabaneta,2026-11,distancia_plano_sicetac_km,225.15,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05631,Sabaneta,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+05631,Sabaneta,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08001,Barranquilla,2015,distancia_carretera_rndc_km,984.16,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+08001,Barranquilla,2021-01,tiempo_viaje_carga_mediana_rndc,46.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+08001,Barranquilla,2021-01,tiempo_viaje_carga_p25_rndc,30.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+08001,Barranquilla,2021-01,tiempo_viaje_carga_promedio_rndc,52.95,horas,https://www.datos.gov.co/d/tfrd-amb4
+08001,Barranquilla,2021-01,viajes_observados_tiempos_rndc,6756,viajes,https://www.datos.gov.co/d/tfrd-amb4
+08001,Barranquilla,2026-11,costo_peajes_cat1_autos_sicetac,215000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08001,Barranquilla,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,288800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08001,Barranquilla,2026-11,distancia_carretera_sicetac_km,997.12,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08001,Barranquilla,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08001,Barranquilla,2026-11,distancia_montana_sicetac_km,38.66,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08001,Barranquilla,2026-11,distancia_ondulado_sicetac_km,63.69,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08001,Barranquilla,2026-11,distancia_plano_sicetac_km,873.77,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08001,Barranquilla,2026-11,distancia_urbano_sicetac_km,21.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08001,Barranquilla,2026-11,numero_peajes_ruta_sicetac,14,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08296,Galapa,2021-01,tiempo_viaje_carga_mediana_rndc,46.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+08296,Galapa,2021-01,tiempo_viaje_carga_p25_rndc,25.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+08296,Galapa,2021-01,tiempo_viaje_carga_promedio_rndc,54.35,horas,https://www.datos.gov.co/d/tfrd-amb4
+08296,Galapa,2021-01,viajes_observados_tiempos_rndc,143,viajes,https://www.datos.gov.co/d/tfrd-amb4
+08296,Galapa,2026-11,costo_peajes_cat1_autos_sicetac,200300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08296,Galapa,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,269900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08296,Galapa,2026-11,distancia_carretera_sicetac_km,1010.58,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08296,Galapa,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08296,Galapa,2026-11,distancia_montana_sicetac_km,36.22,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08296,Galapa,2026-11,distancia_ondulado_sicetac_km,69.05,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08296,Galapa,2026-11,distancia_plano_sicetac_km,885.31,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08296,Galapa,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08296,Galapa,2026-11,numero_peajes_ruta_sicetac,13,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08433,Malambo,2021-01,tiempo_viaje_carga_mediana_rndc,46.83,horas,https://www.datos.gov.co/d/tfrd-amb4
+08433,Malambo,2021-01,tiempo_viaje_carga_p25_rndc,37.77,horas,https://www.datos.gov.co/d/tfrd-amb4
+08433,Malambo,2021-01,tiempo_viaje_carga_promedio_rndc,54.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+08433,Malambo,2021-01,viajes_observados_tiempos_rndc,518,viajes,https://www.datos.gov.co/d/tfrd-amb4
+08433,Malambo,2026-11,costo_peajes_cat1_autos_sicetac,200300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08433,Malambo,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,269900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08433,Malambo,2026-11,distancia_carretera_sicetac_km,1006.91,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08433,Malambo,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08433,Malambo,2026-11,distancia_montana_sicetac_km,36.22,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08433,Malambo,2026-11,distancia_ondulado_sicetac_km,68.58,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08433,Malambo,2026-11,distancia_plano_sicetac_km,882.11,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08433,Malambo,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08433,Malambo,2026-11,numero_peajes_ruta_sicetac,13,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08573,Puerto Colombia,2021-01,tiempo_viaje_carga_mediana_rndc,12.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+08573,Puerto Colombia,2021-01,tiempo_viaje_carga_p25_rndc,12.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+08573,Puerto Colombia,2021-01,tiempo_viaje_carga_promedio_rndc,33.57,horas,https://www.datos.gov.co/d/tfrd-amb4
+08573,Puerto Colombia,2021-01,viajes_observados_tiempos_rndc,23,viajes,https://www.datos.gov.co/d/tfrd-amb4
+08758,Soledad,2021-01,tiempo_viaje_carga_mediana_rndc,46.57,horas,https://www.datos.gov.co/d/tfrd-amb4
+08758,Soledad,2021-01,tiempo_viaje_carga_p25_rndc,31.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+08758,Soledad,2021-01,tiempo_viaje_carga_promedio_rndc,53.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+08758,Soledad,2021-01,viajes_observados_tiempos_rndc,331,viajes,https://www.datos.gov.co/d/tfrd-amb4
+08758,Soledad,2026-11,costo_peajes_cat1_autos_sicetac,200300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08758,Soledad,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,269900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+08758,Soledad,2026-11,distancia_carretera_sicetac_km,1003.54,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08758,Soledad,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08758,Soledad,2026-11,distancia_montana_sicetac_km,36.22,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08758,Soledad,2026-11,distancia_ondulado_sicetac_km,68.41,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08758,Soledad,2026-11,distancia_plano_sicetac_km,878.91,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08758,Soledad,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+08758,Soledad,2026-11,numero_peajes_ruta_sicetac,13,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+11001,"Bogotá, D.C.",2015,distancia_carretera_rndc_km,0.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+11001,"Bogotá, D.C.",2021-01,tiempo_viaje_carga_mediana_rndc,0.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+11001,"Bogotá, D.C.",2021-01,tiempo_viaje_carga_p25_rndc,0.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+11001,"Bogotá, D.C.",2021-01,tiempo_viaje_carga_promedio_rndc,0.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+11001,"Bogotá, D.C.",2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+11001,"Bogotá, D.C.",2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+11001,"Bogotá, D.C.",2026-11,distancia_carretera_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+11001,"Bogotá, D.C.",2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+11001,"Bogotá, D.C.",2026-11,distancia_montana_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+11001,"Bogotá, D.C.",2026-11,distancia_ondulado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+11001,"Bogotá, D.C.",2026-11,distancia_plano_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+11001,"Bogotá, D.C.",2026-11,distancia_urbano_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+11001,"Bogotá, D.C.",2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+13001,Cartagena de Indias,2015,distancia_carretera_rndc_km,978.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+13001,Cartagena de Indias,2021-01,tiempo_viaje_carga_mediana_rndc,55.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+13001,Cartagena de Indias,2021-01,tiempo_viaje_carga_p25_rndc,42.23,horas,https://www.datos.gov.co/d/tfrd-amb4
+13001,Cartagena de Indias,2021-01,tiempo_viaje_carga_promedio_rndc,63.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+13001,Cartagena de Indias,2021-01,viajes_observados_tiempos_rndc,10437,viajes,https://www.datos.gov.co/d/tfrd-amb4
+13001,Cartagena de Indias,2026-11,costo_peajes_cat1_autos_sicetac,197000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+13001,Cartagena de Indias,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,243600,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+13001,Cartagena de Indias,2026-11,distancia_carretera_sicetac_km,1060.80,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13001,Cartagena de Indias,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13001,Cartagena de Indias,2026-11,distancia_montana_sicetac_km,40.18,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13001,Cartagena de Indias,2026-11,distancia_ondulado_sicetac_km,78.67,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13001,Cartagena de Indias,2026-11,distancia_plano_sicetac_km,921.95,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13001,Cartagena de Indias,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13001,Cartagena de Indias,2026-11,numero_peajes_ruta_sicetac,14,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+13836,Turbaco,2015,distancia_carretera_rndc_km,967.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+13836,Turbaco,2021-01,tiempo_viaje_carga_mediana_rndc,89.72,horas,https://www.datos.gov.co/d/tfrd-amb4
+13836,Turbaco,2021-01,tiempo_viaje_carga_p25_rndc,64.60,horas,https://www.datos.gov.co/d/tfrd-amb4
+13836,Turbaco,2021-01,tiempo_viaje_carga_promedio_rndc,88.65,horas,https://www.datos.gov.co/d/tfrd-amb4
+13836,Turbaco,2021-01,viajes_observados_tiempos_rndc,220,viajes,https://www.datos.gov.co/d/tfrd-amb4
+13836,Turbaco,2026-11,costo_peajes_cat1_autos_sicetac,199800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+13836,Turbaco,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,250600,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+13836,Turbaco,2026-11,distancia_carretera_sicetac_km,1077.39,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13836,Turbaco,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13836,Turbaco,2026-11,distancia_montana_sicetac_km,38.56,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13836,Turbaco,2026-11,distancia_ondulado_sicetac_km,86.57,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13836,Turbaco,2026-11,distancia_plano_sicetac_km,932.26,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13836,Turbaco,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+13836,Turbaco,2026-11,numero_peajes_ruta_sicetac,14,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+17001,Manizales,2015,distancia_carretera_rndc_km,272.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+17001,Manizales,2021-01,tiempo_viaje_carga_mediana_rndc,32.20,horas,https://www.datos.gov.co/d/tfrd-amb4
+17001,Manizales,2021-01,tiempo_viaje_carga_p25_rndc,18.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+17001,Manizales,2021-01,tiempo_viaje_carga_promedio_rndc,38.80,horas,https://www.datos.gov.co/d/tfrd-amb4
+17001,Manizales,2021-01,viajes_observados_tiempos_rndc,1882,viajes,https://www.datos.gov.co/d/tfrd-amb4
+17001,Manizales,2026-11,costo_peajes_cat1_autos_sicetac,59700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+17001,Manizales,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,75700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+17001,Manizales,2026-11,distancia_carretera_sicetac_km,294.17,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17001,Manizales,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17001,Manizales,2026-11,distancia_montana_sicetac_km,84.06,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17001,Manizales,2026-11,distancia_ondulado_sicetac_km,93.79,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17001,Manizales,2026-11,distancia_plano_sicetac_km,96.32,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17001,Manizales,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17001,Manizales,2026-11,numero_peajes_ruta_sicetac,4,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+17174,Chinchiná,2015,distancia_carretera_rndc_km,289.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+17174,Chinchiná,2021-01,tiempo_viaje_carga_mediana_rndc,41.55,horas,https://www.datos.gov.co/d/tfrd-amb4
+17174,Chinchiná,2021-01,tiempo_viaje_carga_p25_rndc,21.95,horas,https://www.datos.gov.co/d/tfrd-amb4
+17174,Chinchiná,2021-01,tiempo_viaje_carga_promedio_rndc,53.38,horas,https://www.datos.gov.co/d/tfrd-amb4
+17174,Chinchiná,2021-01,viajes_observados_tiempos_rndc,115,viajes,https://www.datos.gov.co/d/tfrd-amb4
+17174,Chinchiná,2026-11,costo_peajes_cat1_autos_sicetac,75900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+17174,Chinchiná,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,95000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+17174,Chinchiná,2026-11,distancia_carretera_sicetac_km,320.43,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17174,Chinchiná,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17174,Chinchiná,2026-11,distancia_montana_sicetac_km,95.44,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17174,Chinchiná,2026-11,distancia_ondulado_sicetac_km,101.61,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17174,Chinchiná,2026-11,distancia_plano_sicetac_km,103.38,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17174,Chinchiná,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+17174,Chinchiná,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+17486,Neira,2021-01,tiempo_viaje_carga_mediana_rndc,24.18,horas,https://www.datos.gov.co/d/tfrd-amb4
+17486,Neira,2021-01,tiempo_viaje_carga_p25_rndc,23.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+17486,Neira,2021-01,tiempo_viaje_carga_promedio_rndc,35.64,horas,https://www.datos.gov.co/d/tfrd-amb4
+17486,Neira,2021-01,viajes_observados_tiempos_rndc,14,viajes,https://www.datos.gov.co/d/tfrd-amb4
+17524,Palestina,2021-01,tiempo_viaje_carga_mediana_rndc,171.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+17524,Palestina,2021-01,tiempo_viaje_carga_p25_rndc,171.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+17524,Palestina,2021-01,tiempo_viaje_carga_promedio_rndc,150.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+17524,Palestina,2021-01,viajes_observados_tiempos_rndc,5,viajes,https://www.datos.gov.co/d/tfrd-amb4
+17873,Villamaría,2021-01,tiempo_viaje_carga_mediana_rndc,47.79,horas,https://www.datos.gov.co/d/tfrd-amb4
+17873,Villamaría,2021-01,tiempo_viaje_carga_p25_rndc,32.19,horas,https://www.datos.gov.co/d/tfrd-amb4
+17873,Villamaría,2021-01,tiempo_viaje_carga_promedio_rndc,54.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+17873,Villamaría,2021-01,viajes_observados_tiempos_rndc,12,viajes,https://www.datos.gov.co/d/tfrd-amb4
+19001,Popayán,2015,distancia_carretera_rndc_km,590.36,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+19001,Popayán,2021-01,tiempo_viaje_carga_mediana_rndc,39.85,horas,https://www.datos.gov.co/d/tfrd-amb4
+19001,Popayán,2021-01,tiempo_viaje_carga_p25_rndc,25.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+19001,Popayán,2021-01,tiempo_viaje_carga_promedio_rndc,47.86,horas,https://www.datos.gov.co/d/tfrd-amb4
+19001,Popayán,2021-01,viajes_observados_tiempos_rndc,415,viajes,https://www.datos.gov.co/d/tfrd-amb4
+19001,Popayán,2026-11,costo_peajes_cat1_autos_sicetac,146500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+19001,Popayán,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,173000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+19001,Popayán,2026-11,distancia_carretera_sicetac_km,565.89,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+19001,Popayán,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+19001,Popayán,2026-11,distancia_montana_sicetac_km,66.52,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+19001,Popayán,2026-11,distancia_ondulado_sicetac_km,88.20,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+19001,Popayán,2026-11,distancia_plano_sicetac_km,391.17,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+19001,Popayán,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+19001,Popayán,2026-11,numero_peajes_ruta_sicetac,10,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25001,Agua De Dios,2021-01,tiempo_viaje_carga_mediana_rndc,22.80,horas,https://www.datos.gov.co/d/tfrd-amb4
+25001,Agua De Dios,2021-01,tiempo_viaje_carga_p25_rndc,20.57,horas,https://www.datos.gov.co/d/tfrd-amb4
+25001,Agua De Dios,2021-01,tiempo_viaje_carga_promedio_rndc,23.74,horas,https://www.datos.gov.co/d/tfrd-amb4
+25001,Agua De Dios,2021-01,viajes_observados_tiempos_rndc,34,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25019,Albán,2015,distancia_carretera_rndc_km,40.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25019,Albán,2021-01,tiempo_viaje_carga_mediana_rndc,23.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25019,Albán,2021-01,tiempo_viaje_carga_p25_rndc,22.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25019,Albán,2021-01,tiempo_viaje_carga_promedio_rndc,35.94,horas,https://www.datos.gov.co/d/tfrd-amb4
+25019,Albán,2021-01,viajes_observados_tiempos_rndc,11,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25035,Anapoima,2021-01,tiempo_viaje_carga_mediana_rndc,27.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25035,Anapoima,2021-01,tiempo_viaje_carga_p25_rndc,22.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25035,Anapoima,2021-01,tiempo_viaje_carga_promedio_rndc,35.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+25035,Anapoima,2021-01,viajes_observados_tiempos_rndc,162,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25035,Anapoima,2026-11,costo_peajes_cat1_autos_sicetac,35700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25035,Anapoima,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,41400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25035,Anapoima,2026-11,distancia_carretera_sicetac_km,81.83,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25035,Anapoima,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25035,Anapoima,2026-11,distancia_montana_sicetac_km,14.55,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25035,Anapoima,2026-11,distancia_ondulado_sicetac_km,25.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25035,Anapoima,2026-11,distancia_plano_sicetac_km,21.77,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25035,Anapoima,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25035,Anapoima,2026-11,numero_peajes_ruta_sicetac,2,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25040,Anolaima,2021-01,tiempo_viaje_carga_mediana_rndc,23.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+25040,Anolaima,2021-01,tiempo_viaje_carga_p25_rndc,16.88,horas,https://www.datos.gov.co/d/tfrd-amb4
+25040,Anolaima,2021-01,tiempo_viaje_carga_promedio_rndc,36.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+25040,Anolaima,2021-01,viajes_observados_tiempos_rndc,53,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25053,Arbeláez,2021-01,tiempo_viaje_carga_mediana_rndc,22.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25053,Arbeláez,2021-01,tiempo_viaje_carga_p25_rndc,17.69,horas,https://www.datos.gov.co/d/tfrd-amb4
+25053,Arbeláez,2021-01,tiempo_viaje_carga_promedio_rndc,35.91,horas,https://www.datos.gov.co/d/tfrd-amb4
+25053,Arbeláez,2021-01,viajes_observados_tiempos_rndc,11,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25099,Bojacá,2021-01,tiempo_viaje_carga_mediana_rndc,20.33,horas,https://www.datos.gov.co/d/tfrd-amb4
+25099,Bojacá,2021-01,tiempo_viaje_carga_p25_rndc,16.41,horas,https://www.datos.gov.co/d/tfrd-amb4
+25099,Bojacá,2021-01,tiempo_viaje_carga_promedio_rndc,26.37,horas,https://www.datos.gov.co/d/tfrd-amb4
+25099,Bojacá,2021-01,viajes_observados_tiempos_rndc,39,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25120,Cabrera,2021-01,tiempo_viaje_carga_mediana_rndc,22.54,horas,https://www.datos.gov.co/d/tfrd-amb4
+25120,Cabrera,2021-01,tiempo_viaje_carga_p25_rndc,17.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+25120,Cabrera,2021-01,tiempo_viaje_carga_promedio_rndc,55.18,horas,https://www.datos.gov.co/d/tfrd-amb4
+25120,Cabrera,2021-01,viajes_observados_tiempos_rndc,6,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25123,Cachipay,2021-01,tiempo_viaje_carga_mediana_rndc,35.73,horas,https://www.datos.gov.co/d/tfrd-amb4
+25123,Cachipay,2021-01,tiempo_viaje_carga_p25_rndc,16.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+25123,Cachipay,2021-01,tiempo_viaje_carga_promedio_rndc,55.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+25123,Cachipay,2021-01,viajes_observados_tiempos_rndc,29,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25126,Cajicá,2015,distancia_carretera_rndc_km,13.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25126,Cajicá,2021-01,tiempo_viaje_carga_mediana_rndc,16.95,horas,https://www.datos.gov.co/d/tfrd-amb4
+25126,Cajicá,2021-01,tiempo_viaje_carga_p25_rndc,9.43,horas,https://www.datos.gov.co/d/tfrd-amb4
+25126,Cajicá,2021-01,tiempo_viaje_carga_promedio_rndc,22.47,horas,https://www.datos.gov.co/d/tfrd-amb4
+25126,Cajicá,2021-01,viajes_observados_tiempos_rndc,1894,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25126,Cajicá,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25126,Cajicá,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25126,Cajicá,2026-11,distancia_carretera_sicetac_km,37.29,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25126,Cajicá,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25126,Cajicá,2026-11,distancia_montana_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25126,Cajicá,2026-11,distancia_ondulado_sicetac_km,0.55,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25126,Cajicá,2026-11,distancia_plano_sicetac_km,16.74,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25126,Cajicá,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25126,Cajicá,2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25148,Caparrapí,2021-01,tiempo_viaje_carga_mediana_rndc,17.26,horas,https://www.datos.gov.co/d/tfrd-amb4
+25148,Caparrapí,2021-01,tiempo_viaje_carga_p25_rndc,16.89,horas,https://www.datos.gov.co/d/tfrd-amb4
+25148,Caparrapí,2021-01,tiempo_viaje_carga_promedio_rndc,26.39,horas,https://www.datos.gov.co/d/tfrd-amb4
+25148,Caparrapí,2021-01,viajes_observados_tiempos_rndc,20,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25151,Cáqueza,2015,distancia_carretera_rndc_km,50.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25151,Cáqueza,2021-01,tiempo_viaje_carga_mediana_rndc,14.16,horas,https://www.datos.gov.co/d/tfrd-amb4
+25151,Cáqueza,2021-01,tiempo_viaje_carga_p25_rndc,10.12,horas,https://www.datos.gov.co/d/tfrd-amb4
+25151,Cáqueza,2021-01,tiempo_viaje_carga_promedio_rndc,20.86,horas,https://www.datos.gov.co/d/tfrd-amb4
+25151,Cáqueza,2021-01,viajes_observados_tiempos_rndc,58,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25151,Cáqueza,2026-11,costo_peajes_cat1_autos_sicetac,20800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25151,Cáqueza,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,61400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25151,Cáqueza,2026-11,distancia_carretera_sicetac_km,54.62,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25151,Cáqueza,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25151,Cáqueza,2026-11,distancia_montana_sicetac_km,14.46,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25151,Cáqueza,2026-11,distancia_ondulado_sicetac_km,14.59,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25151,Cáqueza,2026-11,distancia_plano_sicetac_km,5.57,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25151,Cáqueza,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25151,Cáqueza,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25154,Carmen De Carupa,2021-01,tiempo_viaje_carga_mediana_rndc,23.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+25154,Carmen De Carupa,2021-01,tiempo_viaje_carga_p25_rndc,13.28,horas,https://www.datos.gov.co/d/tfrd-amb4
+25154,Carmen De Carupa,2021-01,tiempo_viaje_carga_promedio_rndc,25.34,horas,https://www.datos.gov.co/d/tfrd-amb4
+25154,Carmen De Carupa,2021-01,viajes_observados_tiempos_rndc,33,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25168,Chaguaní,2021-01,tiempo_viaje_carga_mediana_rndc,26.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25168,Chaguaní,2021-01,tiempo_viaje_carga_p25_rndc,17.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25168,Chaguaní,2021-01,tiempo_viaje_carga_promedio_rndc,32.49,horas,https://www.datos.gov.co/d/tfrd-amb4
+25168,Chaguaní,2021-01,viajes_observados_tiempos_rndc,33,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25175,Chía,2015,distancia_carretera_rndc_km,6.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25175,Chía,2021-01,tiempo_viaje_carga_mediana_rndc,21.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25175,Chía,2021-01,tiempo_viaje_carga_p25_rndc,9.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25175,Chía,2021-01,tiempo_viaje_carga_promedio_rndc,26.07,horas,https://www.datos.gov.co/d/tfrd-amb4
+25175,Chía,2021-01,viajes_observados_tiempos_rndc,1793,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25175,Chía,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25175,Chía,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25175,Chía,2026-11,distancia_carretera_sicetac_km,33.29,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25175,Chía,2026-11,distancia_despavimentado_sicetac_km,0.15,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25175,Chía,2026-11,distancia_montana_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25175,Chía,2026-11,distancia_ondulado_sicetac_km,0.66,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25175,Chía,2026-11,distancia_plano_sicetac_km,12.48,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25175,Chía,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25175,Chía,2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25178,Chipaque,2015,distancia_carretera_rndc_km,34.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25178,Chipaque,2021-01,tiempo_viaje_carga_mediana_rndc,23.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+25178,Chipaque,2021-01,tiempo_viaje_carga_p25_rndc,12.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25178,Chipaque,2021-01,tiempo_viaje_carga_promedio_rndc,21.38,horas,https://www.datos.gov.co/d/tfrd-amb4
+25178,Chipaque,2021-01,viajes_observados_tiempos_rndc,44,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25181,Choachí,2021-01,tiempo_viaje_carga_mediana_rndc,15.62,horas,https://www.datos.gov.co/d/tfrd-amb4
+25181,Choachí,2021-01,tiempo_viaje_carga_p25_rndc,9.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25181,Choachí,2021-01,tiempo_viaje_carga_promedio_rndc,22.91,horas,https://www.datos.gov.co/d/tfrd-amb4
+25181,Choachí,2021-01,viajes_observados_tiempos_rndc,61,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25183,Chocontá,2015,distancia_carretera_rndc_km,105.09,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25183,Chocontá,2021-01,tiempo_viaje_carga_mediana_rndc,26.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25183,Chocontá,2021-01,tiempo_viaje_carga_p25_rndc,15.84,horas,https://www.datos.gov.co/d/tfrd-amb4
+25183,Chocontá,2021-01,tiempo_viaje_carga_promedio_rndc,33.97,horas,https://www.datos.gov.co/d/tfrd-amb4
+25183,Chocontá,2021-01,viajes_observados_tiempos_rndc,63,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25183,Chocontá,2026-11,costo_peajes_cat1_autos_sicetac,12400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25183,Chocontá,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,13700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25183,Chocontá,2026-11,distancia_carretera_sicetac_km,87.98,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25183,Chocontá,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25183,Chocontá,2026-11,distancia_montana_sicetac_km,4.73,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25183,Chocontá,2026-11,distancia_ondulado_sicetac_km,8.01,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25183,Chocontá,2026-11,distancia_plano_sicetac_km,55.24,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25183,Chocontá,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25183,Chocontá,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25200,Cogua,2021-01,tiempo_viaje_carga_mediana_rndc,10.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25200,Cogua,2021-01,tiempo_viaje_carga_p25_rndc,4.99,horas,https://www.datos.gov.co/d/tfrd-amb4
+25200,Cogua,2021-01,tiempo_viaje_carga_promedio_rndc,15.26,horas,https://www.datos.gov.co/d/tfrd-amb4
+25200,Cogua,2021-01,viajes_observados_tiempos_rndc,274,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25200,Cogua,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25200,Cogua,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25200,Cogua,2026-11,distancia_carretera_sicetac_km,56.94,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25200,Cogua,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25200,Cogua,2026-11,distancia_montana_sicetac_km,0.48,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25200,Cogua,2026-11,distancia_ondulado_sicetac_km,2.28,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25200,Cogua,2026-11,distancia_plano_sicetac_km,34.18,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25200,Cogua,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25200,Cogua,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25214,Cota,2015,distancia_carretera_rndc_km,15.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25214,Cota,2021-01,tiempo_viaje_carga_mediana_rndc,25.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+25214,Cota,2021-01,tiempo_viaje_carga_p25_rndc,21.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25214,Cota,2021-01,tiempo_viaje_carga_promedio_rndc,35.63,horas,https://www.datos.gov.co/d/tfrd-amb4
+25214,Cota,2021-01,viajes_observados_tiempos_rndc,6293,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25214,Cota,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25214,Cota,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25214,Cota,2026-11,distancia_carretera_sicetac_km,18.98,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25214,Cota,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25214,Cota,2026-11,distancia_montana_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25214,Cota,2026-11,distancia_ondulado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25214,Cota,2026-11,distancia_plano_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25214,Cota,2026-11,distancia_urbano_sicetac_km,18.98,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25214,Cota,2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25224,Cucunubá,2021-01,tiempo_viaje_carga_mediana_rndc,23.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25224,Cucunubá,2021-01,tiempo_viaje_carga_p25_rndc,18.18,horas,https://www.datos.gov.co/d/tfrd-amb4
+25224,Cucunubá,2021-01,tiempo_viaje_carga_promedio_rndc,37.29,horas,https://www.datos.gov.co/d/tfrd-amb4
+25224,Cucunubá,2021-01,viajes_observados_tiempos_rndc,15,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25245,El Colegio,2021-01,tiempo_viaje_carga_mediana_rndc,14.66,horas,https://www.datos.gov.co/d/tfrd-amb4
+25245,El Colegio,2021-01,tiempo_viaje_carga_p25_rndc,10.64,horas,https://www.datos.gov.co/d/tfrd-amb4
+25245,El Colegio,2021-01,tiempo_viaje_carga_promedio_rndc,24.48,horas,https://www.datos.gov.co/d/tfrd-amb4
+25245,El Colegio,2021-01,viajes_observados_tiempos_rndc,30,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25258,El Peñón,2021-01,tiempo_viaje_carga_mediana_rndc,27.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25258,El Peñón,2021-01,tiempo_viaje_carga_p25_rndc,27.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25258,El Peñón,2021-01,tiempo_viaje_carga_promedio_rndc,25.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25258,El Peñón,2021-01,viajes_observados_tiempos_rndc,12,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25260,El Rosal,2021-01,tiempo_viaje_carga_mediana_rndc,10.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25260,El Rosal,2021-01,tiempo_viaje_carga_p25_rndc,6.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25260,El Rosal,2021-01,tiempo_viaje_carga_promedio_rndc,28.72,horas,https://www.datos.gov.co/d/tfrd-amb4
+25260,El Rosal,2021-01,viajes_observados_tiempos_rndc,225,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25260,El Rosal,2026-11,costo_peajes_cat1_autos_sicetac,15300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25260,El Rosal,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,21800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25260,El Rosal,2026-11,distancia_carretera_sicetac_km,35.99,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25260,El Rosal,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25260,El Rosal,2026-11,distancia_montana_sicetac_km,0.96,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25260,El Rosal,2026-11,distancia_ondulado_sicetac_km,1.49,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25260,El Rosal,2026-11,distancia_plano_sicetac_km,13.54,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25260,El Rosal,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25260,El Rosal,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25269,Facatativá,2015,distancia_carretera_rndc_km,25.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25269,Facatativá,2021-01,tiempo_viaje_carga_mediana_rndc,18.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25269,Facatativá,2021-01,tiempo_viaje_carga_p25_rndc,6.47,horas,https://www.datos.gov.co/d/tfrd-amb4
+25269,Facatativá,2021-01,tiempo_viaje_carga_promedio_rndc,23.42,horas,https://www.datos.gov.co/d/tfrd-amb4
+25269,Facatativá,2021-01,viajes_observados_tiempos_rndc,1815,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25269,Facatativá,2026-11,costo_peajes_cat1_autos_sicetac,12400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25269,Facatativá,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,18500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25269,Facatativá,2026-11,distancia_carretera_sicetac_km,42.13,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25269,Facatativá,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25269,Facatativá,2026-11,distancia_montana_sicetac_km,0.11,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25269,Facatativá,2026-11,distancia_ondulado_sicetac_km,1.32,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25269,Facatativá,2026-11,distancia_plano_sicetac_km,20.70,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25269,Facatativá,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25269,Facatativá,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25279,Fómeque,2021-01,tiempo_viaje_carga_mediana_rndc,20.41,horas,https://www.datos.gov.co/d/tfrd-amb4
+25279,Fómeque,2021-01,tiempo_viaje_carga_p25_rndc,13.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25279,Fómeque,2021-01,tiempo_viaje_carga_promedio_rndc,40.13,horas,https://www.datos.gov.co/d/tfrd-amb4
+25279,Fómeque,2021-01,viajes_observados_tiempos_rndc,26,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25281,Fosca,2021-01,tiempo_viaje_carga_mediana_rndc,20.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+25281,Fosca,2021-01,tiempo_viaje_carga_p25_rndc,6.76,horas,https://www.datos.gov.co/d/tfrd-amb4
+25281,Fosca,2021-01,tiempo_viaje_carga_promedio_rndc,26.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25281,Fosca,2021-01,viajes_observados_tiempos_rndc,31,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25286,Funza,2015,distancia_carretera_rndc_km,23.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25286,Funza,2021-01,tiempo_viaje_carga_mediana_rndc,11.93,horas,https://www.datos.gov.co/d/tfrd-amb4
+25286,Funza,2021-01,tiempo_viaje_carga_p25_rndc,5.13,horas,https://www.datos.gov.co/d/tfrd-amb4
+25286,Funza,2021-01,tiempo_viaje_carga_promedio_rndc,21.37,horas,https://www.datos.gov.co/d/tfrd-amb4
+25286,Funza,2021-01,viajes_observados_tiempos_rndc,16761,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25286,Funza,2026-11,costo_peajes_cat1_autos_sicetac,12400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25286,Funza,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,18500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25286,Funza,2026-11,distancia_carretera_sicetac_km,19.46,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25286,Funza,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25286,Funza,2026-11,distancia_montana_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25286,Funza,2026-11,distancia_ondulado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25286,Funza,2026-11,distancia_plano_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25286,Funza,2026-11,distancia_urbano_sicetac_km,19.46,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25286,Funza,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25288,Fúquene,2021-01,tiempo_viaje_carga_mediana_rndc,22.48,horas,https://www.datos.gov.co/d/tfrd-amb4
+25288,Fúquene,2021-01,tiempo_viaje_carga_p25_rndc,17.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25288,Fúquene,2021-01,tiempo_viaje_carga_promedio_rndc,24.69,horas,https://www.datos.gov.co/d/tfrd-amb4
+25288,Fúquene,2021-01,viajes_observados_tiempos_rndc,17,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25290,Fusagasugá,2021-01,tiempo_viaje_carga_mediana_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25290,Fusagasugá,2021-01,tiempo_viaje_carga_p25_rndc,13.32,horas,https://www.datos.gov.co/d/tfrd-amb4
+25290,Fusagasugá,2021-01,tiempo_viaje_carga_promedio_rndc,31.74,horas,https://www.datos.gov.co/d/tfrd-amb4
+25290,Fusagasugá,2021-01,viajes_observados_tiempos_rndc,485,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25290,Fusagasugá,2026-11,costo_peajes_cat1_autos_sicetac,16100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25290,Fusagasugá,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,17900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25290,Fusagasugá,2026-11,distancia_carretera_sicetac_km,68.12,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25290,Fusagasugá,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25290,Fusagasugá,2026-11,distancia_montana_sicetac_km,15.11,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25290,Fusagasugá,2026-11,distancia_ondulado_sicetac_km,16.72,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25290,Fusagasugá,2026-11,distancia_plano_sicetac_km,16.29,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25290,Fusagasugá,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25290,Fusagasugá,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25293,Gachalá,2021-01,tiempo_viaje_carga_mediana_rndc,26.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25293,Gachalá,2021-01,tiempo_viaje_carga_p25_rndc,2.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25293,Gachalá,2021-01,tiempo_viaje_carga_promedio_rndc,25.62,horas,https://www.datos.gov.co/d/tfrd-amb4
+25293,Gachalá,2021-01,viajes_observados_tiempos_rndc,29,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25295,Gachancipá,2015,distancia_carretera_rndc_km,77.37,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25295,Gachancipá,2021-01,tiempo_viaje_carga_mediana_rndc,6.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25295,Gachancipá,2021-01,tiempo_viaje_carga_p25_rndc,4.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25295,Gachancipá,2021-01,tiempo_viaje_carga_promedio_rndc,11.34,horas,https://www.datos.gov.co/d/tfrd-amb4
+25295,Gachancipá,2021-01,viajes_observados_tiempos_rndc,1951,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25295,Gachancipá,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25295,Gachancipá,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25295,Gachancipá,2026-11,distancia_carretera_sicetac_km,54.17,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25295,Gachancipá,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25295,Gachancipá,2026-11,distancia_montana_sicetac_km,0.19,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25295,Gachancipá,2026-11,distancia_ondulado_sicetac_km,1.62,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25295,Gachancipá,2026-11,distancia_plano_sicetac_km,32.36,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25295,Gachancipá,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25295,Gachancipá,2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25297,Gachetá,2021-01,tiempo_viaje_carga_mediana_rndc,27.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25297,Gachetá,2021-01,tiempo_viaje_carga_p25_rndc,11.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25297,Gachetá,2021-01,tiempo_viaje_carga_promedio_rndc,28.41,horas,https://www.datos.gov.co/d/tfrd-amb4
+25297,Gachetá,2021-01,viajes_observados_tiempos_rndc,47,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25299,Gama,2021-01,tiempo_viaje_carga_mediana_rndc,25.39,horas,https://www.datos.gov.co/d/tfrd-amb4
+25299,Gama,2021-01,tiempo_viaje_carga_p25_rndc,20.57,horas,https://www.datos.gov.co/d/tfrd-amb4
+25299,Gama,2021-01,tiempo_viaje_carga_promedio_rndc,25.39,horas,https://www.datos.gov.co/d/tfrd-amb4
+25299,Gama,2021-01,viajes_observados_tiempos_rndc,2,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25307,Girardot,2015,distancia_carretera_rndc_km,133.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25307,Girardot,2021-01,tiempo_viaje_carga_mediana_rndc,27.13,horas,https://www.datos.gov.co/d/tfrd-amb4
+25307,Girardot,2021-01,tiempo_viaje_carga_p25_rndc,16.86,horas,https://www.datos.gov.co/d/tfrd-amb4
+25307,Girardot,2021-01,tiempo_viaje_carga_promedio_rndc,34.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25307,Girardot,2021-01,viajes_observados_tiempos_rndc,1130,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25307,Girardot,2026-11,costo_peajes_cat1_autos_sicetac,32200,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25307,Girardot,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,35800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25307,Girardot,2026-11,distancia_carretera_sicetac_km,136.14,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25307,Girardot,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25307,Girardot,2026-11,distancia_montana_sicetac_km,19.62,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25307,Girardot,2026-11,distancia_ondulado_sicetac_km,32.31,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25307,Girardot,2026-11,distancia_plano_sicetac_km,64.21,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25307,Girardot,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25307,Girardot,2026-11,numero_peajes_ruta_sicetac,2,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25312,Granada,2015,distancia_carretera_rndc_km,26.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25312,Granada,2021-01,tiempo_viaje_carga_mediana_rndc,46.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25312,Granada,2021-01,tiempo_viaje_carga_p25_rndc,34.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25312,Granada,2021-01,tiempo_viaje_carga_promedio_rndc,46.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25312,Granada,2021-01,viajes_observados_tiempos_rndc,2,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25317,Guachetá,2015,distancia_carretera_rndc_km,101.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25317,Guachetá,2021-01,tiempo_viaje_carga_mediana_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25317,Guachetá,2021-01,tiempo_viaje_carga_p25_rndc,14.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25317,Guachetá,2021-01,tiempo_viaje_carga_promedio_rndc,36.66,horas,https://www.datos.gov.co/d/tfrd-amb4
+25317,Guachetá,2021-01,viajes_observados_tiempos_rndc,15,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25320,Guaduas,2015,distancia_carretera_rndc_km,132.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25320,Guaduas,2021-01,tiempo_viaje_carga_mediana_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25320,Guaduas,2021-01,tiempo_viaje_carga_p25_rndc,21.80,horas,https://www.datos.gov.co/d/tfrd-amb4
+25320,Guaduas,2021-01,tiempo_viaje_carga_promedio_rndc,24.88,horas,https://www.datos.gov.co/d/tfrd-amb4
+25320,Guaduas,2021-01,viajes_observados_tiempos_rndc,258,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25320,Guaduas,2026-11,costo_peajes_cat1_autos_sicetac,29500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25320,Guaduas,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,40200,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25320,Guaduas,2026-11,distancia_carretera_sicetac_km,126.52,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25320,Guaduas,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25320,Guaduas,2026-11,distancia_montana_sicetac_km,24.92,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25320,Guaduas,2026-11,distancia_ondulado_sicetac_km,38.04,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25320,Guaduas,2026-11,distancia_plano_sicetac_km,43.56,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25320,Guaduas,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25320,Guaduas,2026-11,numero_peajes_ruta_sicetac,2,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25322,Guasca,2021-01,tiempo_viaje_carga_mediana_rndc,12.90,horas,https://www.datos.gov.co/d/tfrd-amb4
+25322,Guasca,2021-01,tiempo_viaje_carga_p25_rndc,10.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25322,Guasca,2021-01,tiempo_viaje_carga_promedio_rndc,24.96,horas,https://www.datos.gov.co/d/tfrd-amb4
+25322,Guasca,2021-01,viajes_observados_tiempos_rndc,64,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25322,Guasca,2026-11,costo_peajes_cat1_autos_sicetac,14800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25322,Guasca,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,23100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25322,Guasca,2026-11,distancia_carretera_sicetac_km,68.34,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25322,Guasca,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25322,Guasca,2026-11,distancia_montana_sicetac_km,2.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25322,Guasca,2026-11,distancia_ondulado_sicetac_km,5.20,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25322,Guasca,2026-11,distancia_plano_sicetac_km,41.14,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25322,Guasca,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25322,Guasca,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25326,Guatavita,2021-01,tiempo_viaje_carga_mediana_rndc,12.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25326,Guatavita,2021-01,tiempo_viaje_carga_p25_rndc,9.01,horas,https://www.datos.gov.co/d/tfrd-amb4
+25326,Guatavita,2021-01,tiempo_viaje_carga_promedio_rndc,21.83,horas,https://www.datos.gov.co/d/tfrd-amb4
+25326,Guatavita,2021-01,viajes_observados_tiempos_rndc,16,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25328,Guayabal De Síquima,2021-01,tiempo_viaje_carga_mediana_rndc,13.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25328,Guayabal De Síquima,2021-01,tiempo_viaje_carga_p25_rndc,11.43,horas,https://www.datos.gov.co/d/tfrd-amb4
+25328,Guayabal De Síquima,2021-01,tiempo_viaje_carga_promedio_rndc,15.39,horas,https://www.datos.gov.co/d/tfrd-amb4
+25328,Guayabal De Síquima,2021-01,viajes_observados_tiempos_rndc,3,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25335,Guayabetal,2015,distancia_carretera_rndc_km,84.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25335,Guayabetal,2021-01,tiempo_viaje_carga_mediana_rndc,3.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25335,Guayabetal,2021-01,tiempo_viaje_carga_p25_rndc,2.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25335,Guayabetal,2021-01,tiempo_viaje_carga_promedio_rndc,40.87,horas,https://www.datos.gov.co/d/tfrd-amb4
+25335,Guayabetal,2021-01,viajes_observados_tiempos_rndc,3,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25339,Gutiérrez,2021-01,tiempo_viaje_carga_mediana_rndc,15.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+25339,Gutiérrez,2021-01,tiempo_viaje_carga_p25_rndc,15.62,horas,https://www.datos.gov.co/d/tfrd-amb4
+25339,Gutiérrez,2021-01,tiempo_viaje_carga_promedio_rndc,19.03,horas,https://www.datos.gov.co/d/tfrd-amb4
+25339,Gutiérrez,2021-01,viajes_observados_tiempos_rndc,14,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25372,Junín,2021-01,tiempo_viaje_carga_mediana_rndc,19.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+25372,Junín,2021-01,tiempo_viaje_carga_p25_rndc,10.73,horas,https://www.datos.gov.co/d/tfrd-amb4
+25372,Junín,2021-01,tiempo_viaje_carga_promedio_rndc,18.98,horas,https://www.datos.gov.co/d/tfrd-amb4
+25372,Junín,2021-01,viajes_observados_tiempos_rndc,4,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25377,La Calera,2015,distancia_carretera_rndc_km,23.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25377,La Calera,2021-01,tiempo_viaje_carga_mediana_rndc,16.13,horas,https://www.datos.gov.co/d/tfrd-amb4
+25377,La Calera,2021-01,tiempo_viaje_carga_p25_rndc,3.85,horas,https://www.datos.gov.co/d/tfrd-amb4
+25377,La Calera,2021-01,tiempo_viaje_carga_promedio_rndc,23.17,horas,https://www.datos.gov.co/d/tfrd-amb4
+25377,La Calera,2021-01,viajes_observados_tiempos_rndc,902,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25377,La Calera,2026-11,costo_peajes_cat1_autos_sicetac,14800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25377,La Calera,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,23100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25377,La Calera,2026-11,distancia_carretera_sicetac_km,31.88,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25377,La Calera,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25377,La Calera,2026-11,distancia_montana_sicetac_km,7.42,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25377,La Calera,2026-11,distancia_ondulado_sicetac_km,4.45,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25377,La Calera,2026-11,distancia_plano_sicetac_km,0.01,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25377,La Calera,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25377,La Calera,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25386,La Mesa,2021-01,tiempo_viaje_carga_mediana_rndc,15.95,horas,https://www.datos.gov.co/d/tfrd-amb4
+25386,La Mesa,2021-01,tiempo_viaje_carga_p25_rndc,8.48,horas,https://www.datos.gov.co/d/tfrd-amb4
+25386,La Mesa,2021-01,tiempo_viaje_carga_promedio_rndc,23.88,horas,https://www.datos.gov.co/d/tfrd-amb4
+25386,La Mesa,2021-01,viajes_observados_tiempos_rndc,227,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25386,La Mesa,2026-11,costo_peajes_cat1_autos_sicetac,18500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25386,La Mesa,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,22100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25386,La Mesa,2026-11,distancia_carretera_sicetac_km,66.81,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25386,La Mesa,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25386,La Mesa,2026-11,distancia_montana_sicetac_km,9.97,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25386,La Mesa,2026-11,distancia_ondulado_sicetac_km,19.23,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25386,La Mesa,2026-11,distancia_plano_sicetac_km,17.61,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25386,La Mesa,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25386,La Mesa,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25394,La Palma,2021-01,tiempo_viaje_carga_mediana_rndc,23.60,horas,https://www.datos.gov.co/d/tfrd-amb4
+25394,La Palma,2021-01,tiempo_viaje_carga_p25_rndc,20.11,horas,https://www.datos.gov.co/d/tfrd-amb4
+25394,La Palma,2021-01,tiempo_viaje_carga_promedio_rndc,35.29,horas,https://www.datos.gov.co/d/tfrd-amb4
+25394,La Palma,2021-01,viajes_observados_tiempos_rndc,43,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25398,La Peña,2021-01,tiempo_viaje_carga_mediana_rndc,19.43,horas,https://www.datos.gov.co/d/tfrd-amb4
+25398,La Peña,2021-01,tiempo_viaje_carga_p25_rndc,15.58,horas,https://www.datos.gov.co/d/tfrd-amb4
+25398,La Peña,2021-01,tiempo_viaje_carga_promedio_rndc,41.18,horas,https://www.datos.gov.co/d/tfrd-amb4
+25398,La Peña,2021-01,viajes_observados_tiempos_rndc,35,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25402,La Vega,2021-01,tiempo_viaje_carga_mediana_rndc,24.93,horas,https://www.datos.gov.co/d/tfrd-amb4
+25402,La Vega,2021-01,tiempo_viaje_carga_p25_rndc,13.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25402,La Vega,2021-01,tiempo_viaje_carga_promedio_rndc,31.40,horas,https://www.datos.gov.co/d/tfrd-amb4
+25402,La Vega,2021-01,viajes_observados_tiempos_rndc,67,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25402,La Vega,2026-11,costo_peajes_cat1_autos_sicetac,15300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25402,La Vega,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,21800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25402,La Vega,2026-11,distancia_carretera_sicetac_km,66.33,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25402,La Vega,2026-11,distancia_despavimentado_sicetac_km,0.16,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25402,La Vega,2026-11,distancia_montana_sicetac_km,11.81,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25402,La Vega,2026-11,distancia_ondulado_sicetac_km,14.72,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25402,La Vega,2026-11,distancia_plano_sicetac_km,19.64,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25402,La Vega,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25402,La Vega,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25407,Lenguazaque,2021-01,tiempo_viaje_carga_mediana_rndc,22.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25407,Lenguazaque,2021-01,tiempo_viaje_carga_p25_rndc,22.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25407,Lenguazaque,2021-01,tiempo_viaje_carga_promedio_rndc,22.16,horas,https://www.datos.gov.co/d/tfrd-amb4
+25407,Lenguazaque,2021-01,viajes_observados_tiempos_rndc,16,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25426,Machetá,2015,distancia_carretera_rndc_km,144.22,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25426,Machetá,2021-01,tiempo_viaje_carga_mediana_rndc,17.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25426,Machetá,2021-01,tiempo_viaje_carga_p25_rndc,17.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25426,Machetá,2021-01,tiempo_viaje_carga_promedio_rndc,22.07,horas,https://www.datos.gov.co/d/tfrd-amb4
+25426,Machetá,2021-01,viajes_observados_tiempos_rndc,6,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25430,Madrid,2015,distancia_carretera_rndc_km,13.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25430,Madrid,2021-01,tiempo_viaje_carga_mediana_rndc,18.84,horas,https://www.datos.gov.co/d/tfrd-amb4
+25430,Madrid,2021-01,tiempo_viaje_carga_p25_rndc,8.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25430,Madrid,2021-01,tiempo_viaje_carga_promedio_rndc,28.01,horas,https://www.datos.gov.co/d/tfrd-amb4
+25430,Madrid,2021-01,viajes_observados_tiempos_rndc,3590,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25430,Madrid,2026-11,costo_peajes_cat1_autos_sicetac,12400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25430,Madrid,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,18500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25430,Madrid,2026-11,distancia_carretera_sicetac_km,23.99,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25430,Madrid,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25430,Madrid,2026-11,distancia_montana_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25430,Madrid,2026-11,distancia_ondulado_sicetac_km,0.39,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25430,Madrid,2026-11,distancia_plano_sicetac_km,3.60,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25430,Madrid,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25430,Madrid,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25436,Manta,2021-01,tiempo_viaje_carga_mediana_rndc,9.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25436,Manta,2021-01,tiempo_viaje_carga_p25_rndc,8.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25436,Manta,2021-01,tiempo_viaje_carga_promedio_rndc,12.10,horas,https://www.datos.gov.co/d/tfrd-amb4
+25436,Manta,2021-01,viajes_observados_tiempos_rndc,5,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25438,Medina,2021-01,tiempo_viaje_carga_mediana_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25438,Medina,2021-01,tiempo_viaje_carga_p25_rndc,8.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25438,Medina,2021-01,tiempo_viaje_carga_promedio_rndc,17.17,horas,https://www.datos.gov.co/d/tfrd-amb4
+25438,Medina,2021-01,viajes_observados_tiempos_rndc,5,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25473,Mosquera,2015,distancia_carretera_rndc_km,8.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25473,Mosquera,2021-01,tiempo_viaje_carga_mediana_rndc,23.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25473,Mosquera,2021-01,tiempo_viaje_carga_p25_rndc,5.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25473,Mosquera,2021-01,tiempo_viaje_carga_promedio_rndc,28.23,horas,https://www.datos.gov.co/d/tfrd-amb4
+25473,Mosquera,2021-01,viajes_observados_tiempos_rndc,3366,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25473,Mosquera,2026-11,costo_peajes_cat1_autos_sicetac,12400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25473,Mosquera,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,18500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25473,Mosquera,2026-11,distancia_carretera_sicetac_km,20.61,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25473,Mosquera,2026-11,distancia_despavimentado_sicetac_km,0.13,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25473,Mosquera,2026-11,distancia_montana_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25473,Mosquera,2026-11,distancia_ondulado_sicetac_km,0.38,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25473,Mosquera,2026-11,distancia_plano_sicetac_km,0.10,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25473,Mosquera,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25473,Mosquera,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25486,Nemocón,2021-01,tiempo_viaje_carga_mediana_rndc,4.42,horas,https://www.datos.gov.co/d/tfrd-amb4
+25486,Nemocón,2021-01,tiempo_viaje_carga_p25_rndc,2.75,horas,https://www.datos.gov.co/d/tfrd-amb4
+25486,Nemocón,2021-01,tiempo_viaje_carga_promedio_rndc,17.09,horas,https://www.datos.gov.co/d/tfrd-amb4
+25486,Nemocón,2021-01,viajes_observados_tiempos_rndc,128,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25486,Nemocón,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25486,Nemocón,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25486,Nemocón,2026-11,distancia_carretera_sicetac_km,65.55,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25486,Nemocón,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25486,Nemocón,2026-11,distancia_montana_sicetac_km,0.53,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25486,Nemocón,2026-11,distancia_ondulado_sicetac_km,2.68,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25486,Nemocón,2026-11,distancia_plano_sicetac_km,42.34,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25486,Nemocón,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25486,Nemocón,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25488,Nilo,2021-01,tiempo_viaje_carga_mediana_rndc,17.47,horas,https://www.datos.gov.co/d/tfrd-amb4
+25488,Nilo,2021-01,tiempo_viaje_carga_p25_rndc,11.82,horas,https://www.datos.gov.co/d/tfrd-amb4
+25488,Nilo,2021-01,tiempo_viaje_carga_promedio_rndc,17.59,horas,https://www.datos.gov.co/d/tfrd-amb4
+25488,Nilo,2021-01,viajes_observados_tiempos_rndc,9,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25489,Nimaima,2021-01,tiempo_viaje_carga_mediana_rndc,98.52,horas,https://www.datos.gov.co/d/tfrd-amb4
+25489,Nimaima,2021-01,tiempo_viaje_carga_p25_rndc,46.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25489,Nimaima,2021-01,tiempo_viaje_carga_promedio_rndc,103.53,horas,https://www.datos.gov.co/d/tfrd-amb4
+25489,Nimaima,2021-01,viajes_observados_tiempos_rndc,17,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25491,Nocaima,2021-01,tiempo_viaje_carga_mediana_rndc,13.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25491,Nocaima,2021-01,tiempo_viaje_carga_p25_rndc,13.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25491,Nocaima,2021-01,tiempo_viaje_carga_promedio_rndc,14.03,horas,https://www.datos.gov.co/d/tfrd-amb4
+25491,Nocaima,2021-01,viajes_observados_tiempos_rndc,4,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25506,Venecia,2021-01,tiempo_viaje_carga_mediana_rndc,13.46,horas,https://www.datos.gov.co/d/tfrd-amb4
+25506,Venecia,2021-01,tiempo_viaje_carga_p25_rndc,11.13,horas,https://www.datos.gov.co/d/tfrd-amb4
+25506,Venecia,2021-01,tiempo_viaje_carga_promedio_rndc,68.40,horas,https://www.datos.gov.co/d/tfrd-amb4
+25506,Venecia,2021-01,viajes_observados_tiempos_rndc,4,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25513,Pacho,2021-01,tiempo_viaje_carga_mediana_rndc,27.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25513,Pacho,2021-01,tiempo_viaje_carga_p25_rndc,13.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25513,Pacho,2021-01,tiempo_viaje_carga_promedio_rndc,29.46,horas,https://www.datos.gov.co/d/tfrd-amb4
+25513,Pacho,2021-01,viajes_observados_tiempos_rndc,113,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25513,Pacho,2026-11,costo_peajes_cat1_autos_sicetac,9200,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25513,Pacho,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,11300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25513,Pacho,2026-11,distancia_carretera_sicetac_km,91.07,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25513,Pacho,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25513,Pacho,2026-11,distancia_montana_sicetac_km,16.12,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25513,Pacho,2026-11,distancia_ondulado_sicetac_km,17.80,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25513,Pacho,2026-11,distancia_plano_sicetac_km,37.15,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25513,Pacho,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25513,Pacho,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25518,Paime,2021-01,tiempo_viaje_carga_mediana_rndc,19.30,horas,https://www.datos.gov.co/d/tfrd-amb4
+25518,Paime,2021-01,tiempo_viaje_carga_p25_rndc,19.30,horas,https://www.datos.gov.co/d/tfrd-amb4
+25518,Paime,2021-01,tiempo_viaje_carga_promedio_rndc,22.95,horas,https://www.datos.gov.co/d/tfrd-amb4
+25518,Paime,2021-01,viajes_observados_tiempos_rndc,9,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25524,Pandi,2021-01,tiempo_viaje_carga_mediana_rndc,53.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+25524,Pandi,2021-01,tiempo_viaje_carga_p25_rndc,23.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25524,Pandi,2021-01,tiempo_viaje_carga_promedio_rndc,54.82,horas,https://www.datos.gov.co/d/tfrd-amb4
+25524,Pandi,2021-01,viajes_observados_tiempos_rndc,5,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25530,Paratebueno,2015,distancia_carretera_rndc_km,162.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25530,Paratebueno,2021-01,tiempo_viaje_carga_mediana_rndc,19.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25530,Paratebueno,2021-01,tiempo_viaje_carga_p25_rndc,17.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25530,Paratebueno,2021-01,tiempo_viaje_carga_promedio_rndc,34.62,horas,https://www.datos.gov.co/d/tfrd-amb4
+25530,Paratebueno,2021-01,viajes_observados_tiempos_rndc,13,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25535,Pasca,2021-01,tiempo_viaje_carga_mediana_rndc,22.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25535,Pasca,2021-01,tiempo_viaje_carga_p25_rndc,20.05,horas,https://www.datos.gov.co/d/tfrd-amb4
+25535,Pasca,2021-01,tiempo_viaje_carga_promedio_rndc,43.64,horas,https://www.datos.gov.co/d/tfrd-amb4
+25535,Pasca,2021-01,viajes_observados_tiempos_rndc,7,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25572,Puerto Salgar,2015,distancia_carretera_rndc_km,170.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25572,Puerto Salgar,2021-01,tiempo_viaje_carga_mediana_rndc,19.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25572,Puerto Salgar,2021-01,tiempo_viaje_carga_p25_rndc,16.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25572,Puerto Salgar,2021-01,tiempo_viaje_carga_promedio_rndc,36.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+25572,Puerto Salgar,2021-01,viajes_observados_tiempos_rndc,49,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25580,Pulí,2021-01,tiempo_viaje_carga_mediana_rndc,20.98,horas,https://www.datos.gov.co/d/tfrd-amb4
+25580,Pulí,2021-01,tiempo_viaje_carga_p25_rndc,19.15,horas,https://www.datos.gov.co/d/tfrd-amb4
+25580,Pulí,2021-01,tiempo_viaje_carga_promedio_rndc,20.98,horas,https://www.datos.gov.co/d/tfrd-amb4
+25580,Pulí,2021-01,viajes_observados_tiempos_rndc,2,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25592,Quebradanegra,2021-01,tiempo_viaje_carga_mediana_rndc,18.42,horas,https://www.datos.gov.co/d/tfrd-amb4
+25592,Quebradanegra,2021-01,tiempo_viaje_carga_p25_rndc,16.17,horas,https://www.datos.gov.co/d/tfrd-amb4
+25592,Quebradanegra,2021-01,tiempo_viaje_carga_promedio_rndc,19.43,horas,https://www.datos.gov.co/d/tfrd-amb4
+25592,Quebradanegra,2021-01,viajes_observados_tiempos_rndc,14,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25594,Quetame,2015,distancia_carretera_rndc_km,68.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25594,Quetame,2021-01,tiempo_viaje_carga_mediana_rndc,15.91,horas,https://www.datos.gov.co/d/tfrd-amb4
+25594,Quetame,2021-01,tiempo_viaje_carga_p25_rndc,7.31,horas,https://www.datos.gov.co/d/tfrd-amb4
+25594,Quetame,2021-01,tiempo_viaje_carga_promedio_rndc,40.13,horas,https://www.datos.gov.co/d/tfrd-amb4
+25594,Quetame,2021-01,viajes_observados_tiempos_rndc,10,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25596,Quipile,2021-01,tiempo_viaje_carga_mediana_rndc,26.33,horas,https://www.datos.gov.co/d/tfrd-amb4
+25596,Quipile,2021-01,tiempo_viaje_carga_p25_rndc,23.48,horas,https://www.datos.gov.co/d/tfrd-amb4
+25596,Quipile,2021-01,tiempo_viaje_carga_promedio_rndc,24.57,horas,https://www.datos.gov.co/d/tfrd-amb4
+25596,Quipile,2021-01,viajes_observados_tiempos_rndc,3,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25599,Apulo,2021-01,tiempo_viaje_carga_mediana_rndc,27.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25599,Apulo,2021-01,tiempo_viaje_carga_p25_rndc,21.65,horas,https://www.datos.gov.co/d/tfrd-amb4
+25599,Apulo,2021-01,tiempo_viaje_carga_promedio_rndc,44.14,horas,https://www.datos.gov.co/d/tfrd-amb4
+25599,Apulo,2021-01,viajes_observados_tiempos_rndc,11,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25612,Ricaurte,2015,distancia_carretera_rndc_km,121.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25612,Ricaurte,2021-01,tiempo_viaje_carga_mediana_rndc,13.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+25612,Ricaurte,2021-01,tiempo_viaje_carga_p25_rndc,6.83,horas,https://www.datos.gov.co/d/tfrd-amb4
+25612,Ricaurte,2021-01,tiempo_viaje_carga_promedio_rndc,18.05,horas,https://www.datos.gov.co/d/tfrd-amb4
+25612,Ricaurte,2021-01,viajes_observados_tiempos_rndc,126,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25612,Ricaurte,2026-11,costo_peajes_cat1_autos_sicetac,32200,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25612,Ricaurte,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,35800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25612,Ricaurte,2026-11,distancia_carretera_sicetac_km,129.03,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25612,Ricaurte,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25612,Ricaurte,2026-11,distancia_montana_sicetac_km,19.21,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25612,Ricaurte,2026-11,distancia_ondulado_sicetac_km,32.20,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25612,Ricaurte,2026-11,distancia_plano_sicetac_km,57.62,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25612,Ricaurte,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25612,Ricaurte,2026-11,numero_peajes_ruta_sicetac,2,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25645,San Antonio Del Tequendama,2021-01,tiempo_viaje_carga_mediana_rndc,16.84,horas,https://www.datos.gov.co/d/tfrd-amb4
+25645,San Antonio Del Tequendama,2021-01,tiempo_viaje_carga_p25_rndc,15.42,horas,https://www.datos.gov.co/d/tfrd-amb4
+25645,San Antonio Del Tequendama,2021-01,tiempo_viaje_carga_promedio_rndc,16.84,horas,https://www.datos.gov.co/d/tfrd-amb4
+25645,San Antonio Del Tequendama,2021-01,viajes_observados_tiempos_rndc,2,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25649,San Bernardo,2021-01,tiempo_viaje_carga_mediana_rndc,23.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+25649,San Bernardo,2021-01,tiempo_viaje_carga_p25_rndc,23.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+25649,San Bernardo,2021-01,tiempo_viaje_carga_promedio_rndc,29.88,horas,https://www.datos.gov.co/d/tfrd-amb4
+25649,San Bernardo,2021-01,viajes_observados_tiempos_rndc,27,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25653,San Cayetano,2021-01,tiempo_viaje_carga_mediana_rndc,27.63,horas,https://www.datos.gov.co/d/tfrd-amb4
+25653,San Cayetano,2021-01,tiempo_viaje_carga_p25_rndc,27.63,horas,https://www.datos.gov.co/d/tfrd-amb4
+25653,San Cayetano,2021-01,tiempo_viaje_carga_promedio_rndc,27.63,horas,https://www.datos.gov.co/d/tfrd-amb4
+25653,San Cayetano,2021-01,viajes_observados_tiempos_rndc,1,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25658,San Francisco,2021-01,tiempo_viaje_carga_mediana_rndc,14.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25658,San Francisco,2021-01,tiempo_viaje_carga_p25_rndc,5.05,horas,https://www.datos.gov.co/d/tfrd-amb4
+25658,San Francisco,2021-01,tiempo_viaje_carga_promedio_rndc,15.73,horas,https://www.datos.gov.co/d/tfrd-amb4
+25658,San Francisco,2021-01,viajes_observados_tiempos_rndc,13,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25662,San Juan De Rioseco,2021-01,tiempo_viaje_carga_mediana_rndc,16.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+25662,San Juan De Rioseco,2021-01,tiempo_viaje_carga_p25_rndc,13.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25662,San Juan De Rioseco,2021-01,tiempo_viaje_carga_promedio_rndc,32.61,horas,https://www.datos.gov.co/d/tfrd-amb4
+25662,San Juan De Rioseco,2021-01,viajes_observados_tiempos_rndc,17,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25718,Sasaima,2015,distancia_carretera_rndc_km,58.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25718,Sasaima,2021-01,tiempo_viaje_carga_mediana_rndc,45.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25718,Sasaima,2021-01,tiempo_viaje_carga_p25_rndc,45.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25718,Sasaima,2021-01,tiempo_viaje_carga_promedio_rndc,41.40,horas,https://www.datos.gov.co/d/tfrd-amb4
+25718,Sasaima,2021-01,viajes_observados_tiempos_rndc,77,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25718,Sasaima,2026-11,costo_peajes_cat1_autos_sicetac,32500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25718,Sasaima,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,46100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25718,Sasaima,2026-11,distancia_carretera_sicetac_km,74.70,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25718,Sasaima,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25718,Sasaima,2026-11,distancia_montana_sicetac_km,11.12,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25718,Sasaima,2026-11,distancia_ondulado_sicetac_km,15.80,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25718,Sasaima,2026-11,distancia_plano_sicetac_km,27.78,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25718,Sasaima,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25718,Sasaima,2026-11,numero_peajes_ruta_sicetac,2,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25736,Sesquilé,2015,distancia_carretera_rndc_km,86.74,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25736,Sesquilé,2021-01,tiempo_viaje_carga_mediana_rndc,16.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25736,Sesquilé,2021-01,tiempo_viaje_carga_p25_rndc,14.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25736,Sesquilé,2021-01,tiempo_viaje_carga_promedio_rndc,16.49,horas,https://www.datos.gov.co/d/tfrd-amb4
+25736,Sesquilé,2021-01,viajes_observados_tiempos_rndc,433,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25736,Sesquilé,2026-11,costo_peajes_cat1_autos_sicetac,12400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25736,Sesquilé,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,13700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25736,Sesquilé,2026-11,distancia_carretera_sicetac_km,67.27,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25736,Sesquilé,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25736,Sesquilé,2026-11,distancia_montana_sicetac_km,1.15,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25736,Sesquilé,2026-11,distancia_ondulado_sicetac_km,2.44,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25736,Sesquilé,2026-11,distancia_plano_sicetac_km,43.68,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25736,Sesquilé,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25736,Sesquilé,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25740,Sibaté,2021-01,tiempo_viaje_carga_mediana_rndc,23.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25740,Sibaté,2021-01,tiempo_viaje_carga_p25_rndc,8.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25740,Sibaté,2021-01,tiempo_viaje_carga_promedio_rndc,25.40,horas,https://www.datos.gov.co/d/tfrd-amb4
+25740,Sibaté,2021-01,viajes_observados_tiempos_rndc,563,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25740,Sibaté,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25740,Sibaté,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25740,Sibaté,2026-11,distancia_carretera_sicetac_km,29.09,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25740,Sibaté,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25740,Sibaté,2026-11,distancia_montana_sicetac_km,0.09,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25740,Sibaté,2026-11,distancia_ondulado_sicetac_km,1.23,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25740,Sibaté,2026-11,distancia_plano_sicetac_km,7.77,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25740,Sibaté,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25740,Sibaté,2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25743,Silvania,2015,distancia_carretera_rndc_km,45.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25743,Silvania,2021-01,tiempo_viaje_carga_mediana_rndc,24.89,horas,https://www.datos.gov.co/d/tfrd-amb4
+25743,Silvania,2021-01,tiempo_viaje_carga_p25_rndc,20.36,horas,https://www.datos.gov.co/d/tfrd-amb4
+25743,Silvania,2021-01,tiempo_viaje_carga_promedio_rndc,46.49,horas,https://www.datos.gov.co/d/tfrd-amb4
+25743,Silvania,2021-01,viajes_observados_tiempos_rndc,22,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25745,Simijaca,2021-01,tiempo_viaje_carga_mediana_rndc,15.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25745,Simijaca,2021-01,tiempo_viaje_carga_p25_rndc,10.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+25745,Simijaca,2021-01,tiempo_viaje_carga_promedio_rndc,28.29,horas,https://www.datos.gov.co/d/tfrd-amb4
+25745,Simijaca,2021-01,viajes_observados_tiempos_rndc,51,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25745,Simijaca,2026-11,costo_peajes_cat1_autos_sicetac,12700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25745,Simijaca,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,13600,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25745,Simijaca,2026-11,distancia_carretera_sicetac_km,130.93,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25745,Simijaca,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25745,Simijaca,2026-11,distancia_montana_sicetac_km,6.37,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25745,Simijaca,2026-11,distancia_ondulado_sicetac_km,17.61,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25745,Simijaca,2026-11,distancia_plano_sicetac_km,86.95,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25745,Simijaca,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25745,Simijaca,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25754,Soacha,2015,distancia_carretera_rndc_km,4.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25754,Soacha,2021-01,tiempo_viaje_carga_mediana_rndc,15.36,horas,https://www.datos.gov.co/d/tfrd-amb4
+25754,Soacha,2021-01,tiempo_viaje_carga_p25_rndc,5.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25754,Soacha,2021-01,tiempo_viaje_carga_promedio_rndc,26.80,horas,https://www.datos.gov.co/d/tfrd-amb4
+25754,Soacha,2021-01,viajes_observados_tiempos_rndc,1550,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25754,Soacha,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25754,Soacha,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25754,Soacha,2026-11,distancia_carretera_sicetac_km,16.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25754,Soacha,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25754,Soacha,2026-11,distancia_montana_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25754,Soacha,2026-11,distancia_ondulado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25754,Soacha,2026-11,distancia_plano_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25754,Soacha,2026-11,distancia_urbano_sicetac_km,16.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25754,Soacha,2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25758,Sopó,2015,distancia_carretera_rndc_km,36.36,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25758,Sopó,2021-01,tiempo_viaje_carga_mediana_rndc,12.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25758,Sopó,2021-01,tiempo_viaje_carga_p25_rndc,10.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25758,Sopó,2021-01,tiempo_viaje_carga_promedio_rndc,21.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+25758,Sopó,2021-01,viajes_observados_tiempos_rndc,993,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25758,Sopó,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25758,Sopó,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25758,Sopó,2026-11,distancia_carretera_sicetac_km,47.06,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25758,Sopó,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25758,Sopó,2026-11,distancia_montana_sicetac_km,0.09,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25758,Sopó,2026-11,distancia_ondulado_sicetac_km,1.25,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25758,Sopó,2026-11,distancia_plano_sicetac_km,25.72,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25758,Sopó,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25758,Sopó,2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25769,Subachoque,2021-01,tiempo_viaje_carga_mediana_rndc,15.80,horas,https://www.datos.gov.co/d/tfrd-amb4
+25769,Subachoque,2021-01,tiempo_viaje_carga_p25_rndc,12.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25769,Subachoque,2021-01,tiempo_viaje_carga_promedio_rndc,28.89,horas,https://www.datos.gov.co/d/tfrd-amb4
+25769,Subachoque,2021-01,viajes_observados_tiempos_rndc,207,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25769,Subachoque,2026-11,costo_peajes_cat1_autos_sicetac,15300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25769,Subachoque,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,21800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25769,Subachoque,2026-11,distancia_carretera_sicetac_km,42.95,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25769,Subachoque,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25769,Subachoque,2026-11,distancia_montana_sicetac_km,1.27,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25769,Subachoque,2026-11,distancia_ondulado_sicetac_km,3.42,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25769,Subachoque,2026-11,distancia_plano_sicetac_km,18.26,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25769,Subachoque,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25769,Subachoque,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25772,Suesca,2021-01,tiempo_viaje_carga_mediana_rndc,8.48,horas,https://www.datos.gov.co/d/tfrd-amb4
+25772,Suesca,2021-01,tiempo_viaje_carga_p25_rndc,3.26,horas,https://www.datos.gov.co/d/tfrd-amb4
+25772,Suesca,2021-01,tiempo_viaje_carga_promedio_rndc,17.64,horas,https://www.datos.gov.co/d/tfrd-amb4
+25772,Suesca,2021-01,viajes_observados_tiempos_rndc,171,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25772,Suesca,2026-11,costo_peajes_cat1_autos_sicetac,12400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25772,Suesca,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,13700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25772,Suesca,2026-11,distancia_carretera_sicetac_km,70.92,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25772,Suesca,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25772,Suesca,2026-11,distancia_montana_sicetac_km,0.94,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25772,Suesca,2026-11,distancia_ondulado_sicetac_km,2.45,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25772,Suesca,2026-11,distancia_plano_sicetac_km,47.53,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25772,Suesca,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25772,Suesca,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25777,Supatá,2021-01,tiempo_viaje_carga_mediana_rndc,13.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25777,Supatá,2021-01,tiempo_viaje_carga_p25_rndc,12.84,horas,https://www.datos.gov.co/d/tfrd-amb4
+25777,Supatá,2021-01,tiempo_viaje_carga_promedio_rndc,16.06,horas,https://www.datos.gov.co/d/tfrd-amb4
+25777,Supatá,2021-01,viajes_observados_tiempos_rndc,7,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25779,Susa,2015,distancia_carretera_rndc_km,93.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25779,Susa,2021-01,tiempo_viaje_carga_mediana_rndc,27.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25779,Susa,2021-01,tiempo_viaje_carga_p25_rndc,27.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25779,Susa,2021-01,tiempo_viaje_carga_promedio_rndc,66.69,horas,https://www.datos.gov.co/d/tfrd-amb4
+25779,Susa,2021-01,viajes_observados_tiempos_rndc,5,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25781,Sutatausa,2015,distancia_carretera_rndc_km,56.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25781,Sutatausa,2021-01,tiempo_viaje_carga_mediana_rndc,47.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25781,Sutatausa,2021-01,tiempo_viaje_carga_p25_rndc,47.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25781,Sutatausa,2021-01,tiempo_viaje_carga_promedio_rndc,47.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25781,Sutatausa,2021-01,viajes_observados_tiempos_rndc,1,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25785,Tabio,2021-01,tiempo_viaje_carga_mediana_rndc,8.82,horas,https://www.datos.gov.co/d/tfrd-amb4
+25785,Tabio,2021-01,tiempo_viaje_carga_p25_rndc,3.83,horas,https://www.datos.gov.co/d/tfrd-amb4
+25785,Tabio,2021-01,tiempo_viaje_carga_promedio_rndc,18.30,horas,https://www.datos.gov.co/d/tfrd-amb4
+25785,Tabio,2021-01,viajes_observados_tiempos_rndc,103,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25785,Tabio,2026-11,costo_peajes_cat1_autos_sicetac,15300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25785,Tabio,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,21800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25785,Tabio,2026-11,distancia_carretera_sicetac_km,45.30,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25785,Tabio,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25785,Tabio,2026-11,distancia_montana_sicetac_km,0.50,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25785,Tabio,2026-11,distancia_ondulado_sicetac_km,2.41,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25785,Tabio,2026-11,distancia_plano_sicetac_km,22.39,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25785,Tabio,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25785,Tabio,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25793,Tausa,2015,distancia_carretera_rndc_km,48.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25797,Tena,2021-01,tiempo_viaje_carga_mediana_rndc,18.27,horas,https://www.datos.gov.co/d/tfrd-amb4
+25797,Tena,2021-01,tiempo_viaje_carga_p25_rndc,14.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25797,Tena,2021-01,tiempo_viaje_carga_promedio_rndc,23.88,horas,https://www.datos.gov.co/d/tfrd-amb4
+25797,Tena,2021-01,viajes_observados_tiempos_rndc,4,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25799,Tenjo,2015,distancia_carretera_rndc_km,29.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25799,Tenjo,2021-01,tiempo_viaje_carga_mediana_rndc,4.97,horas,https://www.datos.gov.co/d/tfrd-amb4
+25799,Tenjo,2021-01,tiempo_viaje_carga_p25_rndc,2.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25799,Tenjo,2021-01,tiempo_viaje_carga_promedio_rndc,15.82,horas,https://www.datos.gov.co/d/tfrd-amb4
+25799,Tenjo,2021-01,viajes_observados_tiempos_rndc,3374,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25799,Tenjo,2026-11,costo_peajes_cat1_autos_sicetac,15300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25799,Tenjo,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,21800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25799,Tenjo,2026-11,distancia_carretera_sicetac_km,37.78,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25799,Tenjo,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25799,Tenjo,2026-11,distancia_montana_sicetac_km,0.50,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25799,Tenjo,2026-11,distancia_ondulado_sicetac_km,1.95,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25799,Tenjo,2026-11,distancia_plano_sicetac_km,15.33,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25799,Tenjo,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25799,Tenjo,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25805,Tibacuy,2021-01,tiempo_viaje_carga_mediana_rndc,21.93,horas,https://www.datos.gov.co/d/tfrd-amb4
+25805,Tibacuy,2021-01,tiempo_viaje_carga_p25_rndc,19.74,horas,https://www.datos.gov.co/d/tfrd-amb4
+25805,Tibacuy,2021-01,tiempo_viaje_carga_promedio_rndc,32.54,horas,https://www.datos.gov.co/d/tfrd-amb4
+25805,Tibacuy,2021-01,viajes_observados_tiempos_rndc,15,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25815,Tocaima,2021-01,tiempo_viaje_carga_mediana_rndc,14.94,horas,https://www.datos.gov.co/d/tfrd-amb4
+25815,Tocaima,2021-01,tiempo_viaje_carga_p25_rndc,9.52,horas,https://www.datos.gov.co/d/tfrd-amb4
+25815,Tocaima,2021-01,tiempo_viaje_carga_promedio_rndc,26.22,horas,https://www.datos.gov.co/d/tfrd-amb4
+25815,Tocaima,2021-01,viajes_observados_tiempos_rndc,46,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25817,Tocancipá,2015,distancia_carretera_rndc_km,71.18,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25817,Tocancipá,2021-01,tiempo_viaje_carga_mediana_rndc,16.83,horas,https://www.datos.gov.co/d/tfrd-amb4
+25817,Tocancipá,2021-01,tiempo_viaje_carga_p25_rndc,3.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25817,Tocancipá,2021-01,tiempo_viaje_carga_promedio_rndc,21.38,horas,https://www.datos.gov.co/d/tfrd-amb4
+25817,Tocancipá,2021-01,viajes_observados_tiempos_rndc,5687,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25817,Tocancipá,2026-11,costo_peajes_cat1_autos_sicetac,15200,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25817,Tocancipá,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,26400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25817,Tocancipá,2026-11,distancia_carretera_sicetac_km,45.81,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25817,Tocancipá,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25817,Tocancipá,2026-11,distancia_montana_sicetac_km,0.16,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25817,Tocancipá,2026-11,distancia_ondulado_sicetac_km,1.63,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25817,Tocancipá,2026-11,distancia_plano_sicetac_km,24.02,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25817,Tocancipá,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25817,Tocancipá,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25823,Topaipí,2021-01,tiempo_viaje_carga_mediana_rndc,47.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+25823,Topaipí,2021-01,tiempo_viaje_carga_p25_rndc,23.40,horas,https://www.datos.gov.co/d/tfrd-amb4
+25823,Topaipí,2021-01,tiempo_viaje_carga_promedio_rndc,43.10,horas,https://www.datos.gov.co/d/tfrd-amb4
+25823,Topaipí,2021-01,viajes_observados_tiempos_rndc,11,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25839,Ubalá,2021-01,tiempo_viaje_carga_mediana_rndc,18.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25839,Ubalá,2021-01,tiempo_viaje_carga_p25_rndc,5.03,horas,https://www.datos.gov.co/d/tfrd-amb4
+25839,Ubalá,2021-01,tiempo_viaje_carga_promedio_rndc,23.29,horas,https://www.datos.gov.co/d/tfrd-amb4
+25839,Ubalá,2021-01,viajes_observados_tiempos_rndc,26,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25841,Ubaque,2021-01,tiempo_viaje_carga_mediana_rndc,16.93,horas,https://www.datos.gov.co/d/tfrd-amb4
+25841,Ubaque,2021-01,tiempo_viaje_carga_p25_rndc,8.04,horas,https://www.datos.gov.co/d/tfrd-amb4
+25841,Ubaque,2021-01,tiempo_viaje_carga_promedio_rndc,16.93,horas,https://www.datos.gov.co/d/tfrd-amb4
+25841,Ubaque,2021-01,viajes_observados_tiempos_rndc,16,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25843,Villa de San Diego de Ubaté,2015,distancia_carretera_rndc_km,66.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25843,Villa de San Diego de Ubaté,2021-01,tiempo_viaje_carga_mediana_rndc,24.60,horas,https://www.datos.gov.co/d/tfrd-amb4
+25843,Villa de San Diego de Ubaté,2021-01,tiempo_viaje_carga_p25_rndc,16.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25843,Villa de San Diego de Ubaté,2021-01,tiempo_viaje_carga_promedio_rndc,34.87,horas,https://www.datos.gov.co/d/tfrd-amb4
+25843,Villa de San Diego de Ubaté,2021-01,viajes_observados_tiempos_rndc,284,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25843,Villa de San Diego de Ubaté,2026-11,costo_peajes_cat1_autos_sicetac,12700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25843,Villa de San Diego de Ubaté,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,13600,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25843,Villa de San Diego de Ubaté,2026-11,distancia_carretera_sicetac_km,91.72,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25843,Villa de San Diego de Ubaté,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25843,Villa de San Diego de Ubaté,2026-11,distancia_montana_sicetac_km,4.87,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25843,Villa de San Diego de Ubaté,2026-11,distancia_ondulado_sicetac_km,14.91,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25843,Villa de San Diego de Ubaté,2026-11,distancia_plano_sicetac_km,51.94,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25843,Villa de San Diego de Ubaté,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25843,Villa de San Diego de Ubaté,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25845,Une,2021-01,tiempo_viaje_carga_mediana_rndc,6.92,horas,https://www.datos.gov.co/d/tfrd-amb4
+25845,Une,2021-01,tiempo_viaje_carga_p25_rndc,5.78,horas,https://www.datos.gov.co/d/tfrd-amb4
+25845,Une,2021-01,tiempo_viaje_carga_promedio_rndc,8.74,horas,https://www.datos.gov.co/d/tfrd-amb4
+25845,Une,2021-01,viajes_observados_tiempos_rndc,183,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25845,Une,2026-11,costo_peajes_cat1_autos_sicetac,20800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25845,Une,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,61400,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25845,Une,2026-11,distancia_carretera_sicetac_km,53.18,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25845,Une,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25845,Une,2026-11,distancia_montana_sicetac_km,15.97,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25845,Une,2026-11,distancia_ondulado_sicetac_km,13.08,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25845,Une,2026-11,distancia_plano_sicetac_km,4.13,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25845,Une,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25845,Une,2026-11,numero_peajes_ruta_sicetac,1,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25851,Útica,2021-01,tiempo_viaje_carga_mediana_rndc,21.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25851,Útica,2021-01,tiempo_viaje_carga_p25_rndc,18.52,horas,https://www.datos.gov.co/d/tfrd-amb4
+25851,Útica,2021-01,tiempo_viaje_carga_promedio_rndc,31.57,horas,https://www.datos.gov.co/d/tfrd-amb4
+25851,Útica,2021-01,viajes_observados_tiempos_rndc,18,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25862,Vergara,2021-01,tiempo_viaje_carga_mediana_rndc,12.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+25862,Vergara,2021-01,tiempo_viaje_carga_p25_rndc,5.67,horas,https://www.datos.gov.co/d/tfrd-amb4
+25862,Vergara,2021-01,tiempo_viaje_carga_promedio_rndc,16.54,horas,https://www.datos.gov.co/d/tfrd-amb4
+25862,Vergara,2021-01,viajes_observados_tiempos_rndc,13,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25867,Vianí,2021-01,tiempo_viaje_carga_mediana_rndc,27.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25867,Vianí,2021-01,tiempo_viaje_carga_p25_rndc,23.84,horas,https://www.datos.gov.co/d/tfrd-amb4
+25867,Vianí,2021-01,tiempo_viaje_carga_promedio_rndc,48.73,horas,https://www.datos.gov.co/d/tfrd-amb4
+25867,Vianí,2021-01,viajes_observados_tiempos_rndc,23,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25871,Villagómez,2021-01,tiempo_viaje_carga_mediana_rndc,15.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25871,Villagómez,2021-01,tiempo_viaje_carga_p25_rndc,9.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25871,Villagómez,2021-01,tiempo_viaje_carga_promedio_rndc,15.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25871,Villagómez,2021-01,viajes_observados_tiempos_rndc,2,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25873,Villapinzón,2015,distancia_carretera_rndc_km,119.98,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25873,Villapinzón,2021-01,tiempo_viaje_carga_mediana_rndc,26.53,horas,https://www.datos.gov.co/d/tfrd-amb4
+25873,Villapinzón,2021-01,tiempo_viaje_carga_p25_rndc,22.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+25873,Villapinzón,2021-01,tiempo_viaje_carga_promedio_rndc,37.58,horas,https://www.datos.gov.co/d/tfrd-amb4
+25873,Villapinzón,2021-01,viajes_observados_tiempos_rndc,124,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25875,Villeta,2015,distancia_carretera_rndc_km,66.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25875,Villeta,2021-01,tiempo_viaje_carga_mediana_rndc,17.95,horas,https://www.datos.gov.co/d/tfrd-amb4
+25875,Villeta,2021-01,tiempo_viaje_carga_p25_rndc,11.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25875,Villeta,2021-01,tiempo_viaje_carga_promedio_rndc,26.87,horas,https://www.datos.gov.co/d/tfrd-amb4
+25875,Villeta,2021-01,viajes_observados_tiempos_rndc,278,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25875,Villeta,2026-11,costo_peajes_cat1_autos_sicetac,29500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25875,Villeta,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,40200,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25875,Villeta,2026-11,distancia_carretera_sicetac_km,95.44,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25875,Villeta,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25875,Villeta,2026-11,distancia_montana_sicetac_km,15.25,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25875,Villeta,2026-11,distancia_ondulado_sicetac_km,25.16,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25875,Villeta,2026-11,distancia_plano_sicetac_km,35.03,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25875,Villeta,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25875,Villeta,2026-11,numero_peajes_ruta_sicetac,2,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25878,Viotá,2021-01,tiempo_viaje_carga_mediana_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25878,Viotá,2021-01,tiempo_viaje_carga_p25_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25878,Viotá,2021-01,tiempo_viaje_carga_promedio_rndc,30.23,horas,https://www.datos.gov.co/d/tfrd-amb4
+25878,Viotá,2021-01,viajes_observados_tiempos_rndc,32,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25885,Yacopí,2021-01,tiempo_viaje_carga_mediana_rndc,21.88,horas,https://www.datos.gov.co/d/tfrd-amb4
+25885,Yacopí,2021-01,tiempo_viaje_carga_p25_rndc,17.18,horas,https://www.datos.gov.co/d/tfrd-amb4
+25885,Yacopí,2021-01,tiempo_viaje_carga_promedio_rndc,24.22,horas,https://www.datos.gov.co/d/tfrd-amb4
+25885,Yacopí,2021-01,viajes_observados_tiempos_rndc,40,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25899,Zipaquirá,2015,distancia_carretera_rndc_km,25.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+25899,Zipaquirá,2021-01,tiempo_viaje_carga_mediana_rndc,19.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25899,Zipaquirá,2021-01,tiempo_viaje_carga_p25_rndc,10.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+25899,Zipaquirá,2021-01,tiempo_viaje_carga_promedio_rndc,29.98,horas,https://www.datos.gov.co/d/tfrd-amb4
+25899,Zipaquirá,2021-01,viajes_observados_tiempos_rndc,1419,viajes,https://www.datos.gov.co/d/tfrd-amb4
+25899,Zipaquirá,2026-11,costo_peajes_cat1_autos_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25899,Zipaquirá,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,0,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+25899,Zipaquirá,2026-11,distancia_carretera_sicetac_km,50.92,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25899,Zipaquirá,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25899,Zipaquirá,2026-11,distancia_montana_sicetac_km,0.75,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25899,Zipaquirá,2026-11,distancia_ondulado_sicetac_km,1.58,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25899,Zipaquirá,2026-11,distancia_plano_sicetac_km,28.59,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25899,Zipaquirá,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+25899,Zipaquirá,2026-11,numero_peajes_ruta_sicetac,0,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+41001,Neiva,2015,distancia_carretera_rndc_km,342.63,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+41001,Neiva,2021-01,tiempo_viaje_carga_mediana_rndc,27.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+41001,Neiva,2021-01,tiempo_viaje_carga_p25_rndc,17.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+41001,Neiva,2021-01,tiempo_viaje_carga_promedio_rndc,43.04,horas,https://www.datos.gov.co/d/tfrd-amb4
+41001,Neiva,2021-01,viajes_observados_tiempos_rndc,2565,viajes,https://www.datos.gov.co/d/tfrd-amb4
+41001,Neiva,2026-11,costo_peajes_cat1_autos_sicetac,88900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+41001,Neiva,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,106000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+41001,Neiva,2026-11,distancia_carretera_sicetac_km,304.02,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+41001,Neiva,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+41001,Neiva,2026-11,distancia_montana_sicetac_km,19.53,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+41001,Neiva,2026-11,distancia_ondulado_sicetac_km,34.59,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+41001,Neiva,2026-11,distancia_plano_sicetac_km,229.90,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+41001,Neiva,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+41001,Neiva,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+50001,Villavicencio,2015,distancia_carretera_rndc_km,112.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+50001,Villavicencio,2021-01,tiempo_viaje_carga_mediana_rndc,24.14,horas,https://www.datos.gov.co/d/tfrd-amb4
+50001,Villavicencio,2021-01,tiempo_viaje_carga_p25_rndc,15.33,horas,https://www.datos.gov.co/d/tfrd-amb4
+50001,Villavicencio,2021-01,tiempo_viaje_carga_promedio_rndc,41.01,horas,https://www.datos.gov.co/d/tfrd-amb4
+50001,Villavicencio,2021-01,viajes_observados_tiempos_rndc,3572,viajes,https://www.datos.gov.co/d/tfrd-amb4
+50001,Villavicencio,2026-11,costo_peajes_cat1_autos_sicetac,67700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+50001,Villavicencio,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,164500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+50001,Villavicencio,2026-11,distancia_carretera_sicetac_km,116.23,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+50001,Villavicencio,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+50001,Villavicencio,2026-11,distancia_montana_sicetac_km,24.28,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+50001,Villavicencio,2026-11,distancia_ondulado_sicetac_km,33.48,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+50001,Villavicencio,2026-11,distancia_plano_sicetac_km,38.47,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+50001,Villavicencio,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+50001,Villavicencio,2026-11,numero_peajes_ruta_sicetac,3,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+52001,Pasto,2015,distancia_carretera_rndc_km,860.40,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+52001,Pasto,2021-01,tiempo_viaje_carga_mediana_rndc,45.23,horas,https://www.datos.gov.co/d/tfrd-amb4
+52001,Pasto,2021-01,tiempo_viaje_carga_p25_rndc,24.97,horas,https://www.datos.gov.co/d/tfrd-amb4
+52001,Pasto,2021-01,tiempo_viaje_carga_promedio_rndc,56.40,horas,https://www.datos.gov.co/d/tfrd-amb4
+52001,Pasto,2021-01,viajes_observados_tiempos_rndc,779,viajes,https://www.datos.gov.co/d/tfrd-amb4
+52001,Pasto,2026-11,costo_peajes_cat1_autos_sicetac,175100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+52001,Pasto,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,204200,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+52001,Pasto,2026-11,distancia_carretera_sicetac_km,820.13,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+52001,Pasto,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+52001,Pasto,2026-11,distancia_montana_sicetac_km,111.84,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+52001,Pasto,2026-11,distancia_ondulado_sicetac_km,170.38,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+52001,Pasto,2026-11,distancia_plano_sicetac_km,517.91,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+52001,Pasto,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+52001,Pasto,2026-11,numero_peajes_ruta_sicetac,12,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+54001,Cúcuta,2015,distancia_carretera_rndc_km,565.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+54001,Cúcuta,2021-01,tiempo_viaje_carga_mediana_rndc,48.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+54001,Cúcuta,2021-01,tiempo_viaje_carga_p25_rndc,27.68,horas,https://www.datos.gov.co/d/tfrd-amb4
+54001,Cúcuta,2021-01,tiempo_viaje_carga_promedio_rndc,66.14,horas,https://www.datos.gov.co/d/tfrd-amb4
+54001,Cúcuta,2021-01,viajes_observados_tiempos_rndc,2387,viajes,https://www.datos.gov.co/d/tfrd-amb4
+54001,Cúcuta,2026-11,costo_peajes_cat1_autos_sicetac,83700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+54001,Cúcuta,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,107900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+54001,Cúcuta,2026-11,distancia_carretera_sicetac_km,591.11,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54001,Cúcuta,2026-11,distancia_despavimentado_sicetac_km,25.84,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54001,Cúcuta,2026-11,distancia_montana_sicetac_km,40.55,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54001,Cúcuta,2026-11,distancia_ondulado_sicetac_km,220.11,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54001,Cúcuta,2026-11,distancia_plano_sicetac_km,284.61,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54001,Cúcuta,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54001,Cúcuta,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+54261,El Zulia,2021-01,tiempo_viaje_carga_mediana_rndc,76.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+54261,El Zulia,2021-01,tiempo_viaje_carga_p25_rndc,47.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+54261,El Zulia,2021-01,tiempo_viaje_carga_promedio_rndc,75.26,horas,https://www.datos.gov.co/d/tfrd-amb4
+54261,El Zulia,2021-01,viajes_observados_tiempos_rndc,25,viajes,https://www.datos.gov.co/d/tfrd-amb4
+54405,Los Patios,2015,distancia_carretera_rndc_km,561.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+54405,Los Patios,2021-01,tiempo_viaje_carga_mediana_rndc,46.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+54405,Los Patios,2021-01,tiempo_viaje_carga_p25_rndc,42.56,horas,https://www.datos.gov.co/d/tfrd-amb4
+54405,Los Patios,2021-01,tiempo_viaje_carga_promedio_rndc,61.86,horas,https://www.datos.gov.co/d/tfrd-amb4
+54405,Los Patios,2021-01,viajes_observados_tiempos_rndc,28,viajes,https://www.datos.gov.co/d/tfrd-amb4
+54405,Los Patios,2026-11,costo_peajes_cat1_autos_sicetac,107800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+54405,Los Patios,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,123000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+54405,Los Patios,2026-11,distancia_carretera_sicetac_km,599.91,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54405,Los Patios,2026-11,distancia_despavimentado_sicetac_km,12.40,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54405,Los Patios,2026-11,distancia_montana_sicetac_km,89.07,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54405,Los Patios,2026-11,distancia_ondulado_sicetac_km,170.78,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54405,Los Patios,2026-11,distancia_plano_sicetac_km,307.66,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54405,Los Patios,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+54405,Los Patios,2026-11,numero_peajes_ruta_sicetac,8,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+54553,Puerto Santander,2021-01,tiempo_viaje_carga_mediana_rndc,75.41,horas,https://www.datos.gov.co/d/tfrd-amb4
+54553,Puerto Santander,2021-01,tiempo_viaje_carga_p25_rndc,60.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+54553,Puerto Santander,2021-01,tiempo_viaje_carga_promedio_rndc,94.70,horas,https://www.datos.gov.co/d/tfrd-amb4
+54553,Puerto Santander,2021-01,viajes_observados_tiempos_rndc,4,viajes,https://www.datos.gov.co/d/tfrd-amb4
+54874,Villa del Rosario,2021-01,tiempo_viaje_carga_mediana_rndc,45.63,horas,https://www.datos.gov.co/d/tfrd-amb4
+54874,Villa del Rosario,2021-01,tiempo_viaje_carga_p25_rndc,43.15,horas,https://www.datos.gov.co/d/tfrd-amb4
+54874,Villa del Rosario,2021-01,tiempo_viaje_carga_promedio_rndc,60.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+54874,Villa del Rosario,2021-01,viajes_observados_tiempos_rndc,42,viajes,https://www.datos.gov.co/d/tfrd-amb4
+63001,Armenia,2015,distancia_carretera_rndc_km,291.95,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+63001,Armenia,2021-01,tiempo_viaje_carga_mediana_rndc,22.97,horas,https://www.datos.gov.co/d/tfrd-amb4
+63001,Armenia,2021-01,tiempo_viaje_carga_p25_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+63001,Armenia,2021-01,tiempo_viaje_carga_promedio_rndc,42.85,horas,https://www.datos.gov.co/d/tfrd-amb4
+63001,Armenia,2021-01,viajes_observados_tiempos_rndc,827,viajes,https://www.datos.gov.co/d/tfrd-amb4
+63001,Armenia,2026-11,costo_peajes_cat1_autos_sicetac,77100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+63001,Armenia,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,86700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+63001,Armenia,2026-11,distancia_carretera_sicetac_km,264.18,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63001,Armenia,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63001,Armenia,2026-11,distancia_montana_sicetac_km,49.13,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63001,Armenia,2026-11,distancia_ondulado_sicetac_km,52.54,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63001,Armenia,2026-11,distancia_plano_sicetac_km,142.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63001,Armenia,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63001,Armenia,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+63130,Calarcá,2015,distancia_carretera_rndc_km,288.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+63130,Calarcá,2021-01,tiempo_viaje_carga_mediana_rndc,38.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+63130,Calarcá,2021-01,tiempo_viaje_carga_p25_rndc,18.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+63130,Calarcá,2021-01,tiempo_viaje_carga_promedio_rndc,51.36,horas,https://www.datos.gov.co/d/tfrd-amb4
+63130,Calarcá,2021-01,viajes_observados_tiempos_rndc,33,viajes,https://www.datos.gov.co/d/tfrd-amb4
+63190,Circasia,2021-01,tiempo_viaje_carga_mediana_rndc,27.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+63190,Circasia,2021-01,tiempo_viaje_carga_p25_rndc,22.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+63190,Circasia,2021-01,tiempo_viaje_carga_promedio_rndc,39.97,horas,https://www.datos.gov.co/d/tfrd-amb4
+63190,Circasia,2021-01,viajes_observados_tiempos_rndc,3,viajes,https://www.datos.gov.co/d/tfrd-amb4
+63401,La Tebaida,2015,distancia_carretera_rndc_km,316.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+63401,La Tebaida,2021-01,tiempo_viaje_carga_mediana_rndc,34.12,horas,https://www.datos.gov.co/d/tfrd-amb4
+63401,La Tebaida,2021-01,tiempo_viaje_carga_p25_rndc,24.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+63401,La Tebaida,2021-01,tiempo_viaje_carga_promedio_rndc,64.99,horas,https://www.datos.gov.co/d/tfrd-amb4
+63401,La Tebaida,2021-01,viajes_observados_tiempos_rndc,340,viajes,https://www.datos.gov.co/d/tfrd-amb4
+63401,La Tebaida,2026-11,costo_peajes_cat1_autos_sicetac,77100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+63401,La Tebaida,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,86700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+63401,La Tebaida,2026-11,distancia_carretera_sicetac_km,280.56,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63401,La Tebaida,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63401,La Tebaida,2026-11,distancia_montana_sicetac_km,49.04,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63401,La Tebaida,2026-11,distancia_ondulado_sicetac_km,55.93,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63401,La Tebaida,2026-11,distancia_plano_sicetac_km,155.59,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63401,La Tebaida,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+63401,La Tebaida,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+63470,Montenegro,2015,distancia_carretera_rndc_km,304.91,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+63470,Montenegro,2021-01,tiempo_viaje_carga_mediana_rndc,32.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+63470,Montenegro,2021-01,tiempo_viaje_carga_p25_rndc,19.55,horas,https://www.datos.gov.co/d/tfrd-amb4
+63470,Montenegro,2021-01,tiempo_viaje_carga_promedio_rndc,45.96,horas,https://www.datos.gov.co/d/tfrd-amb4
+63470,Montenegro,2021-01,viajes_observados_tiempos_rndc,10,viajes,https://www.datos.gov.co/d/tfrd-amb4
+66001,Pereira,2015,distancia_carretera_rndc_km,317.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+66001,Pereira,2021-01,tiempo_viaje_carga_mediana_rndc,38.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+66001,Pereira,2021-01,tiempo_viaje_carga_p25_rndc,20.25,horas,https://www.datos.gov.co/d/tfrd-amb4
+66001,Pereira,2021-01,tiempo_viaje_carga_promedio_rndc,50.94,horas,https://www.datos.gov.co/d/tfrd-amb4
+66001,Pereira,2021-01,viajes_observados_tiempos_rndc,3844,viajes,https://www.datos.gov.co/d/tfrd-amb4
+66001,Pereira,2026-11,costo_peajes_cat1_autos_sicetac,98300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66001,Pereira,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,113700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66001,Pereira,2026-11,distancia_carretera_sicetac_km,303.70,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66001,Pereira,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66001,Pereira,2026-11,distancia_montana_sicetac_km,58.25,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66001,Pereira,2026-11,distancia_ondulado_sicetac_km,67.48,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66001,Pereira,2026-11,distancia_plano_sicetac_km,157.97,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66001,Pereira,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66001,Pereira,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66170,Dosquebradas,2021-01,tiempo_viaje_carga_mediana_rndc,23.50,horas,https://www.datos.gov.co/d/tfrd-amb4
+66170,Dosquebradas,2021-01,tiempo_viaje_carga_p25_rndc,19.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+66170,Dosquebradas,2021-01,tiempo_viaje_carga_promedio_rndc,27.32,horas,https://www.datos.gov.co/d/tfrd-amb4
+66170,Dosquebradas,2021-01,viajes_observados_tiempos_rndc,647,viajes,https://www.datos.gov.co/d/tfrd-amb4
+66170,Dosquebradas,2026-11,costo_peajes_cat1_autos_sicetac,98300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66170,Dosquebradas,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,113700,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66170,Dosquebradas,2026-11,distancia_carretera_sicetac_km,304.75,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66170,Dosquebradas,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66170,Dosquebradas,2026-11,distancia_montana_sicetac_km,57.92,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66170,Dosquebradas,2026-11,distancia_ondulado_sicetac_km,68.25,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66170,Dosquebradas,2026-11,distancia_plano_sicetac_km,158.58,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66170,Dosquebradas,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66170,Dosquebradas,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66400,La Virginia,2021-01,tiempo_viaje_carga_mediana_rndc,53.05,horas,https://www.datos.gov.co/d/tfrd-amb4
+66400,La Virginia,2021-01,tiempo_viaje_carga_p25_rndc,36.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+66400,La Virginia,2021-01,tiempo_viaje_carga_promedio_rndc,61.96,horas,https://www.datos.gov.co/d/tfrd-amb4
+66400,La Virginia,2021-01,viajes_observados_tiempos_rndc,87,viajes,https://www.datos.gov.co/d/tfrd-amb4
+66400,La Virginia,2026-11,costo_peajes_cat1_autos_sicetac,95800,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66400,La Virginia,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,107900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66400,La Virginia,2026-11,distancia_carretera_sicetac_km,336.84,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66400,La Virginia,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66400,La Virginia,2026-11,distancia_montana_sicetac_km,60.74,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66400,La Virginia,2026-11,distancia_ondulado_sicetac_km,70.33,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66400,La Virginia,2026-11,distancia_plano_sicetac_km,185.77,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66400,La Virginia,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+66400,La Virginia,2026-11,numero_peajes_ruta_sicetac,6,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+66682,Santa Rosa de Cabal,2015,distancia_carretera_rndc_km,304.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+66682,Santa Rosa de Cabal,2021-01,tiempo_viaje_carga_mediana_rndc,47.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+66682,Santa Rosa de Cabal,2021-01,tiempo_viaje_carga_p25_rndc,25.85,horas,https://www.datos.gov.co/d/tfrd-amb4
+66682,Santa Rosa de Cabal,2021-01,tiempo_viaje_carga_promedio_rndc,67.37,horas,https://www.datos.gov.co/d/tfrd-amb4
+66682,Santa Rosa de Cabal,2021-01,viajes_observados_tiempos_rndc,27,viajes,https://www.datos.gov.co/d/tfrd-amb4
+68001,Bucaramanga,2015,distancia_carretera_rndc_km,373.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+68001,Bucaramanga,2021-01,tiempo_viaje_carga_mediana_rndc,37.08,horas,https://www.datos.gov.co/d/tfrd-amb4
+68001,Bucaramanga,2021-01,tiempo_viaje_carga_p25_rndc,19.33,horas,https://www.datos.gov.co/d/tfrd-amb4
+68001,Bucaramanga,2021-01,tiempo_viaje_carga_promedio_rndc,45.44,horas,https://www.datos.gov.co/d/tfrd-amb4
+68001,Bucaramanga,2021-01,viajes_observados_tiempos_rndc,6184,viajes,https://www.datos.gov.co/d/tfrd-amb4
+68001,Bucaramanga,2026-11,costo_peajes_cat1_autos_sicetac,63500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68001,Bucaramanga,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,68000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68001,Bucaramanga,2026-11,distancia_carretera_sicetac_km,408.31,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68001,Bucaramanga,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68001,Bucaramanga,2026-11,distancia_montana_sicetac_km,54.62,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68001,Bucaramanga,2026-11,distancia_ondulado_sicetac_km,103.18,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68001,Bucaramanga,2026-11,distancia_plano_sicetac_km,230.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68001,Bucaramanga,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68001,Bucaramanga,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68276,Floridablanca,2015,distancia_carretera_rndc_km,368.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+68276,Floridablanca,2021-01,tiempo_viaje_carga_mediana_rndc,26.02,horas,https://www.datos.gov.co/d/tfrd-amb4
+68276,Floridablanca,2021-01,tiempo_viaje_carga_p25_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+68276,Floridablanca,2021-01,tiempo_viaje_carga_promedio_rndc,34.63,horas,https://www.datos.gov.co/d/tfrd-amb4
+68276,Floridablanca,2021-01,viajes_observados_tiempos_rndc,326,viajes,https://www.datos.gov.co/d/tfrd-amb4
+68276,Floridablanca,2026-11,costo_peajes_cat1_autos_sicetac,63500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68276,Floridablanca,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,68000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68276,Floridablanca,2026-11,distancia_carretera_sicetac_km,401.42,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68276,Floridablanca,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68276,Floridablanca,2026-11,distancia_montana_sicetac_km,53.98,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68276,Floridablanca,2026-11,distancia_ondulado_sicetac_km,100.95,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68276,Floridablanca,2026-11,distancia_plano_sicetac_km,226.49,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68276,Floridablanca,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68276,Floridablanca,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68307,Girón,2021-01,tiempo_viaje_carga_mediana_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+68307,Girón,2021-01,tiempo_viaje_carga_p25_rndc,9.92,horas,https://www.datos.gov.co/d/tfrd-amb4
+68307,Girón,2021-01,tiempo_viaje_carga_promedio_rndc,29.77,horas,https://www.datos.gov.co/d/tfrd-amb4
+68307,Girón,2021-01,viajes_observados_tiempos_rndc,778,viajes,https://www.datos.gov.co/d/tfrd-amb4
+68307,Girón,2026-11,costo_peajes_cat1_autos_sicetac,63500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68307,Girón,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,68000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68307,Girón,2026-11,distancia_carretera_sicetac_km,411.35,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68307,Girón,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68307,Girón,2026-11,distancia_montana_sicetac_km,54.67,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68307,Girón,2026-11,distancia_ondulado_sicetac_km,102.93,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68307,Girón,2026-11,distancia_plano_sicetac_km,233.75,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68307,Girón,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68307,Girón,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68547,Piedecuesta,2015,distancia_carretera_rndc_km,356.99,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+68547,Piedecuesta,2021-01,tiempo_viaje_carga_mediana_rndc,32.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+68547,Piedecuesta,2021-01,tiempo_viaje_carga_p25_rndc,24.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+68547,Piedecuesta,2021-01,tiempo_viaje_carga_promedio_rndc,34.08,horas,https://www.datos.gov.co/d/tfrd-amb4
+68547,Piedecuesta,2021-01,viajes_observados_tiempos_rndc,178,viajes,https://www.datos.gov.co/d/tfrd-amb4
+68547,Piedecuesta,2026-11,costo_peajes_cat1_autos_sicetac,63500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68547,Piedecuesta,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,68000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+68547,Piedecuesta,2026-11,distancia_carretera_sicetac_km,390.94,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68547,Piedecuesta,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68547,Piedecuesta,2026-11,distancia_montana_sicetac_km,52.99,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68547,Piedecuesta,2026-11,distancia_ondulado_sicetac_km,98.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68547,Piedecuesta,2026-11,distancia_plano_sicetac_km,219.44,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68547,Piedecuesta,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+68547,Piedecuesta,2026-11,numero_peajes_ruta_sicetac,5,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+73001,Ibagué,2015,distancia_carretera_rndc_km,187.00,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+73001,Ibagué,2021-01,tiempo_viaje_carga_mediana_rndc,26.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+73001,Ibagué,2021-01,tiempo_viaje_carga_p25_rndc,15.21,horas,https://www.datos.gov.co/d/tfrd-amb4
+73001,Ibagué,2021-01,tiempo_viaje_carga_promedio_rndc,39.58,horas,https://www.datos.gov.co/d/tfrd-amb4
+73001,Ibagué,2021-01,viajes_observados_tiempos_rndc,3731,viajes,https://www.datos.gov.co/d/tfrd-amb4
+73001,Ibagué,2026-11,costo_peajes_cat1_autos_sicetac,64100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+73001,Ibagué,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,72100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+73001,Ibagué,2026-11,distancia_carretera_sicetac_km,189.25,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+73001,Ibagué,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+73001,Ibagué,2026-11,distancia_montana_sicetac_km,20.65,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+73001,Ibagué,2026-11,distancia_ondulado_sicetac_km,36.94,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+73001,Ibagué,2026-11,distancia_plano_sicetac_km,111.66,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+73001,Ibagué,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+73001,Ibagué,2026-11,numero_peajes_ruta_sicetac,4,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76001,Cali,2015,distancia_carretera_rndc_km,467.74,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+76001,Cali,2021-01,tiempo_viaje_carga_mediana_rndc,41.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+76001,Cali,2021-01,tiempo_viaje_carga_p25_rndc,22.22,horas,https://www.datos.gov.co/d/tfrd-amb4
+76001,Cali,2021-01,tiempo_viaje_carga_promedio_rndc,49.27,horas,https://www.datos.gov.co/d/tfrd-amb4
+76001,Cali,2021-01,viajes_observados_tiempos_rndc,9107,viajes,https://www.datos.gov.co/d/tfrd-amb4
+76001,Cali,2026-11,costo_peajes_cat1_autos_sicetac,146600,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76001,Cali,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,173100,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76001,Cali,2026-11,distancia_carretera_sicetac_km,451.61,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76001,Cali,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76001,Cali,2026-11,distancia_montana_sicetac_km,51.12,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76001,Cali,2026-11,distancia_ondulado_sicetac_km,63.51,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76001,Cali,2026-11,distancia_plano_sicetac_km,314.48,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76001,Cali,2026-11,distancia_urbano_sicetac_km,22.50,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76001,Cali,2026-11,numero_peajes_ruta_sicetac,10,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76130,Candelaria,2015,distancia_carretera_rndc_km,464.33,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+76130,Candelaria,2021-01,tiempo_viaje_carga_mediana_rndc,36.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+76130,Candelaria,2021-01,tiempo_viaje_carga_p25_rndc,22.30,horas,https://www.datos.gov.co/d/tfrd-amb4
+76130,Candelaria,2021-01,tiempo_viaje_carga_promedio_rndc,38.19,horas,https://www.datos.gov.co/d/tfrd-amb4
+76130,Candelaria,2021-01,viajes_observados_tiempos_rndc,159,viajes,https://www.datos.gov.co/d/tfrd-amb4
+76130,Candelaria,2026-11,costo_peajes_cat1_autos_sicetac,133300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76130,Candelaria,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,156900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76130,Candelaria,2026-11,distancia_carretera_sicetac_km,437.85,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76130,Candelaria,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76130,Candelaria,2026-11,distancia_montana_sicetac_km,51.10,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76130,Candelaria,2026-11,distancia_ondulado_sicetac_km,62.49,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76130,Candelaria,2026-11,distancia_plano_sicetac_km,304.26,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76130,Candelaria,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76130,Candelaria,2026-11,numero_peajes_ruta_sicetac,9,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76364,Jamundí,2021-01,tiempo_viaje_carga_mediana_rndc,40.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+76364,Jamundí,2021-01,tiempo_viaje_carga_p25_rndc,25.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+76364,Jamundí,2021-01,tiempo_viaje_carga_promedio_rndc,45.55,horas,https://www.datos.gov.co/d/tfrd-amb4
+76364,Jamundí,2021-01,viajes_observados_tiempos_rndc,95,viajes,https://www.datos.gov.co/d/tfrd-amb4
+76364,Jamundí,2026-11,costo_peajes_cat1_autos_sicetac,133300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76364,Jamundí,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,156900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76364,Jamundí,2026-11,distancia_carretera_sicetac_km,489.46,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76364,Jamundí,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76364,Jamundí,2026-11,distancia_montana_sicetac_km,51.10,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76364,Jamundí,2026-11,distancia_ondulado_sicetac_km,62.98,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76364,Jamundí,2026-11,distancia_plano_sicetac_km,355.38,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76364,Jamundí,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76364,Jamundí,2026-11,numero_peajes_ruta_sicetac,9,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76520,Palmira,2015,distancia_carretera_rndc_km,449.95,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+76520,Palmira,2021-01,tiempo_viaje_carga_mediana_rndc,45.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+76520,Palmira,2021-01,tiempo_viaje_carga_p25_rndc,25.63,horas,https://www.datos.gov.co/d/tfrd-amb4
+76520,Palmira,2021-01,tiempo_viaje_carga_promedio_rndc,64.03,horas,https://www.datos.gov.co/d/tfrd-amb4
+76520,Palmira,2021-01,viajes_observados_tiempos_rndc,1499,viajes,https://www.datos.gov.co/d/tfrd-amb4
+76520,Palmira,2026-11,costo_peajes_cat1_autos_sicetac,133300,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76520,Palmira,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,156900,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76520,Palmira,2026-11,distancia_carretera_sicetac_km,423.09,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76520,Palmira,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76520,Palmira,2026-11,distancia_montana_sicetac_km,51.06,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76520,Palmira,2026-11,distancia_ondulado_sicetac_km,62.24,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76520,Palmira,2026-11,distancia_plano_sicetac_km,289.79,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76520,Palmira,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76520,Palmira,2026-11,numero_peajes_ruta_sicetac,9,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76892,Yumbo,2015,distancia_carretera_rndc_km,456.29,kilometros,https://www.datos.gov.co/d/vn9u-yhwq
+76892,Yumbo,2021-01,tiempo_viaje_carga_mediana_rndc,34.19,horas,https://www.datos.gov.co/d/tfrd-amb4
+76892,Yumbo,2021-01,tiempo_viaje_carga_p25_rndc,22.00,horas,https://www.datos.gov.co/d/tfrd-amb4
+76892,Yumbo,2021-01,tiempo_viaje_carga_promedio_rndc,43.61,horas,https://www.datos.gov.co/d/tfrd-amb4
+76892,Yumbo,2021-01,viajes_observados_tiempos_rndc,2960,viajes,https://www.datos.gov.co/d/tfrd-amb4
+76892,Yumbo,2026-11,costo_peajes_cat1_autos_sicetac,146500,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76892,Yumbo,2026-11,costo_peajes_cat2_buses_camiones2ejes_sicetac,173000,COP,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx
+76892,Yumbo,2026-11,distancia_carretera_sicetac_km,436.75,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76892,Yumbo,2026-11,distancia_despavimentado_sicetac_km,0.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76892,Yumbo,2026-11,distancia_montana_sicetac_km,51.22,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76892,Yumbo,2026-11,distancia_ondulado_sicetac_km,62.71,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76892,Yumbo,2026-11,distancia_plano_sicetac_km,302.82,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76892,Yumbo,2026-11,distancia_urbano_sicetac_km,20.00,kilometros,https://plc.mintransporte.gov.co/Download.ashx?file=DISTANCIAS_TIPO_DE_TERRENO_RUTAS_SICETAC-2026-11-01.xlsx
+76892,Yumbo,2026-11,numero_peajes_ruta_sicetac,10,peajes,https://plc.mintransporte.gov.co/Download.ashx?file=PeajesPorRutasConTarifas_SICETAC_2026-11-01.xlsx

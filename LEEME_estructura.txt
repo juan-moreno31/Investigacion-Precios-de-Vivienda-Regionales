@@ -1,0 +1,24 @@
+Proyecto ACIUR 2026 - arrastre de precios de vivienda desde Bogota
+(todo el codigo esta en R; el Python anterior se elimino tras verificar que R da lo mismo,
+ ver 03_resultados\verificacion_R_vs_Python.xlsx)
+
+01_datos          Datos y Estimaciones_SpVAR.xlsx, datos_nuevos\ (fuentes en LEEME_fuentes.md),
+                  externos\ (credito hipotecario por area urbana y tasa BanRep) y
+                  procesados\ (panel limpio que arma 01_preparar_datos.R)
+02_codigo         00_instalar_paquetes.R     paquetes que falten
+                  01_preparar_datos.R        panel, distancias y cercanias
+                  receta_lp.R                base de proyecciones locales (la usan 02 a 05)
+                  02_lp_espacial.R           version exploratoria con matriz W y sin matriz
+                  03_modelo_final.R          modelo principal M1-M7, robustez, placebo
+                  04_pruebas_adicionales.R   sup-t, CR2, adelantos, direccion, LP suavizada
+                  05_datos_nuevos.R          Sabana, exposiciones, IPC propio, IV licencias
+                  06_figuras_presentacion.R  mapas y figuras de la presentacion
+03_resultados     Resultados_*.xlsx (cada uno con hoja Notas) y los mismos resultados en .rds,
+                  que son los que lee 06_figuras_presentacion.R
+04_figuras        graficos PNG de cada script
+05_presentacion   presentacion_LP.tex / .pdf, mapas\ (figuras), datos_mapa\ (mapas base MGN)
+99_archivo        presentacion anterior (SpVAR) y comprimidos
+
+Para regenerar todo: doble clic en organizar_todo.bat
+Paquetes principales: tidyverse, fixest (proyecciones locales, Driscoll-Kraay, cluster, VI),
+fwildclusterboot (wild bootstrap), clubSandwich (CR2), sf + ggplot2 (mapas).

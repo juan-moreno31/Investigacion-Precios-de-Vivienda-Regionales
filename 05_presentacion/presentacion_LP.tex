@@ -1,0 +1,773 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{appendixnumberbeamer}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usefonttheme{serif}
+
+% ---------- Paleta y tema (igual a la presentación anterior) ----------
+\definecolor{navy}{HTML}{1A3C6E}
+\definecolor{teal}{HTML}{2E8B8B}
+\definecolor{amber}{HTML}{E0792E}
+\definecolor{soft}{HTML}{F3F5F7}
+\setbeamercolor{normal text}{fg=black,bg=white}
+\setbeamercolor{structure}{fg=navy}
+\setbeamercolor{frametitle}{fg=navy,bg=white}
+\setbeamercolor{title}{fg=navy}
+\setbeamercolor{block title}{fg=white,bg=navy}
+\setbeamercolor{block body}{fg=black,bg=soft}
+\setbeamercolor{alerted text}{fg=amber}
+\setbeamercolor{item}{fg=amber}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamerfont{frametitle}{series=\bfseries,size=\large}
+\setbeamertemplate{frametitle}{%
+  \vskip1.2ex\leavevmode\insertframetitle\par
+  \vskip0.6ex{\color{amber}\hrule height 1.4pt}}
+\setbeamertemplate{footline}{%
+  \leavevmode\hbox{%
+  \begin{beamercolorbox}[wd=.85\paperwidth,ht=2.4ex,dp=1ex,left,leftskip=1em]{footline}
+    \footnotesize\color{gray}XVII Seminario ACIUR 2026 \quad|\quad Campo, Moreno \& Olivero
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.15\paperwidth,ht=2.4ex,dp=1ex,right,rightskip=1em]{footline}
+    \footnotesize\color{gray}\insertframenumber\,/\,\inserttotalframenumber
+  \end{beamercolorbox}}\vskip0pt}
+
+\newcommand{\cifra}[2]{{\color{navy}\Huge\bfseries #1}\\[-0.4ex]{\footnotesize #2}}
+\graphicspath{{mapas/}}
+
+\title{Dinámicas espacio-temporales de los precios de vivienda entre las principales ciudades de Colombia}
+\subtitle{Proyecciones locales con exposición espacial a Bogotá}
+\author{Jacobo Campo Robledo \and Juan Diego Moreno Sánchez \and Zeneth Olivero Tapia}
+\date{XVII Seminario Internacional de Investigación Urbano-Regional\\ACIUR \textbullet\ Mesa 3 \textbullet\ Barranquilla, noviembre de 2026}
+
+\begin{document}
+
+% ---------- 1. Portada ----------
+\begin{frame}[plain]
+  \vspace{0.6cm}
+  {\color{navy}\raggedright\bfseries\huge Dinámicas espacio-temporales de los precios de vivienda entre las principales ciudades de Colombia\par}
+  \vspace{0.3cm}
+  {\color{amber}\hrule height 1.6pt}
+  \vspace{0.3cm}
+  {\large\color{teal} Proyecciones locales con exposición espacial a Bogotá\par}
+  \vspace{0.9cm}
+  {\normalsize Jacobo Campo Robledo \quad Juan Diego Moreno Sánchez \quad Zeneth Olivero Tapia\par}
+  \vspace{0.6cm}
+  {\small XVII Seminario Internacional de Investigación Urbano-Regional (ACIUR)\\
+  Mesa 3: Métodos para el análisis y evaluación de fenómenos territoriales\\
+  Barranquilla, 4--6 de noviembre de 2026\par}
+\end{frame}
+
+% ---------- 2. Motivación ----------
+\begin{frame}{¿Por qué importa? Quince ciudades, trayectorias muy distintas}
+\begin{columns}[T]
+\begin{column}{0.55\textwidth}
+  \vspace{0.2cm}
+  \begin{itemize}\setlength\itemsep{0.7ex}
+    \item Entre 2016 y 2026 el IPVN del DANE subió \alert{31,5\,\%} en promedio, ya descontando la inflación con el IPC. Sin descontarla, 130\,\%.
+    \item Entre ciudades hay mucha diferencia: Neiva bajó \alert{11\,\%} y Pereira subió \alert{66\,\%}. Bogotá subió \alert{16\,\%}, la mitad del promedio.
+    \item ¿Los precios de Bogotá se contagian a las otras ciudades? ¿Llegan más a las que están cerca?
+  \end{itemize}
+  \vspace{0.3cm}
+  \begin{block}{Relevancia}
+    \footnotesize Si los precios se contagian, una política de vivienda pensada con datos de un solo mercado puede afectar a otras ciudades sin que nadie lo espere (\emph{ripple effect}).
+  \end{block}
+\end{column}
+\begin{column}{0.45\textwidth}
+  \centering
+  \includegraphics[height=0.78\textheight]{map1_ciudades_crecimiento.pdf}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 3. Pregunta y contribución ----------
+\begin{frame}{Pregunta de investigación y contribución}
+\begin{block}{Pregunta}
+¿Se propagan los precios de la vivienda nueva \emph{desde} Bogotá hacia las demás ciudades colombianas? ¿Llegan con más fuerza a las ciudades cercanas?
+\end{block}
+\vspace{0.3cm} \pause
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\begin{enumerate}\setlength\itemsep{0.8ex}
+  \item \textbf{Datos.} 15 áreas urbanas, 42 trimestres (2016Q1--2026Q2), más licencias, inicios de obra, crédito hipotecario, desempleo e IPC por ciudad. \pause
+  \item \textbf{Método.} Proyecciones locales (Jordà, 2005) con exposición por cercanía a Bogotá y efectos fijos de tiempo, sin matriz $W$.
+\end{enumerate}
+\end{column}  \pause
+\begin{column}{0.5\textwidth}
+\begin{enumerate}\setcounter{enumi}{2}\setlength\itemsep{0.8ex}
+  \item \textbf{Inferencia con pocas ciudades:} bootstrap salvaje, aleatorización y placebo con cada ciudad como centro. \pause
+  \item \textbf{Identificación:} falsificación con adelantos y un instrumento de oferta, las licencias de construcción de Bogotá.
+\end{enumerate}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 4. Literatura ----------
+\begin{frame}{Antecedentes y vacío en la literatura}
+\begin{columns}[T]
+\begin{column}{0.32\textwidth}
+\begin{block}{Internacional}
+\footnotesize
+\begin{itemize}\setlength\itemsep{0.6ex}
+  \item MacDonald \& Taylor (1993); Meen (1999): cointegración regional y \emph{ripple effect}
+  \item Holly, Pesaran \& Yamagata (2010, 2011): difusión espacio-temporal y ciudad dominante
+  \item Chow, Fung \& Cheng (2016): convergencia y contagio en ciudades chinas
+\end{itemize}
+\end{block}  \pause
+\end{column}
+\begin{column}{0.32\textwidth}
+\begin{block}{Métodos}
+\footnotesize
+\begin{itemize}\setlength\itemsep{0.6ex}
+  \item Anselin (1988); Beenstock \& Felsenstein (2007): econometría espacial y SpVAR
+  \item Jordà (2005); Montiel Olea \& Plagborg-Møller (2021): proyecciones locales y su inferencia
+  \item Driscoll \& Kraay (1998); Cameron, Gelbach \& Miller (2008); Webb (2023): errores con dependencia y pocos grupos
+\end{itemize}
+\end{block}  \pause
+\end{column}
+\begin{column}{0.32\textwidth}
+\begin{block}{Colombia}
+\footnotesize
+\begin{itemize}\setlength\itemsep{0.6ex}
+  \item Lozano-Espitia \& Ricciulli-Marin (2017): predial y precios, Bogotá
+  \item Cabrera et al.\ (2019): índices hedónicos espaciales, Bogotá
+  \item Rodríguez \& Perdomo (2025): fundamentales vs.\ especulación
+  \item Romero (2007): convergencia regional
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\vspace{0.3cm}  \pause
+\centering{\large Nada modela la propagación dinámica \emph{entre} ciudades colombianas.}
+\end{frame}
+
+% ---------- 5. Datos ----------
+\begin{frame}{Datos: IPVN, 15 áreas urbanas, 2016--2026}
+\begin{columns}[T]
+\begin{column}{0.40\textwidth}
+  \begin{itemize}\setlength\itemsep{0.4ex}
+    \item Panel balanceado: $n=15$, $T=42$. Bogotá es el choque; responden las otras 14.
+    \item $y_{it}=100\log(\text{IPVN})_{it}$, nominal: con efectos de tiempo, el deflactor común sale solo.
+    \item Proyecciones locales con rezagos: válidas aunque las series sean persistentes.
+  \end{itemize}
+  \begin{alertblock}{Datos adicionales}
+  \footnotesize Licencias (ELIC), inicios de obra (CEED), IPC por ciudad, desempleo (GEIH): DANE. Cartera de vivienda: Superfinanciera. Tasa de política: BanRep.
+  \end{alertblock}
+\end{column}
+\begin{column}{0.60\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{s_fig1_trayectorias.pdf}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- H1. Magnitud ----------
+\begin{frame}{Hecho 1: en reales, poco y muy desigual}
+\begin{columns}[c]
+\begin{column}{0.36\textwidth}
+  \begin{center}
+  \cifra{31,5\,\%}{crecimiento real acumulado, promedio}\\[1.2ex]
+  \cifra{2,6\,\%}{al año, en promedio}\\[1.2ex]
+  \cifra{16\,\%}{Bogotá (1,5\,\% al año), la mitad del promedio}
+  \end{center}
+  {\scriptsize\color{gray} Sin descontar inflación: 130\,\%. Casi tres cuartas partes de eso es inflación.}
+\end{column}
+\begin{column}{0.64\textwidth}
+  \centering
+  \includegraphics[height=0.78\textheight]{s_fig5_crecimiento.pdf}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- H2. Antes y despues de 2020 ----------
+\begin{frame}{Hecho 2: antes y después de 2020, Bogotá se frena}
+\begin{columns}[c]
+\begin{column}{0.28\textwidth}
+  \begin{center}
+  \cifra{3,5\,\%}{Bogotá, real al año, 2016--2019}\\[0.8ex]
+  \cifra{0,3\,\%}{Bogotá, real al año, 2020--2026}
+  \end{center}
+  \begin{itemize}\setlength\itemsep{0.5ex}\small
+    \item Antes lideran Pereira (7,9), Cali (7,7) y Pasto (7,2); después, Cúcuta (4,3) y Armenia (3,8).
+    \item Cambian los líderes: no hay un solo polo.
+  \end{itemize}
+\end{column}
+\begin{column}{0.72\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{map9_periodos.pdf}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- H3. Cercanas y lejanas ----------
+\begin{frame}{Hecho 3: desde 2023 las demás ciudades se despegan de Bogotá}
+\begin{columns}[c]
+\begin{column}{0.34\textwidth}
+  \begin{center}
+  \cifra{116}{Bogotá en 2026 (2016 = 100)}\\[1.2ex]
+  \cifra{133 \textnormal{y} 132}{cercanas y lejanas}
+  \end{center}
+  \begin{itemize}\setlength\itemsep{0.5ex}\small
+    \item Hasta 2022 las tres series van juntas.
+    \item En promedio, cercanas y lejanas se mueven igual: en los niveles no se ve el arrastre. \pause
+    \item[$\Rightarrow$] Por eso la pregunta es otra: ante un \alert{choque} de Bogotá, ¿quién responde más?
+  \end{itemize}
+\end{column}
+\begin{column}{0.66\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{de_fig1_grupos.pdf}\\
+  {\scriptsize\color{gray} IPVN deflactado con el IPC nacional. Cercanas: las 7 más próximas a Bogotá (80--240 km); lejanas: las otras 7.}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- H4. Calendario ----------
+\begin{frame}{Hecho 4: cada ciudad tiene su propio ciclo}
+\begin{columns}[c]
+\begin{column}{0.30\textwidth}
+  \begin{itemize}\setlength\itemsep{0.8ex}\small
+    \item Un mismo año puede ser de auge en una ciudad y de caída en otra: 2022 va de $-10$\,\% (Cartagena) a $+5$\,\% (Ibagué).
+    \item Entre ciudades, el crecimiento real de un año difiere en 4 a 5,5 pp (desviación estándar).
+    \item Esa variación propia de cada ciudad, y no el promedio, es la que usa el modelo.
+  \end{itemize}
+\end{column}
+\begin{column}{0.70\textwidth}
+  \centering
+  \includegraphics[height=0.80\textheight]{de_fig2_calendario.pdf}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- H5. Licencias ----------
+\begin{frame}{Hecho 5: Bogotá licencia el 30\,\% de la vivienda, la mitad VIS}
+\begin{columns}[c]
+\begin{column}{0.26\textwidth}
+  \begin{center}
+  \cifra{30\,\%}{de los m² licenciados en las 15 ciudades, 2016--2025}\\[1.2ex]
+  \cifra{50\,\%}{de lo licenciado en Bogotá es VIS (Medellín: 15\,\%)}
+  \end{center}
+  {\scriptsize Bogotá pasó de 4,1 millones de m² (2016) a 2,7 (2025), con un pico de 5,3 en 2022. La Sabana suma 9,2 millones en el periodo.}
+\end{column}
+\begin{column}{0.32\textwidth}
+  \centering
+  \includegraphics[height=0.76\textheight]{map10_licencias.pdf}
+\end{column}
+\begin{column}{0.42\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{de_fig3_licencias.pdf}\\
+  {\scriptsize\color{gray} Fuente: ELIC, DANE. Esta variación de la oferta de Bogotá es la base del instrumento (Resultado 5).}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- H6. Credito ----------
+\begin{frame}{Hecho 6: el crédito hipotecario creció mucho más fuera de Bogotá}
+\begin{columns}[c]
+\begin{column}{0.36\textwidth}
+  \begin{center}
+  \cifra{46,5}{billones de pesos: cartera de vivienda en Bogotá, I-2026}\\[1.2ex]
+  \cifra{+42\,\%}{crecimiento real en Bogotá, 2016--2026}
+  \end{center}
+  \begin{itemize}\setlength\itemsep{0.5ex}\small
+    \item Barranquilla $+161$\,\%, Cali $+122$\,\%, Ibagué $+112$\,\%; Bucaramanga solo $+21$\,\%.
+    \item Por eso el modelo M6 controla por el crédito propio de cada ciudad.
+  \end{itemize}
+\end{column}
+\begin{column}{0.64\textwidth}
+  \centering
+  \includegraphics[height=0.74\textheight]{map11_credito.pdf}\\
+  {\scriptsize\color{gray} Superfinanciera, cartera por área urbana; real con IPC nacional.}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 6. Problematización 1 ----------
+\begin{frame}{Punto de partida: lo que el SpVAR no podía responder}
+\begin{columns}[T]
+\begin{column}{0.54\textwidth}
+  \small
+  {\footnotesize\[ y_{it}=\alpha_i+\varphi\,y_{i,t-1}+\rho\,(Wy)_{it}+\theta\,(Wy)_{i,t-1}+\varepsilon_{it} \]}
+  \begin{itemize}\setlength\itemsep{0.7ex}
+    \item \textbf{Dependencia débil:} con ninguna de las cinco matrices $W$ el I de Moran es significativo al 5\,\%.
+    \item \textbf{Bayesiano:} $\hat\rho=0{,}35$, pero el prior pesa el \alert{93\,\%}; con otro prior va de 0,06 a 2,87.
+    \item \textbf{La matriz $W$:} le da a Bogotá el 38\,\% del peso por su población, y estandarizada por fila mide qué parte de los vecinos es Bogotá, no qué tan cerca está.
+  \end{itemize}
+\end{column}
+\begin{column}{0.46\textwidth}
+  \centering
+  \includegraphics[height=0.78\textheight]{map4_matriz_W.pdf}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 7. Problematización 2 ----------
+\begin{frame}{Punto de partida: ¿contagio o choques comunes?}
+\begin{center}
+\small
+\begin{tabular}{lccc}
+\toprule
+Especificación (real) & $\hat\rho$ & IC 95\,\% & Contraste\\
+\midrule
+ML, efectos de ciudad & \textbf{0,32} & [0,18; 0,45] & $LR=18{,}2$\\
+ML, ciudad + \alert{tiempo} & $-0{,}22$ & $[-0{,}46;\,0{,}01]$ & $LR=3{,}6$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{0.3cm}
+\begin{itemize}\setlength\itemsep{0.8ex}
+  \item Cuando controlamos los \alert{choques de cada trimestre que golpean a todas las ciudades}, la dependencia espacial desaparece.
+  \item Con una sola serie de Bogotá, su efecto \emph{promedio} se confunde con el ciclo nacional. \pause
+  \item \textbf{Lo que sí se puede preguntar:} ante el mismo choque, ¿responden más las ciudades \alert{cercanas} que las lejanas?
+\end{itemize}
+\end{frame}
+
+% ---------- 8. Estrategia ----------
+\begin{frame}{Estrategia: comparar cercanas y lejanas ante el mismo choque}
+\begin{columns}[c]
+\begin{column}{0.56\textwidth}
+\centering
+\begin{tikzpicture}[font=\footnotesize, node distance=4mm,
+  caja/.style={draw=navy, rounded corners=3pt, fill=soft, align=center, minimum height=10mm, text width=26mm},
+  clave/.style={draw=amber, line width=1pt, rounded corners=3pt, fill=amber!10, align=center, minimum height=10mm, text width=26mm},
+  flecha/.style={-{Stealth[length=2mm]}, navy, line width=0.8pt}]
+  \node[caja] (c) {\textbf{Choque en Bogotá}\\ $g_{B,t}$};
+  \node[caja, below=of c] (z) {\textbf{$\times$ Cercanía}\\ $z_i=-\ln(\text{km})$};
+  \node[clave, below=of z] (r) {\textbf{Respuesta acumulada}\\ $y_{i,t+h}-y_{i,t-1}$};
+  \draw[flecha] (c) -- (z); \draw[flecha] (z) -- (r);
+  \node[caja, right=8mm of z, text width=30mm, fill=white] (d) {\textbf{Efectos de tiempo $\delta_t$}\\ absorben todo lo común: tasas, inflación, COVID y el efecto promedio de Bogotá};
+  \draw[flecha, dashed, gray] (d.south) |- (r.east) node[pos=0.25, right, gray] {se descuenta};
+\end{tikzpicture}
+\vspace{0.2cm}
+
+{\small $\beta_h$ mide cuánto \alert{más} responden las ciudades cercanas.}
+\end{column}
+\begin{column}{0.44\textwidth}
+  \centering
+  \includegraphics[height=0.80\textheight]{map5_cercania.pdf}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 9. Modelo ----------
+\begin{frame}{Modelo: proyecciones locales con exposición a Bogotá}
+\vspace{-0.2cm}
+{\small
+\[
+\begin{aligned}
+y_{i,t+h}-y_{i,t-1}={}&\beta_h\,(z_i\,g_{B,t})+\sum_{l=1}^{2}\!\left[\gamma_l\,g_{i,t-l}+\theta_l\,z_i\,g_{B,t-l}\right]\\
+&+\kappa\,z_i\pi_t+\sum_{l=1}^{2}\lambda_l\,z_i\,\bar g_{-i,t-l}+\alpha_i+\delta_t+\mu_{i,q}+\tau_i\,t+\varepsilon_{i,t+h}
+\end{aligned}
+\]}
+\vspace{0.1cm}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{block}{Qué mide cada término}
+\small
+\begin{itemize}\setlength\itemsep{0.5ex}
+  \item $\beta_h$: pp adicionales de crecimiento acumulado en una ciudad 1 d.e. más cerca, por 1 pp de Bogotá
+  \item $z_i\pi_t$, $z_i\bar g_{-i}$: que la cercanía no solo amplifique la inflación o el ciclo nacional
+  \item $\alpha_i,\delta_t,\mu_{i,q},\tau_i t$: ciudad, trimestre, estacionalidad propia y tendencia propia
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{Una regresión por horizonte}
+\small
+\begin{enumerate}\setlength\itemsep{0.5ex}
+  \item $h=0,\dots,8$ trimestres, 14 ciudades apiladas
+  \item Sin $\rho$, sin prior y sin exigir estabilidad
+\end{enumerate}
+1 d.e. de cercanía $\approx$ estar 1,8 veces más cerca. Ibagué vs.\ Pasto: 2,3 d.e.
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 10. Efectos fijos ----------
+\begin{frame}{Siete especificaciones, una protección cada vez}
+\begin{center}
+\footnotesize
+\begin{tabular}{lll}
+\toprule
+Modelo & Agrega & Qué descarta\\
+\midrule
+M1 & Efectos de ciudad y de trimestre & Choques comunes a todas las ciudades\\
+M2 & + ciudad $\times$ trimestre del año & Estacionalidad propia\\
+M3 & + tendencia por ciudad & Que las cercanas solo vengan creciendo más\\
+\textbf{M4} & \textbf{+ cercanía $\times$ inflación y ciclo nacional} & \textbf{Mayor sensibilidad a lo nacional}\\
+M5 & región $\times$ tiempo en vez de tiempo & Ciclos propios de cada región\\
+M6 & M4 + crédito hipotecario propio & Que el canal sea el crédito\\
+M7 & M6 + cercanía $\times$ tasa del BanRep & Mayor sensibilidad a la política monetaria\\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{0.3cm}
+{\small M4 se fijó como preferido \alert{antes} de correr la robustez y la inferencia final.}
+\end{frame}
+
+% ---------- 11. Inferencia ----------
+\begin{frame}{Inferencia con 14 ciudades: varias pruebas, un mismo veredicto}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\begin{block}{Errores estándar}
+\small
+\begin{itemize}\setlength\itemsep{0.6ex}
+  \item Driscoll-Kraay: dependencia en el tiempo y entre ciudades
+  \item Agrupados por ciudad, CR2 (Bell-McCaffrey) y en dos vías
+  \item Bandas simultáneas sup-$t$ para los 9 horizontes
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{block}{Remuestreo}
+\small
+\begin{itemize}\setlength\itemsep{0.6ex}
+  \item Bootstrap salvaje por ciudad (pesos de Webb, 9.999 rep.)
+  \item Bootstrap salvaje por bloques de 4 trimestres
+  \item Aleatorización: 5.000 permutaciones de la cercanía
+  \item Placebo: cada una de las 15 ciudades como centro
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\vspace{0.3cm}
+{\small\color{gray} Cuando no coinciden, se reporta el más conservador.}
+\end{frame}
+
+% ---------- 13. Gradiente ----------
+\begin{frame}{Resultado 1: la respuesta a Bogotá cae con la distancia}
+\begin{columns}[c]
+\begin{column}{0.40\textwidth}
+  \centering
+  \includegraphics[height=0.80\textheight]{map6_gradiente.pdf}
+\end{column}
+\begin{column}{0.58\textwidth}
+  \centering
+  \includegraphics[width=0.78\textwidth]{lp_fig2_gradiente.pdf}
+  \begin{itemize}\setlength\itemsep{0.4ex}\footnotesize
+    \item Descriptivo: una regresión por ciudad, sin $W$ ni efectos de tiempo. Responden más Villavicencio, Armenia e Ibagué; menos Pasto y Cúcuta.
+    \item Spearman de \alert{$-0{,}75$} con la distancia ($-0{,}69$ sin Villavicencio).
+  \end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 14. IRF ----------
+\begin{frame}{Resultado 2: el contagio llega en un año y se desvanece en dos}
+\begin{columns}[c]
+\begin{column}{0.62\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{lp_fig1_irf.pdf}
+\end{column}
+\begin{column}{0.36\textwidth}
+  \begin{center}\cifra{0,86}{pp adicionales a 4 trimestres por 1 d.e. de cercanía (M4)}\end{center}
+  \vspace{0.2cm}
+  \begin{itemize}\setlength\itemsep{0.8ex}\small
+    \item Bootstrap por ciudad: $p=0{,}003$. Aleatorización: $p=0{,}004$.
+    \item Prueba conjunta de los 9 horizontes: $p=0{,}005$ (\alert{0,069} por bloques).
+    \item Ibagué acumula $\approx$\,2 pp más que Pasto por cada 1 pp de Bogotá.
+  \end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 15. Modelos ----------
+\begin{frame}{Resultado 3: robusto a efectos fijos, crédito y tasa de interés}
+\begin{columns}[c]
+\begin{column}{0.56\textwidth}
+\begin{center}
+\footnotesize
+\begin{tabular}{lccc}
+\toprule
+ & $\hat\beta_4$ & $p$ bootstrap & $p$ bootstrap\\
+ &  & por ciudad & por bloques\\
+\midrule
+M1 & 0,78 & 0,017 & 0,020\\
+M2 & 0,85 & 0,015 & 0,023\\
+M3 & 0,90 & 0,004 & 0,025\\
+\textbf{M4} & \textbf{0,86} & \textbf{0,003} & \textbf{0,070}\\
+M5 (región $\times$ tiempo) & 0,57 & 0,435 & 0,434\\
+M6 (+ crédito) & 0,86 & 0,004 & 0,071\\
+M7 (+ tasa BanRep) & 0,60 & 0,011 & 0,096\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{column}
+\begin{column}{0.42\textwidth}
+  \begin{itemize}\setlength\itemsep{1ex}\small
+    \item El crédito hipotecario no cambia nada.
+    \item La exposición a la tasa del BanRep explica \alert{un tercio}.
+    \item Con región $\times$ tiempo pierde significancia: quedan 3,5 ciudades por región.
+    \item Con 1 o 4 rezagos de control: 0,57--0,58 ($p<0{,}02$ por ciudad; \alert{0,12--0,13} por bloques).
+  \end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 16. Falsificación ----------
+\begin{frame}{Resultado 4: no hay anticipación y el centro es Bogotá}
+\centering
+\includegraphics[width=0.86\textwidth]{lp_fig3_falsificacion.pdf}
+\vspace{0.1cm}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\small
+\begin{itemize}\setlength\itemsep{0.5ex}
+  \item El choque de hoy no explica el crecimiento pasado de las cercanas ($|t|<0{,}8$).
+  \item Los choques futuros tampoco explican el presente.
+\end{itemize}
+\end{column}
+\begin{column}{0.48\textwidth}
+\small
+\begin{itemize}\setlength\itemsep{0.5ex}
+  \item Bogotá es 1.ª de 15 como centro (0,57 frente a 0,26 de Medellín).
+  \item Dirección: las cercanas responden a Bogotá ($t=3{,}8$); Bogotá no a ellas.
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 17. Instrumento: rezagos ----------
+\begin{frame}{Resultado 5a: un choque de oferta propio de Bogotá}
+\begin{columns}[c]
+\begin{column}{0.52\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{lp_fig4_primera_etapa.pdf}
+\end{column}
+\begin{column}{0.46\textwidth}
+  \small
+  Instrumento: crecimiento anual de los m$^2$ de vivienda licenciados en Bogotá menos el del resto de capitales, \alert{promedio de los rezagos 1 a 4}.
+  \begin{enumerate}\setlength\itemsep{0.5ex}
+    \item El IPVN solo ve un proyecto cuando inicia obra (CEED).
+    \item La licencia vale 24 meses, prorrogables 12 (Decreto 1077 de 2015).
+    \item Rezago 0 fuera: la licencia puede responder al precio del trimestre.
+    \item Desde el rezago 6 el signo se invierte (significativo desde el 7): las licencias siguen a precios altos.
+  \end{enumerate}
+  {\scriptsize\color{gray} Ninguno de los criterios mira la respuesta de las otras ciudades.}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 18. Instrumento: resultado ----------
+\begin{frame}{Resultado 5b: con el instrumento, el efecto casi se duplica}
+\begin{columns}[c]
+\begin{column}{0.60\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{lp_fig5_iv.pdf}
+  {\footnotesize\color{gray} IC 90\,\% con errores Driscoll-Kraay}
+\end{column}
+\begin{column}{0.38\textwidth}
+  \begin{center}\cifra{1,60}{pp a 4 trimestres con variables instrumentales}\end{center}
+  \vspace{0.2cm}
+  \begin{itemize}\setlength\itemsep{0.8ex}\small
+    \item $F$ efectivo: 29, sobre el valor crítico de 23,1 (Montiel Olea \& Pflueger, 2013).
+    \item Anderson-Rubin rechaza efecto nulo entre $h=3$ y $8$.
+    \item Con las licencias propias como control (relocalización de constructores): 1,56.
+    \item Coherente con ruido en el IPVN de Bogotá, que atenúa el MCO.
+  \end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 19. Canales ----------
+\begin{frame}{Resultado 6: ¿distancia o personas? No se pueden separar}
+\begin{columns}[c]
+\begin{column}{0.42\textwidth}
+  \centering
+  \includegraphics[height=0.80\textheight]{map7_canales.pdf}
+\end{column}
+\begin{column}{0.56\textwidth}
+  \footnotesize
+  \begin{tabular}{lcc}
+  \toprule
+  Exposición a Bogotá & $\hat\beta_4$ & $p$ bootstrap\\
+  \midrule
+  Km en línea recta (M4) & 0,86 & 0,003\\
+  Km por carretera (SICE-TAC) & 0,85 & 0,006\\
+  Migración desde Bogotá (CNPV) & 0,86 & 0,008\\
+  Pasajeros aéreos (Aerocivil) & $-0{,}34$ & 0,30\\
+  \bottomrule
+  \end{tabular}
+  \vspace{0.3cm}
+  \begin{itemize}\setlength\itemsep{0.8ex}
+    \item Carretera y migración se mueven con la distancia (correlación 0,99 y 0,90).
+    \item La conectividad aérea no es el canal.
+  \end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 20. Sabana ----------
+\begin{frame}{Una advertencia: la Sabana casi no responde}
+\begin{columns}[c]
+\begin{column}{0.46\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{map8_sabana.pdf}
+\end{column}
+\begin{column}{0.52\textwidth}
+  \begin{center}\cifra{0,33}{efecto a 4 trimestres al agregar la Sabana ($t=0{,}7$)}\end{center}
+  \vspace{0.2cm}
+  \begin{itemize}\setlength\itemsep{0.8ex}\small
+    \item El dominio Sabana del IPVN está a 12 km: pesa mucho en la estimación (2,9 d.e. de cercanía).
+    \item Su respuesta propia es baja (0,1 a 0,4, no significativa).
+    \item Con la distancia en rango: 0,65 ($p=0{,}08$).
+  \end{itemize}
+  \begin{block}{Lectura}
+  \small El DANE la incluye en la conurbación de Bogotá (2022): es parte de la fuente del choque, no una ciudad receptora. Aun así, el lugar más cercano no muestra el mayor efecto.
+  \end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 21. Turismo ----------
+\begin{frame}{Vocación turística: un primer vistazo}
+\begin{columns}[c]
+\begin{column}{0.42\textwidth}
+  \centering
+  \includegraphics[height=0.80\textheight]{map3_turismo.pdf}
+\end{column}
+\begin{column}{0.56\textwidth}
+  \small
+  \begin{tabular}{lcc}
+  \toprule
+   & Turísticas (2) & Resto (13)\\
+  \midrule
+  Crec.\ real acumulado (\%) & 24,3 & 32,6\\
+  CAGR real (\%) & 2,1 & 2,6\\
+  \bottomrule
+  \end{tabular}
+  \vspace{0.3cm}
+  \begin{itemize}\setlength\itemsep{0.8ex}
+    \item Cartagena y Medellín subieron algo menos en términos reales.
+    \item Puede que su demanda dependa más de visitantes e inversión de afuera que del mercado laboral local.
+  \end{itemize}
+  \vspace{0.1cm}
+  {\footnotesize\color{amber}\textbf{Solo descriptivo}: con dos ciudades no se puede hacer una prueba formal, y la EVI cubre 6 de 15.}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 22. Implicaciones ----------
+\begin{frame}{Implicaciones}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\begin{block}{Política de vivienda}
+\normalsize
+\begin{itemize}\setlength\itemsep{0.8ex}
+  \item Lo que pasa con los precios de Bogotá llega, con cerca de un año de rezago, a las ciudades intermedias cercanas (80--300 km).
+  \item Si el instrumento es válido, las restricciones de oferta en Bogotá (licencias, POT) también se sienten fuera de la ciudad.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{block}{Para la investigación}
+\normalsize
+\begin{itemize}\setlength\itemsep{0.8ex}
+  \item Con pocas ciudades, conviene identificar con exposición y efectos de tiempo, no con $W$.
+  \item Faltan precios por municipio (Sabana) y más ciudades para separar contagio de ciclo regional.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------- 23. Conclusiones ----------
+\begin{frame}{Conclusiones}
+\large\begin{enumerate}\setlength\itemsep{1.3ex}
+  \item \textbf{El SpVAR no identificaba el contagio:} la dependencia espacial era débil, la fijaba el prior y desaparecía con efectos de tiempo.
+  \item \textbf{Hay un gradiente por distancia:} ante el mismo choque, por cada 1 pp que crece Bogotá, las cercanas suben 0,57--0,86 pp más por d.e. de cercanía a los 4 trimestres.
+  \item \textbf{Pasa la falsificación y el placebo,} y el instrumento de licencias casi lo duplica (1,60).
+  \item \textbf{Límites:} se debilita con región $\times$ tiempo, la Sabana no encaja y el canal (distancia o migración) no se puede separar.
+\end{enumerate}
+\end{frame}
+
+% ---------- 24. Cierre ----------
+\begin{frame}[plain]
+  \vspace{2.2cm}
+  \centering
+  {\color{navy}\bfseries\Huge Gracias\par}
+  \vspace{0.3cm}{\color{amber}\hrule height 1.6pt}\vspace{0.5cm}
+  {\large Preguntas y comentarios\par}
+  \vspace{0.6cm}
+\end{frame}
+
+% ================= ANEXO =================
+\appendix
+
+\begin{frame}{Anexo A: inferencia completa del modelo M4 a 4 trimestres}
+\begin{center}
+\small
+\begin{tabular}{ll}
+\toprule
+Método & Resultado\\
+\midrule
+$t$ Driscoll-Kraay & 2,86\\
+$t$ agrupado por ciudad & 2,94\\
+CR2 con g.l.\ de Bell-McCaffrey ($\approx$\,5 g.l.) & $p=0{,}027$\\
+Agrupado en dos vías (ciudad y trimestre) & $t=3{,}03$\\
+Bootstrap salvaje por ciudad (Webb, 9.999 rep.) & $p=0{,}003$\\
+Bootstrap salvaje por bloques de 4 trimestres & $p=0{,}070$\\
+Aleatorización (5.000 permutaciones de la cercanía) & $p=0{,}004$\\
+Placebo: cada ciudad como centro & Bogotá 1.ª de 15\\
+Prueba conjunta de los 9 horizontes (sup-$t$) & $p=0{,}005$ por ciudad; $0{,}069$ por bloques\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}{Anexo B: robustez y falsificación (M4, 4 trimestres)}
+\begin{center}
+\scriptsize
+\begin{tabular}{lll}
+\toprule
+Prueba & Resultado & Lectura\\
+\midrule
+1 / 4 rezagos de control & 0,57 / 0,58 ($p$ 0,012 / 0,016) & Se mantiene, un tercio menor\\
+Sin 2020 & 1,24 ($p$ 0,099) & Más grande, menos preciso\\
+Sin Villavicencio (80 km) & 0,57 ($p$ 0,012) & No depende de una ciudad\\
+Sin Barranquilla y Cartagena & 1,09 ($p$ 0,012) & No es costa vs.\ interior\\
+Km lineal / rango de distancia & 0,68 / 0,85 ($p<0{,}01$) & No depende de la medida\\
+Quitando cada ciudad, una a una & entre 0,57 y 0,98 & Ninguna lo sostiene sola\\
+Choque propio de Bogotá (sobre el resto) & 0,62 ($t$ 2,9) & Tres cuartas partes son de Bogotá\\
+IPVN real con IPC de cada ciudad & 0,67 ($p$ 0,006) & No es la inflación local\\
++ desempleo (GEIH) / + licencias propias & 0,90 / 0,92 ($p<0{,}01$) & No es la demanda ni la oferta local\\
+Proyecciones locales suavizadas & pico 0,84 en $h=5$ & La forma no es ruido\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}{Anexo C: rezagos de control y del instrumento}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\begin{block}{Rezagos de control}
+\small
+\begin{itemize}\setlength\itemsep{0.6ex}
+  \item 2 rezagos (medio año), fijados de antemano.
+  \item Con $h=0$, el BIC prefiere 1 y el AIC 4; con $h=4$, ambos prefieren 4.
+  \item Con 1 o 4 rezagos, $\hat\beta_4=0{,}57$--$0{,}58$: rango a reportar, 0,57--0,86.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{block}{Licencias e inicios de obra en Bogotá}
+\small
+\begin{itemize}\setlength\itemsep{0.6ex}
+  \item Inicios de obra (CEED) frente a licencias totales: responden en el mismo trimestre (0,23) y a los 4--5 trimestres (0,12--0,16). Señal débil ($t$ de 1,3 a 2,1).
+  \item El 78\,\% de las ventas de vivienda nueva ocurre en preventa (DANE).
+  \item Cada rezago por separado (1 a 4) da 1,19--1,83. La ventana se fijó después de explorar los rezagos 1, 2 y 4.
+  \item $F$ efectivo de 17 a 37 según el horizonte: bajo 23,1 solo en $h=0$--$2$. En la serie de Bogotá sola, $F=11{,}3$.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\end{document}

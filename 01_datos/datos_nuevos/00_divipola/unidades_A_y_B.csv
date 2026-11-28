@@ -1,0 +1,170 @@
+divipola,municipio,municipio_dane_mayus,departamento,area_ipvn,es_capital_15_ipvn,grupo_A_estricto,grupo_A_ampliado,grupo_B_estricto,grupo_B_cundinamarca,latitud,longitud
+05001,Medellín,MEDELLÍN,ANTIOQUIA,Medellín,True,True,True,False,False,6.246631,-75.581775
+05079,Barbosa,BARBOSA,ANTIOQUIA,Medellín,False,True,True,False,False,6.439195,-75.331627
+05088,Bello,BELLO,ANTIOQUIA,Medellín,False,True,True,False,False,6.333587,-75.555245
+05129,Caldas,CALDAS,ANTIOQUIA,Medellín,False,True,True,False,False,6.091077,-75.633673
+05212,Copacabana,COPACABANA,ANTIOQUIA,Medellín,False,True,True,False,False,6.348557,-75.509384
+05266,Envigado,ENVIGADO,ANTIOQUIA,Medellín,False,True,True,False,False,6.166695,-75.582192
+05308,Girardota,GIRARDOTA,ANTIOQUIA,Medellín,False,True,True,False,False,6.379472,-75.444238
+05360,Itagüí,ITAGÜÍ,ANTIOQUIA,Medellín,False,True,True,False,False,6.175079,-75.612056
+05380,La Estrella,LA ESTRELLA,ANTIOQUIA,Medellín,False,True,True,False,False,6.145238,-75.637708
+05615,Rionegro,RIONEGRO,ANTIOQUIA,Medellín,False,False,True,False,False,6.147148,-75.377316
+05631,Sabaneta,SABANETA,ANTIOQUIA,Medellín,False,True,True,False,False,6.149903,-75.615479
+08001,Barranquilla,BARRANQUILLA,ATLÁNTICO,Barranquilla,True,True,True,False,False,10.977961,-74.815546
+08296,Galapa,GALAPA,ATLÁNTICO,Barranquilla,False,True,True,False,False,10.919033,-74.870385
+08433,Malambo,MALAMBO,ATLÁNTICO,Barranquilla,False,True,True,False,False,10.857086,-74.776923
+08573,Puerto Colombia,PUERTO COLOMBIA,ATLÁNTICO,Barranquilla,False,True,True,False,False,11.015322,-74.888627
+08758,Soledad,SOLEDAD,ATLÁNTICO,Barranquilla,False,True,True,False,False,10.909921,-74.786054
+11001,"Bogotá, D.C.","BOGOTÁ, D.C.","BOGOTÁ, D.C.",Bogotá,True,True,True,True,True,4.649251,-74.106992
+13001,Cartagena de Indias,CARTAGENA DE INDIAS,BOLÍVAR,Cartagena,True,True,True,False,False,10.385126,-75.496269
+13836,Turbaco,TURBACO,BOLÍVAR,Cartagena,False,False,True,False,False,10.348316,-75.427249
+17001,Manizales,MANIZALES,CALDAS,Manizales,True,True,True,False,False,5.057657,-75.491025
+17174,Chinchiná,CHINCHINÁ,CALDAS,Manizales,False,False,True,False,False,4.985227,-75.607529
+17486,Neira,NEIRA,CALDAS,Manizales,False,False,True,False,False,5.166895,-75.520006
+17524,Palestina,PALESTINA,CALDAS,Manizales,False,False,True,False,False,5.017879,-75.624577
+17873,Villamaría,VILLAMARÍA,CALDAS,Manizales,False,True,True,False,False,5.038925,-75.502487
+19001,Popayán,POPAYÁN,CAUCA,Popayán,True,True,True,False,False,2.459641,-76.599377
+25001,Agua De Dios,AGUA DE DIOS,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.375309,-74.669221
+25019,Albán,ALBÁN,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.878022,-74.438261
+25035,Anapoima,ANAPOIMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.562737,-74.528676
+25040,Anolaima,ANOLAIMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.7617,-74.46384
+25053,Arbeláez,ARBELÁEZ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.272534,-74.414901
+25086,Beltrán,BELTRÁN,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.802832,-74.741666
+25095,Bituima,BITUIMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.872171,-74.539609
+25099,Bojacá,BOJACÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.737205,-74.344594
+25120,Cabrera,CABRERA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,3.985164,-74.484549
+25123,Cachipay,CACHIPAY,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.730957,-74.435711
+25126,Cajicá,CAJICÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.920009,-74.02298
+25148,Caparrapí,CAPARRAPÍ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.34758,-74.491045
+25151,Cáqueza,CÁQUEZA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.404112,-73.946473
+25154,Carmen De Carupa,CARMEN DE CARUPA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.349119,-73.901357
+25168,Chaguaní,CHAGUANÍ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.948916,-74.593455
+25175,Chía,CHÍA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.866508,-74.05
+25178,Chipaque,CHIPAQUE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.442671,-74.044876
+25181,Choachí,CHOACHÍ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.527048,-73.922894
+25183,Chocontá,CHOCONTÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.145224,-73.683533
+25200,Cogua,COGUA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.061842,-73.978497
+25214,Cota,COTA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.812564,-74.102569
+25224,Cucunubá,CUCUNUBÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.249795,-73.766113
+25245,El Colegio,EL COLEGIO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.577951,-74.442261
+25258,El Peñón,EL PEÑÓN,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.248747,-74.290207
+25260,El Rosal,EL ROSAL,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.850589,-74.263103
+25269,Facatativá,FACATATIVÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.813353,-74.350085
+25279,Fómeque,FÓMEQUE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.485474,-73.892523
+25281,Fosca,FOSCA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.339093,-73.93902
+25286,Funza,FUNZA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.710412,-74.201528
+25288,Fúquene,FÚQUENE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.403997,-73.795855
+25290,Fusagasugá,FUSAGASUGÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.336723,-74.37543
+25293,Gachalá,GACHALÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.693579,-73.520161
+25295,Gachancipá,GACHANCIPÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.990947,-73.873464
+25297,Gachetá,GACHETÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.816411,-73.636377
+25299,Gama,GAMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.763325,-73.611037
+25307,Girardot,GIRARDOT,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.313069,-74.798201
+25312,Granada,GRANADA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.519763,-74.350766
+25317,Guachetá,GUACHETÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.383378,-73.686972
+25320,Guaduas,GUADUAS,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.072076,-74.603402
+25322,Guasca,GUASCA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.866719,-73.877143
+25324,Guataquí,GUATAQUÍ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.517517,-74.790058
+25326,Guatavita,GUATAVITA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.935211,-73.83293
+25328,Guayabal De Síquima,GUAYABAL DE SÍQUIMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.877968,-74.467437
+25335,Guayabetal,GUAYABETAL,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.215306,-73.815107
+25339,Gutiérrez,GUTIÉRREZ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.254679,-74.003042
+25368,Jerusalén,JERUSALÉN,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.562273,-74.695474
+25372,Junín,JUNÍN,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.79057,-73.662961
+25377,La Calera,LA CALERA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.721104,-73.968161
+25386,La Mesa,LA MESA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.631028,-74.461588
+25394,La Palma,LA PALMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.358816,-74.391022
+25398,La Peña,LA PEÑA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.198945,-74.394105
+25402,La Vega,LA VEGA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.997768,-74.336885
+25407,Lenguazaque,LENGUAZAQUE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.306131,-73.711512
+25426,Machetá,MACHETÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.08007,-73.608226
+25430,Madrid,MADRID,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.732791,-74.265854
+25436,Manta,MANTA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.009008,-73.540444
+25438,Medina,MEDINA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.506298,-73.348449
+25473,Mosquera,MOSQUERA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.70653,-74.221154
+25483,Nariño,NARIÑO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.399837,-74.824732
+25486,Nemocón,NEMOCÓN,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.068705,-73.877888
+25488,Nilo,NILO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.305838,-74.620009
+25489,Nimaima,NIMAIMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.125992,-74.38604
+25491,Nocaima,NOCAIMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.069466,-74.379093
+25506,Venecia,VENECIA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.089056,-74.478301
+25513,Pacho,PACHO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.136907,-74.156132
+25518,Paime,PAIME,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.370487,-74.152213
+25524,Pandi,PANDI,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.190393,-74.486641
+25530,Paratebueno,PARATEBUENO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.374832,-73.212825
+25535,Pasca,PASCA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.308979,-74.302276
+25572,Puerto Salgar,PUERTO SALGAR,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.465413,-74.653695
+25580,Pulí,PULÍ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.682022,-74.71438
+25592,Quebradanegra,QUEBRADANEGRA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.118076,-74.48014
+25594,Quetame,QUETAME,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.329884,-73.863214
+25596,Quipile,QUIPILE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.74481,-74.533705
+25599,Apulo,APULO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.520304,-74.593926
+25612,Ricaurte,RICAURTE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.282113,-74.772861
+25645,San Antonio Del Tequendama,SAN ANTONIO DEL TEQUENDAMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.616138,-74.351443
+25649,San Bernardo,SAN BERNARDO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.179433,-74.42296
+25653,San Cayetano,SAN CAYETANO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.332938,-74.024754
+25658,San Francisco,SAN FRANCISCO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.972917,-74.289672
+25662,San Juan De Rioseco,SAN JUAN DE RIOSECO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.847575,-74.621919
+25718,Sasaima,SASAIMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.962167,-74.432628
+25736,Sesquilé,SESQUILÉ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.04476,-73.796099
+25740,Sibaté,SIBATÉ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.492625,-74.257874
+25743,Silvania,SILVANIA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.381981,-74.405534
+25745,Simijaca,SIMIJACA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.505231,-73.850703
+25754,Soacha,SOACHA,CUNDINAMARCA,Bogotá,False,True,True,True,True,4.579268,-74.215463
+25758,Sopó,SOPÓ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.915395,-73.943328
+25769,Subachoque,SUBACHOQUE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.929118,-74.172773
+25772,Suesca,SUESCA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.103495,-73.798227
+25777,Supatá,SUPATÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.06162,-74.235403
+25779,Susa,SUSA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.455291,-73.813938
+25781,Sutatausa,SUTATAUSA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.247482,-73.853159
+25785,Tabio,TABIO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.916832,-74.096461
+25793,Tausa,TAUSA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.196333,-73.887813
+25797,Tena,TENA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.655286,-74.389193
+25799,Tenjo,TENJO,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,4.872014,-74.143724
+25805,Tibacuy,TIBACUY,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.348605,-74.452662
+25807,Tibirita,TIBIRITA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.052278,-73.504514
+25815,Tocaima,TOCAIMA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.459279,-74.636296
+25817,Tocancipá,TOCANCIPÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.964641,-73.91207
+25823,Topaipí,TOPAIPÍ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.336224,-74.300626
+25839,Ubalá,UBALÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.74762,-73.531489
+25841,Ubaque,UBAQUE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.483788,-73.933477
+25843,Villa de San Diego de Ubaté,VILLA DE SAN DIEGO DE UBATÉ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.307463,-73.814367
+25845,Une,UNE,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.40245,-74.025183
+25851,Útica,ÚTICA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.19055,-74.483154
+25862,Vergara,VERGARA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.117258,-74.346163
+25867,Vianí,VIANÍ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.875208,-74.56132
+25871,Villagómez,VILLAGÓMEZ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.273024,-74.195145
+25873,Villapinzón,VILLAPINZÓN,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.216393,-73.595704
+25875,Villeta,VILLETA,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.012754,-74.469686
+25878,Viotá,VIOTÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.43935,-74.523131
+25885,Yacopí,YACOPÍ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,5.459272,-74.33806
+25898,Zipacón,ZIPACÓN,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,False,True,4.759932,-74.379566
+25899,Zipaquirá,ZIPAQUIRÁ,CUNDINAMARCA,Cundinamarca/Sabana,False,False,False,True,True,5.025477,-73.994444
+41001,Neiva,NEIVA,HUILA,Neiva,True,True,True,False,False,2.935432,-75.277327
+50001,Villavicencio,VILLAVICENCIO,META,Villavicencio,True,True,True,False,False,4.126369,-73.622601
+52001,Pasto,PASTO,NARIÑO,Pasto,True,True,True,False,False,1.212352,-77.278795
+54001,Cúcuta,SAN JOSÉ DE CÚCUTA,NORTE DE SANTANDER,Cúcuta,True,True,True,False,False,7.905725,-72.508178
+54261,El Zulia,EL ZULIA,NORTE DE SANTANDER,Cúcuta,False,True,True,False,False,7.938572,-72.604717
+54405,Los Patios,LOS PATIOS,NORTE DE SANTANDER,Cúcuta,False,True,True,False,False,7.833186,-72.505612
+54553,Puerto Santander,PUERTO SANTANDER,NORTE DE SANTANDER,Cúcuta,False,False,True,False,False,8.359993,-72.411363
+54673,San Cayetano,SAN CAYETANO,NORTE DE SANTANDER,Cúcuta,False,False,True,False,False,7.875695,-72.625459
+54874,Villa del Rosario,VILLA DEL ROSARIO,NORTE DE SANTANDER,Cúcuta,False,True,True,False,False,7.847672,-72.469758
+63001,Armenia,ARMENIA,QUINDÍO,Armenia,True,True,True,False,False,4.53598,-75.680786
+63130,Calarcá,CALARCÁ,QUINDÍO,Armenia,False,False,True,False,False,4.520982,-75.646085
+63190,Circasia,CIRCASIA,QUINDÍO,Armenia,False,False,True,False,False,4.617759,-75.636533
+63401,La Tebaida,LA TEBAIDA,QUINDÍO,Armenia,False,False,True,False,False,4.453755,-75.786887
+63470,Montenegro,MONTENEGRO,QUINDÍO,Armenia,False,False,True,False,False,4.565057,-75.749827
+66001,Pereira,PEREIRA,RISARALDA,Pereira,True,True,True,False,False,4.804985,-75.719711
+66170,Dosquebradas,DOSQUEBRADAS,RISARALDA,Pereira,False,True,True,False,False,4.833131,-75.675371
+66400,La Virginia,LA VIRGINIA,RISARALDA,Pereira,False,False,True,False,False,4.896624,-75.880394
+66682,Santa Rosa de Cabal,SANTA ROSA DE CABAL,RISARALDA,Pereira,False,False,True,False,False,4.876271,-75.623268
+68001,Bucaramanga,BUCARAMANGA,SANTANDER,Bucaramanga,True,True,True,False,False,7.11647,-73.132562
+68276,Floridablanca,FLORIDABLANCA,SANTANDER,Bucaramanga,False,True,True,False,False,7.072329,-73.099104
+68307,Girón,GIRÓN,SANTANDER,Bucaramanga,False,True,True,False,False,7.070432,-73.166832
+68547,Piedecuesta,PIEDECUESTA,SANTANDER,Bucaramanga,False,True,True,False,False,6.997245,-73.054795
+73001,Ibagué,IBAGUÉ,TOLIMA,Ibagué,True,True,True,False,False,4.432248,-75.19425
+76001,Cali,SANTIAGO DE CALI,VALLE DEL CAUCA,Cali,True,True,True,False,False,3.413686,-76.52133
+76130,Candelaria,CANDELARIA,VALLE DEL CAUCA,Cali,False,False,True,False,False,3.408354,-76.346519
+76364,Jamundí,JAMUNDÍ,VALLE DEL CAUCA,Cali,False,True,True,False,False,3.258751,-76.538472
+76520,Palmira,PALMIRA,VALLE DEL CAUCA,Cali,False,False,True,False,False,3.531544,-76.298846
+76892,Yumbo,YUMBO,VALLE DEL CAUCA,Cali,False,True,True,False,False,3.540097,-76.499893

@@ -1,0 +1,461 @@
+divipola,municipio,fecha,variable,valor,unidad,fuente_url
+05001,MEDELLÍN,2018,emigrantes_hacia_bogota_1a_depto,6053,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,emigrantes_hacia_bogota_5a_depto,19082,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,emigrantes_interdepartamentales_1a_depto,41179,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,emigrantes_interdepartamentales_5a_depto,118689,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,inmigrantes_desde_bogota_1a_depto,8445,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,inmigrantes_desde_bogota_1a_depto_cabecera,7444,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,inmigrantes_desde_bogota_5a_depto,29395,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,inmigrantes_desde_bogota_5a_depto_cabecera,26405,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,inmigrantes_interdepartamentales_1a_depto,45622,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,inmigrantes_interdepartamentales_5a_depto,168654,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,nacidos_en_bogota_residentes_depto,55556,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,nacidos_en_depto_residentes_bogota,105823,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,nacidos_en_depto_residentes_otro_depto,630086,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+05001,MEDELLÍN,2018,nacidos_otro_depto_residentes_depto,706143,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,emigrantes_hacia_bogota_1a_depto,4440,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,emigrantes_hacia_bogota_5a_depto,14076,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,emigrantes_interdepartamentales_1a_depto,21185,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,emigrantes_interdepartamentales_5a_depto,61584,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,inmigrantes_desde_bogota_1a_depto,2671,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,2562,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,inmigrantes_desde_bogota_5a_depto,9677,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,9346,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,inmigrantes_interdepartamentales_1a_depto,13834,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,inmigrantes_interdepartamentales_5a_depto,54352,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,nacidos_en_bogota_residentes_depto,18995,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,nacidos_en_depto_residentes_bogota,53982,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,nacidos_en_depto_residentes_otro_depto,241593,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+08001,BARRANQUILLA,2018,nacidos_otro_depto_residentes_depto,435798,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,emigrantes_bogota_hacia_cundinamarca_1a,64123,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,emigrantes_bogota_hacia_cundinamarca_5a,262034,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,emigrantes_interdepartamentales_1a_depto,149288,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,emigrantes_interdepartamentales_5a_depto,513930,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,inmigrantes_bogota_desde_cundinamarca_1a,15576,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,inmigrantes_bogota_desde_cundinamarca_5a,52372,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,inmigrantes_interdepartamentales_1a_depto,83841,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,inmigrantes_interdepartamentales_5a_depto,308245,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,nacidos_en_bogota_residentes_cundinamarca,719001,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,nacidos_en_cundinamarca_residentes_bogota,526270,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,nacidos_en_depto_residentes_otro_depto,1228762,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+11001,"BOGOTÁ, D.C.",2018,nacidos_otro_depto_residentes_depto,2512611,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,emigrantes_hacia_bogota_1a_depto,4398,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,emigrantes_hacia_bogota_5a_depto,15351,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,emigrantes_interdepartamentales_1a_depto,21292,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,emigrantes_interdepartamentales_5a_depto,74707,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,inmigrantes_desde_bogota_1a_depto,2392,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,inmigrantes_desde_bogota_1a_depto_cabecera,1671,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,inmigrantes_desde_bogota_5a_depto,5599,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,inmigrantes_desde_bogota_5a_depto_cabecera,4243,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,inmigrantes_interdepartamentales_1a_depto,13316,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,inmigrantes_interdepartamentales_5a_depto,39531,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,nacidos_en_bogota_residentes_depto,10750,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,nacidos_en_depto_residentes_bogota,68737,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,nacidos_en_depto_residentes_otro_depto,427391,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+13001,CARTAGENA DE INDIAS,2018,nacidos_otro_depto_residentes_depto,254035,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,emigrantes_hacia_bogota_1a_depto,5797,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,emigrantes_hacia_bogota_5a_depto,27062,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,emigrantes_interdepartamentales_1a_depto,17875,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,emigrantes_interdepartamentales_5a_depto,67444,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,inmigrantes_desde_bogota_1a_depto,9198,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,6644,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,inmigrantes_desde_bogota_5a_depto,25421,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,17931,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,inmigrantes_interdepartamentales_1a_depto,20842,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,inmigrantes_interdepartamentales_5a_depto,58371,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,nacidos_en_bogota_residentes_depto,52429,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,nacidos_en_depto_residentes_bogota,465853,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,nacidos_en_depto_residentes_otro_depto,812333,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+15001,TUNJA,2018,nacidos_otro_depto_residentes_depto,163807,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,emigrantes_hacia_bogota_1a_depto,1817,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,emigrantes_hacia_bogota_5a_depto,7870,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,emigrantes_interdepartamentales_1a_depto,13842,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,emigrantes_interdepartamentales_5a_depto,49290,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,inmigrantes_desde_bogota_1a_depto,3608,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,inmigrantes_desde_bogota_1a_depto_cabecera,2860,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,inmigrantes_desde_bogota_5a_depto,11638,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,inmigrantes_desde_bogota_5a_depto_cabecera,9419,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,inmigrantes_interdepartamentales_1a_depto,17180,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,inmigrantes_interdepartamentales_5a_depto,51160,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,nacidos_en_bogota_residentes_depto,16874,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,nacidos_en_depto_residentes_bogota,93253,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,nacidos_en_depto_residentes_otro_depto,463598,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+17001,MANIZALES,2018,nacidos_otro_depto_residentes_depto,185061,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,emigrantes_hacia_bogota_1a_depto,999,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,emigrantes_hacia_bogota_5a_depto,3739,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,emigrantes_interdepartamentales_1a_depto,9137,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,emigrantes_interdepartamentales_5a_depto,32470,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,inmigrantes_desde_bogota_1a_depto,1320,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,1093,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,inmigrantes_desde_bogota_5a_depto,3065,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,2515,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,inmigrantes_interdepartamentales_1a_depto,6962,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,inmigrantes_interdepartamentales_5a_depto,19042,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,nacidos_en_bogota_residentes_depto,5319,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,nacidos_en_depto_residentes_bogota,24042,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,nacidos_en_depto_residentes_otro_depto,148959,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+18001,FLORENCIA,2018,nacidos_otro_depto_residentes_depto,81366,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,emigrantes_hacia_bogota_1a_depto,967,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,emigrantes_hacia_bogota_5a_depto,3779,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,emigrantes_interdepartamentales_1a_depto,11583,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,emigrantes_interdepartamentales_5a_depto,39949,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,inmigrantes_desde_bogota_1a_depto,2503,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,inmigrantes_desde_bogota_1a_depto_cabecera,929,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,inmigrantes_desde_bogota_5a_depto,4732,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,inmigrantes_desde_bogota_5a_depto_cabecera,2737,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,inmigrantes_interdepartamentales_1a_depto,16197,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,inmigrantes_interdepartamentales_5a_depto,41614,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,nacidos_en_bogota_residentes_depto,7153,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,nacidos_en_depto_residentes_bogota,31146,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,nacidos_en_depto_residentes_otro_depto,324071,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+19001,POPAYÁN,2018,nacidos_otro_depto_residentes_depto,178495,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,emigrantes_hacia_bogota_1a_depto,2266,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,emigrantes_hacia_bogota_5a_depto,7912,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,emigrantes_interdepartamentales_1a_depto,14316,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,emigrantes_interdepartamentales_5a_depto,48608,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,inmigrantes_desde_bogota_1a_depto,2017,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,inmigrantes_desde_bogota_1a_depto_cabecera,1605,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,inmigrantes_desde_bogota_5a_depto,4906,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,inmigrantes_desde_bogota_5a_depto_cabecera,4167,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,inmigrantes_interdepartamentales_1a_depto,15005,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,inmigrantes_interdepartamentales_5a_depto,47933,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,nacidos_en_bogota_residentes_depto,8629,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,nacidos_en_depto_residentes_bogota,38475,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,nacidos_en_depto_residentes_otro_depto,258125,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+20001,VALLEDUPAR,2018,nacidos_otro_depto_residentes_depto,253754,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,emigrantes_hacia_bogota_1a_depto,2766,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,emigrantes_hacia_bogota_5a_depto,11959,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,emigrantes_interdepartamentales_1a_depto,15415,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,emigrantes_interdepartamentales_5a_depto,59017,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,inmigrantes_desde_bogota_1a_depto,2348,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,1617,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,inmigrantes_desde_bogota_5a_depto,5970,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,4419,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,inmigrantes_interdepartamentales_1a_depto,12892,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,inmigrantes_interdepartamentales_5a_depto,37727,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,nacidos_en_bogota_residentes_depto,8468,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,nacidos_en_depto_residentes_bogota,60971,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,nacidos_en_depto_residentes_otro_depto,379073,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+23001,MONTERÍA,2018,nacidos_otro_depto_residentes_depto,152059,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,emigrantes_hacia_bogota_1a_depto,15576,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,emigrantes_hacia_bogota_5a_depto,52372,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,emigrantes_interdepartamentales_1a_depto,32028,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,emigrantes_interdepartamentales_5a_depto,97247,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,inmigrantes_desde_bogota_1a_depto,64123,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,52755,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,inmigrantes_desde_bogota_5a_depto,262034,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,223884,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,inmigrantes_interdepartamentales_1a_depto,96658,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,inmigrantes_interdepartamentales_5a_depto,367501,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,nacidos_en_bogota_residentes_depto,719001,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,nacidos_en_depto_residentes_bogota,526270,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,nacidos_en_depto_residentes_otro_depto,760852,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+25754,SOACHA,2018,nacidos_otro_depto_residentes_depto,1312714,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,emigrantes_hacia_bogota_1a_depto,568,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,emigrantes_hacia_bogota_5a_depto,2193,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,emigrantes_interdepartamentales_1a_depto,5892,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,emigrantes_interdepartamentales_5a_depto,22799,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,inmigrantes_desde_bogota_1a_depto,317,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,inmigrantes_desde_bogota_1a_depto_cabecera,247,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,inmigrantes_desde_bogota_5a_depto,764,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,inmigrantes_desde_bogota_5a_depto_cabecera,576,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,inmigrantes_interdepartamentales_1a_depto,3986,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,inmigrantes_interdepartamentales_5a_depto,11335,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,nacidos_en_bogota_residentes_depto,1431,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,nacidos_en_depto_residentes_bogota,14739,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,nacidos_en_depto_residentes_otro_depto,142452,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+27001,QUIBDÓ,2018,nacidos_otro_depto_residentes_depto,51265,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,emigrantes_hacia_bogota_1a_depto,3010,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,emigrantes_hacia_bogota_5a_depto,12487,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,emigrantes_interdepartamentales_1a_depto,14006,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,emigrantes_interdepartamentales_5a_depto,48112,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,inmigrantes_desde_bogota_1a_depto,5216,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,3820,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,inmigrantes_desde_bogota_5a_depto,13330,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,9820,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,inmigrantes_interdepartamentales_1a_depto,15687,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,inmigrantes_interdepartamentales_5a_depto,45461,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,nacidos_en_bogota_residentes_depto,23320,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,nacidos_en_depto_residentes_bogota,98903,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,nacidos_en_depto_residentes_otro_depto,277742,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+41001,NEIVA,2018,nacidos_otro_depto_residentes_depto,180833,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,emigrantes_hacia_bogota_1a_depto,865,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,emigrantes_hacia_bogota_5a_depto,3101,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,emigrantes_interdepartamentales_1a_depto,6348,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,emigrantes_interdepartamentales_5a_depto,24006,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,inmigrantes_desde_bogota_1a_depto,526,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,413,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,inmigrantes_desde_bogota_5a_depto,1267,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,1001,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,inmigrantes_interdepartamentales_1a_depto,4922,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,inmigrantes_interdepartamentales_5a_depto,16443,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,nacidos_en_bogota_residentes_depto,2051,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,nacidos_en_depto_residentes_bogota,12174,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,nacidos_en_depto_residentes_otro_depto,97052,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+44001,RIOHACHA,2018,nacidos_otro_depto_residentes_depto,104452,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,emigrantes_hacia_bogota_1a_depto,2530,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,emigrantes_hacia_bogota_5a_depto,9053,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,emigrantes_interdepartamentales_1a_depto,13599,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,emigrantes_interdepartamentales_5a_depto,49223,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,inmigrantes_desde_bogota_1a_depto,1846,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,1451,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,inmigrantes_desde_bogota_5a_depto,5342,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,4398,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,inmigrantes_interdepartamentales_1a_depto,10803,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,inmigrantes_interdepartamentales_5a_depto,34338,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,nacidos_en_bogota_residentes_depto,10234,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,nacidos_en_depto_residentes_bogota,45420,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,nacidos_en_depto_residentes_otro_depto,331532,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+47001,SANTA MARTA,2018,nacidos_otro_depto_residentes_depto,191525,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,emigrantes_hacia_bogota_1a_depto,4112,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,emigrantes_hacia_bogota_5a_depto,14423,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,emigrantes_interdepartamentales_1a_depto,17321,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,emigrantes_interdepartamentales_5a_depto,55411,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,inmigrantes_desde_bogota_1a_depto,6918,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,inmigrantes_desde_bogota_1a_depto_cabecera,5557,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,inmigrantes_desde_bogota_5a_depto,21916,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,inmigrantes_desde_bogota_5a_depto_cabecera,17823,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,inmigrantes_interdepartamentales_1a_depto,21176,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,inmigrantes_interdepartamentales_5a_depto,66899,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,nacidos_en_bogota_residentes_depto,64459,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,nacidos_en_depto_residentes_bogota,59231,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,nacidos_en_depto_residentes_otro_depto,169558,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+50001,VILLAVICENCIO,2018,nacidos_otro_depto_residentes_depto,356471,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,emigrantes_hacia_bogota_1a_depto,1250,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,emigrantes_hacia_bogota_5a_depto,5019,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,emigrantes_interdepartamentales_1a_depto,10581,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,emigrantes_interdepartamentales_5a_depto,37339,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,inmigrantes_desde_bogota_1a_depto,1589,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,inmigrantes_desde_bogota_1a_depto_cabecera,1214,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,inmigrantes_desde_bogota_5a_depto,3917,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,inmigrantes_desde_bogota_5a_depto_cabecera,3044,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,inmigrantes_interdepartamentales_1a_depto,9996,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,inmigrantes_interdepartamentales_5a_depto,24314,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,nacidos_en_bogota_residentes_depto,5727,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,nacidos_en_depto_residentes_bogota,41642,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,nacidos_en_depto_residentes_otro_depto,297222,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+52001,PASTO,2018,nacidos_otro_depto_residentes_depto,69215,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,emigrantes_hacia_bogota_1a_depto,3501,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,emigrantes_hacia_bogota_5a_depto,11761,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,emigrantes_interdepartamentales_1a_depto,18042,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,emigrantes_interdepartamentales_5a_depto,57938,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,inmigrantes_desde_bogota_1a_depto,1936,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,1804,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,inmigrantes_desde_bogota_5a_depto,4694,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,4407,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,inmigrantes_interdepartamentales_1a_depto,10101,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,inmigrantes_interdepartamentales_5a_depto,30461,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,nacidos_en_bogota_residentes_depto,13070,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,nacidos_en_depto_residentes_bogota,54497,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,nacidos_en_depto_residentes_otro_depto,256134,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+54001,SAN JOSÉ DE CÚCUTA,2018,nacidos_otro_depto_residentes_depto,178141,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,emigrantes_hacia_bogota_1a_depto,743,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,emigrantes_hacia_bogota_5a_depto,3008,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,emigrantes_interdepartamentales_1a_depto,7371,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,emigrantes_interdepartamentales_5a_depto,23599,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,inmigrantes_desde_bogota_1a_depto,2479,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,2117,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,inmigrantes_desde_bogota_5a_depto,8910,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,7640,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,inmigrantes_interdepartamentales_1a_depto,10902,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,inmigrantes_interdepartamentales_5a_depto,37728,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,nacidos_en_bogota_residentes_depto,15035,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,nacidos_en_depto_residentes_bogota,30571,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,nacidos_en_depto_residentes_otro_depto,157749,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+63001,ARMENIA,2018,nacidos_otro_depto_residentes_depto,169652,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,emigrantes_hacia_bogota_1a_depto,1012,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,emigrantes_hacia_bogota_5a_depto,3917,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,emigrantes_interdepartamentales_1a_depto,11912,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,emigrantes_interdepartamentales_5a_depto,36259,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,inmigrantes_desde_bogota_1a_depto,2580,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,2063,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,inmigrantes_desde_bogota_5a_depto,8902,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,7466,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,inmigrantes_interdepartamentales_1a_depto,15564,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,inmigrantes_interdepartamentales_5a_depto,54761,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,nacidos_en_bogota_residentes_depto,15509,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,nacidos_en_depto_residentes_bogota,23609,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,nacidos_en_depto_residentes_otro_depto,195060,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+66001,PEREIRA,2018,nacidos_otro_depto_residentes_depto,286476,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,emigrantes_hacia_bogota_1a_depto,5499,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,emigrantes_hacia_bogota_5a_depto,21211,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,emigrantes_interdepartamentales_1a_depto,24264,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,emigrantes_interdepartamentales_5a_depto,80670,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,inmigrantes_desde_bogota_1a_depto,6108,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,4843,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,inmigrantes_desde_bogota_5a_depto,19005,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,15249,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,inmigrantes_interdepartamentales_1a_depto,23641,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,inmigrantes_interdepartamentales_5a_depto,78012,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,nacidos_en_bogota_residentes_depto,40022,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,nacidos_en_depto_residentes_bogota,202867,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,nacidos_en_depto_residentes_otro_depto,534637,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+68001,BUCARAMANGA,2018,nacidos_otro_depto_residentes_depto,328599,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,emigrantes_hacia_bogota_1a_depto,1591,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,emigrantes_hacia_bogota_5a_depto,6336,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,emigrantes_interdepartamentales_1a_depto,8565,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,emigrantes_interdepartamentales_5a_depto,32174,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,inmigrantes_desde_bogota_1a_depto,1359,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,inmigrantes_desde_bogota_1a_depto_cabecera,960,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,inmigrantes_desde_bogota_5a_depto,3155,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,inmigrantes_desde_bogota_5a_depto_cabecera,2359,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,inmigrantes_interdepartamentales_1a_depto,9457,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,inmigrantes_interdepartamentales_5a_depto,25999,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,nacidos_en_bogota_residentes_depto,4367,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,nacidos_en_depto_residentes_bogota,32049,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,nacidos_en_depto_residentes_otro_depto,228864,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+70001,SINCELEJO,2018,nacidos_otro_depto_residentes_depto,114151,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,emigrantes_hacia_bogota_1a_depto,6106,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,emigrantes_hacia_bogota_5a_depto,25191,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,emigrantes_interdepartamentales_1a_depto,21394,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,emigrantes_interdepartamentales_5a_depto,75756,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,inmigrantes_desde_bogota_1a_depto,9137,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,inmigrantes_desde_bogota_1a_depto_cabecera,6971,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,inmigrantes_desde_bogota_5a_depto,26957,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,inmigrantes_desde_bogota_5a_depto_cabecera,20865,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,inmigrantes_interdepartamentales_1a_depto,21924,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,inmigrantes_interdepartamentales_5a_depto,64329,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,nacidos_en_bogota_residentes_depto,51601,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,nacidos_en_depto_residentes_bogota,301339,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,nacidos_en_depto_residentes_otro_depto,669375,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+73001,IBAGUÉ,2018,nacidos_otro_depto_residentes_depto,237800,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,emigrantes_hacia_bogota_1a_depto,4227,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,emigrantes_hacia_bogota_5a_depto,15850,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,emigrantes_interdepartamentales_1a_depto,31718,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,emigrantes_interdepartamentales_5a_depto,99934,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,inmigrantes_desde_bogota_1a_depto,6457,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,inmigrantes_desde_bogota_1a_depto_cabecera,5802,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,inmigrantes_desde_bogota_5a_depto,22703,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,inmigrantes_desde_bogota_5a_depto_cabecera,20638,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,inmigrantes_interdepartamentales_1a_depto,35715,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,inmigrantes_interdepartamentales_5a_depto,123045,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,nacidos_en_bogota_residentes_depto,52603,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,nacidos_en_depto_residentes_bogota,91000,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,nacidos_en_depto_residentes_otro_depto,497936,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+76001,SANTIAGO DE CALI,2018,nacidos_otro_depto_residentes_depto,854217,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,emigrantes_hacia_bogota_1a_depto,718,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,emigrantes_hacia_bogota_5a_depto,2032,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,emigrantes_interdepartamentales_1a_depto,4888,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,emigrantes_interdepartamentales_5a_depto,13513,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,inmigrantes_desde_bogota_1a_depto,598,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,501,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,inmigrantes_desde_bogota_5a_depto,1645,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,1302,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,inmigrantes_interdepartamentales_1a_depto,3622,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,inmigrantes_interdepartamentales_5a_depto,12030,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,nacidos_en_bogota_residentes_depto,3598,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,nacidos_en_depto_residentes_bogota,7159,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,nacidos_en_depto_residentes_otro_depto,47199,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+81001,ARAUCA,2018,nacidos_otro_depto_residentes_depto,75266,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,emigrantes_hacia_bogota_1a_depto,1375,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,emigrantes_hacia_bogota_5a_depto,4611,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,emigrantes_interdepartamentales_1a_depto,7514,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,emigrantes_interdepartamentales_5a_depto,25526,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,inmigrantes_desde_bogota_1a_depto,1718,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,inmigrantes_desde_bogota_1a_depto_cabecera,1440,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,inmigrantes_desde_bogota_5a_depto,4624,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,inmigrantes_desde_bogota_5a_depto_cabecera,3934,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,inmigrantes_interdepartamentales_1a_depto,8735,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,inmigrantes_interdepartamentales_5a_depto,26319,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,nacidos_en_bogota_residentes_depto,14203,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,nacidos_en_depto_residentes_bogota,11522,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,nacidos_en_depto_residentes_otro_depto,53119,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+85001,YOPAL,2018,nacidos_otro_depto_residentes_depto,143225,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,emigrantes_hacia_bogota_1a_depto,461,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,emigrantes_hacia_bogota_5a_depto,1446,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,emigrantes_interdepartamentales_1a_depto,4808,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,emigrantes_interdepartamentales_5a_depto,15960,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,inmigrantes_desde_bogota_1a_depto,696,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,529,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,inmigrantes_desde_bogota_5a_depto,1605,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,1224,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,inmigrantes_interdepartamentales_1a_depto,6458,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,inmigrantes_interdepartamentales_5a_depto,18536,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,nacidos_en_bogota_residentes_depto,2257,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,nacidos_en_depto_residentes_bogota,6194,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,nacidos_en_depto_residentes_otro_depto,57481,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+86001,MOCOA,2018,nacidos_otro_depto_residentes_depto,95817,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,emigrantes_hacia_bogota_1a_depto,180,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,emigrantes_hacia_bogota_5a_depto,546,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,emigrantes_interdepartamentales_1a_depto,838,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,emigrantes_interdepartamentales_5a_depto,2605,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,inmigrantes_desde_bogota_1a_depto,119,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,inmigrantes_desde_bogota_1a_depto_cabecera,71,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,inmigrantes_desde_bogota_5a_depto,241,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,inmigrantes_desde_bogota_5a_depto_cabecera,147,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,inmigrantes_interdepartamentales_1a_depto,609,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,inmigrantes_interdepartamentales_5a_depto,1352,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,nacidos_en_bogota_residentes_depto,718,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,nacidos_en_depto_residentes_bogota,1342,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,nacidos_en_depto_residentes_otro_depto,7173,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+88001,SAN ANDRÉS,2018,nacidos_otro_depto_residentes_depto,13602,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,emigrantes_hacia_bogota_1a_depto,306,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,emigrantes_hacia_bogota_5a_depto,990,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,emigrantes_interdepartamentales_1a_depto,1152,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,emigrantes_interdepartamentales_5a_depto,3714,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,inmigrantes_desde_bogota_1a_depto,248,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,208,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,inmigrantes_desde_bogota_5a_depto,578,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,517,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,inmigrantes_interdepartamentales_1a_depto,818,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,inmigrantes_interdepartamentales_5a_depto,2120,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,nacidos_en_bogota_residentes_depto,1162,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,nacidos_en_depto_residentes_bogota,3854,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,nacidos_en_depto_residentes_otro_depto,11665,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+91001,LETICIA,2018,nacidos_otro_depto_residentes_depto,6252,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,emigrantes_hacia_bogota_1a_depto,103,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,emigrantes_hacia_bogota_5a_depto,240,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,emigrantes_interdepartamentales_1a_depto,551,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,emigrantes_interdepartamentales_5a_depto,1499,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,inmigrantes_desde_bogota_1a_depto,102,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,inmigrantes_desde_bogota_1a_depto_cabecera,89,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,inmigrantes_desde_bogota_5a_depto,250,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,inmigrantes_desde_bogota_5a_depto_cabecera,228,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,inmigrantes_interdepartamentales_1a_depto,541,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,inmigrantes_interdepartamentales_5a_depto,1742,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,nacidos_en_bogota_residentes_depto,576,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,nacidos_en_depto_residentes_bogota,604,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,nacidos_en_depto_residentes_otro_depto,4612,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+94001,INÍRIDA,2018,nacidos_otro_depto_residentes_depto,7596,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,emigrantes_hacia_bogota_1a_depto,293,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,emigrantes_hacia_bogota_5a_depto,884,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,emigrantes_interdepartamentales_1a_depto,2090,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,emigrantes_interdepartamentales_5a_depto,6724,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,inmigrantes_desde_bogota_1a_depto,430,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,inmigrantes_desde_bogota_1a_depto_cabecera,326,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,inmigrantes_desde_bogota_5a_depto,1169,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,inmigrantes_desde_bogota_5a_depto_cabecera,896,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,inmigrantes_interdepartamentales_1a_depto,3048,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,inmigrantes_interdepartamentales_5a_depto,8016,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,nacidos_en_bogota_residentes_depto,2518,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,nacidos_en_depto_residentes_bogota,3385,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,nacidos_en_depto_residentes_otro_depto,23995,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+95001,SAN JOSÉ DEL GUAVIARE,2018,nacidos_otro_depto_residentes_depto,35038,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,emigrantes_hacia_bogota_1a_depto,95,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,emigrantes_hacia_bogota_5a_depto,218,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,emigrantes_interdepartamentales_1a_depto,466,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,emigrantes_interdepartamentales_5a_depto,1300,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,inmigrantes_desde_bogota_1a_depto,102,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,inmigrantes_desde_bogota_1a_depto_cabecera,95,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,inmigrantes_desde_bogota_5a_depto,163,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,inmigrantes_desde_bogota_5a_depto_cabecera,152,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,inmigrantes_interdepartamentales_1a_depto,468,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,inmigrantes_interdepartamentales_5a_depto,864,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,nacidos_en_bogota_residentes_depto,302,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,nacidos_en_depto_residentes_bogota,782,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,nacidos_en_depto_residentes_otro_depto,6080,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+97001,MITÚ,2018,nacidos_otro_depto_residentes_depto,2732,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,emigrantes_hacia_bogota_1a_depto,217,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,emigrantes_hacia_bogota_5a_depto,526,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,emigrantes_interdepartamentales_1a_depto,1491,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,emigrantes_interdepartamentales_5a_depto,4636,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,inmigrantes_desde_bogota_1a_depto,182,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,inmigrantes_desde_bogota_1a_depto_cabecera,146,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,inmigrantes_desde_bogota_5a_depto,356,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,inmigrantes_desde_bogota_5a_depto_cabecera,300,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,inmigrantes_interdepartamentales_1a_depto,1429,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,inmigrantes_interdepartamentales_5a_depto,3398,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,nacidos_en_bogota_residentes_depto,825,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,nacidos_en_depto_residentes_bogota,1176,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,nacidos_en_depto_residentes_otro_depto,12376,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
+99001,PUERTO CARREÑO,2018,nacidos_otro_depto_residentes_depto,15688,personas,https://www.dane.gov.co/files/censo2018/informacion-tecnica/PERSONAS_DEMOGRAFICO_Cuadros_CNPV_2018.xlsx
